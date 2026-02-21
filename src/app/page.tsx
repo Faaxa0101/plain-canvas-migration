@@ -72,7 +72,7 @@ export default function Home() {
                                 <ShieldCheck className="w-8 h-8" />
                             </div>
                             <div>
-                                <h4 className="font-black text-slate-900 text-lg uppercase tracking-tight">100% Писмена Гаранция</h4>
+                                <h4 className="font-black text-slate-900 text-lg uppercase tracking-tight">100% Гаранция</h4>
                                 <p className="text-slate-500 text-sm font-medium">Пълна сигурност до 15 години.</p>
                             </div>
                         </div>
