@@ -215,6 +215,30 @@ export default function Home() {
                 </div>
             </section>
 
+            {/* Premium Promotions Section */}
+            <section className="py-24 sm:py-32 bg-slate-50">
+                <div className="container max-w-7xl mx-auto px-6 sm:px-8">
+                    <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
+                        <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-red-50 text-red-600 font-semibold mb-6">
+                            <i className="fas fa-tags"></i> Оферти
+                        </div>
+                        <h2 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mb-6">
+                            Актуални промоции
+                        </h2>
+                    </div>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
+                        {[1, 2, 3, 4].map((num) => (
+                            <a href="tel:+359892041499" key={num} className="group relative rounded-[2rem] overflow-hidden shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.08)] transition-all duration-500 block">
+                                <div className="aspect-[4/5] w-full bg-slate-200 relative">
+                                    <img src={`/images/discount${num}.jpg`} alt="Промоция" className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
+                                </div>
+                            </a>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
             {/* CTA Section */}
             <section className="py-24">
                 <div className="container mx-auto px-4 md:px-6">
