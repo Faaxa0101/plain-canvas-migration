@@ -12,7 +12,8 @@ import {
     MessageSquare,
     Construction,
     Hammer,
-    Droplets
+    Droplets,
+    Star
 } from 'lucide-react';
 
 export default function Home() {
@@ -20,7 +21,7 @@ export default function Home() {
         <div className="min-h-screen bg-white">
             <Header />
 
-            {/* banner - DO NOT TOUCH THIS SECTION AS PER USER INSTRUCTIONS */}
+            {/* banner - STRICTLY PRESERVED ORIGINAL BOOTSTRAP SLIDER */}
             <div className="banner">
                 <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
                     <ol className="carousel-indicators">
@@ -63,9 +64,7 @@ export default function Home() {
             </div>
             {/* //banner */}
 
-            {/* Redesigned Content Starts Here */}
-
-            {/* Trust Bar */}
+            {/* Trust Bar - Built for High Conversion */}
             <div className="bg-slate-50 py-12 border-b border-slate-100">
                 <div className="container mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -100,12 +99,12 @@ export default function Home() {
                 </div>
             </div>
 
-            {/* Services Redesign */}
+            {/* Premium Services Redesign */}
             <section className="py-24 md:py-32 bg-white">
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-20">
                         <span className="text-blue-600 font-black tracking-widest text-xs uppercase mb-4 block">Нашите Услуги</span>
-                        <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 leading-none">Професионални решения за вашия покрив</h2>
+                        <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 leading-none tracking-tighter uppercase">Професионални решения</h2>
                         <div className="w-20 h-2 bg-blue-600 mx-auto rounded-full"></div>
                     </div>
 
@@ -115,7 +114,7 @@ export default function Home() {
                             <div className="w-20 h-20 bg-white text-blue-600 rounded-3xl flex items-center justify-center mb-10 shadow-sm group-hover:bg-blue-600 group-hover:text-white transition-all">
                                 <Hammer className="w-10 h-10" />
                             </div>
-                            <h3 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tighter">Ремонт на Покриви</h3>
+                            <h3 className="text-2xl font-black text-slate-900 mb-6 uppercase tracking-tighter">Ремонт на Покриви</h3>
                             <ul className="space-y-4 mb-10 flex-grow">
                                 <li className="flex items-start gap-3 text-slate-700 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0 mt-1" /> 
@@ -127,10 +126,10 @@ export default function Home() {
                                 </li>
                                 <li className="flex items-start gap-3 text-slate-700 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0 mt-1" /> 
-                                    <span>Почистване на улуци и камини</span>
+                                    <span>Почистване на улуци</span>
                                 </li>
                             </ul>
-                            <a href="/ceni" className="inline-flex items-center text-xl font-black text-blue-600 group-hover:translate-x-2 transition-transform">
+                            <a href="/ceni" className="inline-flex items-center text-lg font-black text-blue-600 group-hover:translate-x-2 transition-transform">
                                 Виж Цени <ArrowRight className="ml-3 w-6 h-6" />
                             </a>
                         </div>
@@ -141,7 +140,7 @@ export default function Home() {
                             <div className="w-20 h-20 bg-white/10 text-blue-400 rounded-3xl flex items-center justify-center mb-10 backdrop-blur-md group-hover:bg-blue-600 group-hover:text-white transition-all">
                                 <Droplets className="w-10 h-10" />
                             </div>
-                            <h3 className="text-3xl font-black text-white mb-6 uppercase tracking-tighter">Хидроизолация</h3>
+                            <h3 className="text-2xl font-black text-white mb-6 uppercase tracking-tighter">Хидроизолация</h3>
                             <ul className="space-y-4 mb-10 flex-grow">
                                 <li className="flex items-start gap-3 text-slate-300 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-blue-500 shrink-0 mt-1" /> 
@@ -156,7 +155,7 @@ export default function Home() {
                                     <span>Изолация на тераси и блокове</span>
                                 </li>
                             </ul>
-                            <a href="/ceni" className="inline-flex items-center text-xl font-black text-white hover:text-blue-400 transition-colors">
+                            <a href="/ceni" className="inline-flex items-center text-lg font-black text-white hover:text-blue-400 transition-colors">
                                 Виж Цени <ArrowRight className="ml-3 w-6 h-6" />
                             </a>
                         </div>
@@ -166,7 +165,7 @@ export default function Home() {
                             <div className="w-20 h-20 bg-white text-blue-600 rounded-3xl flex items-center justify-center mb-10 shadow-sm group-hover:bg-blue-600 group-hover:text-white transition-all">
                                 <Construction className="w-10 h-10" />
                             </div>
-                            <h3 className="text-3xl font-black text-slate-900 mb-6 uppercase tracking-tighter">Нови Покриви</h3>
+                            <h3 className="text-2xl font-black text-slate-900 mb-6 uppercase tracking-tighter">Нови Покриви</h3>
                             <ul className="space-y-4 mb-10 flex-grow">
                                 <li className="flex items-start gap-3 text-slate-700 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-green-500 shrink-0 mt-1" /> 
@@ -181,7 +180,7 @@ export default function Home() {
                                     <span>Тенекеджийски услуги</span>
                                 </li>
                             </ul>
-                            <a href="/ceni" className="inline-flex items-center text-xl font-black text-blue-600 group-hover:translate-x-2 transition-transform">
+                            <a href="/ceni" className="inline-flex items-center text-lg font-black text-blue-600 group-hover:translate-x-2 transition-transform">
                                 Виж Цени <ArrowRight className="ml-3 w-6 h-6" />
                             </a>
                         </div>
@@ -189,29 +188,29 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Authority Section */}
+            {/* Authority/Why Us Section */}
             <section className="py-24 bg-slate-900 text-white relative isolate overflow-hidden">
                 <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-600 rounded-full blur-[150px] opacity-10 -z-10 translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4">
                     <div className="flex flex-col lg:flex-row items-center gap-16">
-                        <div className="lg:w-1/2 space-y-8">
-                            <h2 className="text-4xl md:text-6xl font-black leading-tight uppercase tracking-tighter">Защо стотици клиенти избират нас?</h2>
-                            <p className="text-slate-400 text-xl font-medium">Ние сме доказан лидер в покривните услуги с над 15 години реален опит на терен.</p>
+                        <div className="lg:w-1/2 space-y-8 text-center lg:text-left">
+                            <h2 className="text-4xl md:text-6xl font-black leading-tight uppercase tracking-tighter">Лидер в покривните услуги</h2>
+                            <p className="text-slate-400 text-xl font-medium">С над 15 години реален опит, ние предлагаме качество, на което можете да разчитате.</p>
                             
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 pt-6">
                                 <div className="space-y-4">
-                                    <div className="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+                                    <div className="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center shadow-lg mx-auto lg:mx-0">
                                         <Zap className="w-7 h-7" />
                                     </div>
                                     <h4 className="text-xl font-black uppercase tracking-tight">Собствена Техника</h4>
-                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Скелета, транспорт и професионални инструменти за всякаква височина.</p>
+                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Разполагаме с всичко необходимо за работа на всякаква височина.</p>
                                 </div>
                                 <div className="space-y-4">
-                                    <div className="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center shadow-lg">
+                                    <div className="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center shadow-lg mx-auto lg:mx-0">
                                         <UserCheck className="w-7 h-7" />
                                     </div>
                                     <h4 className="text-xl font-black uppercase tracking-tight">Сертифициран Екип</h4>
-                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Всички наши майстори са с дългогодишен стаж и стриктно следят за качеството.</p>
+                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Всички наши майстори са с дългогодишен професионален стаж.</p>
                                 </div>
                             </div>
                         </div>
@@ -236,19 +235,19 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Promotions - CLEAN & INTERACTIVE */}
+            {/* Promotions Grid - CLEAN & HOVER REVEAL */}
             <section className="py-24 bg-slate-50">
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-16">
-                        <span className="text-blue-600 font-black tracking-widest text-xs uppercase mb-4 block">Актуални Предложения</span>
-                        <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter">Промоции през този месец</h2>
+                        <span className="text-blue-600 font-black tracking-widest text-xs uppercase mb-4 block">Актуални Оферти</span>
+                        <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter">Нашите Промоции</h2>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                         {[1, 2, 3, 4].map((num) => (
                             <div 
                                 key={num} 
-                                className="group relative aspect-[4/5] rounded-[2rem] overflow-hidden bg-slate-200 shadow-sm transition-all duration-500 hover:shadow-2xl hover:-translate-y-1 cursor-pointer"
+                                className="group relative aspect-[4/5] rounded-[2rem] overflow-hidden bg-slate-200 shadow-sm transition-all duration-500 hover:shadow-2xl cursor-pointer"
                             >
                                 <img 
                                     src={`/images/discount${num}.jpg`} 
@@ -256,8 +255,8 @@ export default function Home() {
                                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700" 
                                 />
                                 
-                                {/* Hover Only - Phone Reveal */}
-                                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6 bg-blue-600/5 backdrop-blur-[2px]">
+                                {/* HOVER REVEAL ONLY - NO FILTERS OR TEXT */}
+                                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6 backdrop-blur-[2px]">
                                     <a 
                                         href="tel:+359892041499"
                                         className="bg-white text-slate-900 px-6 py-4 rounded-xl font-black text-lg shadow-2xl flex items-center gap-3 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500"
@@ -272,7 +271,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Final CTA */}
+            {/* Final Monster CTA */}
             <section className="py-24 md:py-32 bg-white">
                 <div className="container mx-auto px-4">
                     <div className="relative bg-gradient-to-br from-blue-600 to-slate-900 rounded-[3rem] p-10 md:p-20 text-center text-white shadow-2xl overflow-hidden">
@@ -280,10 +279,10 @@ export default function Home() {
                         <div className="absolute bottom-0 right-0 w-80 h-80 bg-blue-400/20 rounded-full blur-[100px] translate-x-1/4 translate-y-1/4"></div>
                         
                         <div className="relative z-10 max-w-4xl mx-auto">
-                            <span className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-5 py-2 rounded-full text-[10px] font-black tracking-widest uppercase mb-8">Спешна Помощ и Оглед</span>
+                            <span className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-5 py-2 rounded-full text-[10px] font-black tracking-widest uppercase mb-8">Безплатен Оглед и Оферта</span>
                             <h2 className="text-4xl md:text-7xl font-black mb-10 leading-[1.1] uppercase tracking-tighter">Не чакайте следващия дъжд!</h2>
                             <p className="text-lg md:text-2xl text-blue-50 mb-14 font-medium opacity-90 max-w-2xl mx-auto">
-                                Обадете ни се сега за безплатна професионална консултация и оферта в рамките на деня.
+                                Свържете се с нас сега за професионална консултация и оферта в рамките на деня.
                             </p>
                             
                             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
