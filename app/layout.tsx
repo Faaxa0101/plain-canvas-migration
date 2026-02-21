@@ -9,9 +9,28 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-    title: "Ремонт на покриви София - ИРИС БИЛД ИНЖЕНЕРИНГ",
-    description: "Ремонт на покриви София и страната - професионален ремонт на покриви, хидроизолация на покриви и изграждане на нови покривни конструкции.",
-    keywords: "ремонт на покриви София, покривни ремонти, ремонт на покриви, ремонт на плосък покрив, ремонт покрив на блок, ремонт на скатен покрив, ремонт на покрив на къща, пренареждане на керемиди, ремонт на покриви цена, цена за ремонт на покрив, хидроизолация на покрив, хидроизолация на блок, хидроизолация на къща, битумна хидроизолация, цена за хидроизолация, фирма за хидроизолация, фирма за ремонт на покриви, ремонт на покриви София, ремонт на покриви град",
+    title: {
+        default: "Ремонт на покриви София - ИРИС БИЛД ИНЖЕНЕРИНГ",
+        template: "%s | ИРИС БИЛД ИНЖЕНЕРИНГ"
+    },
+    description: "Професионален ремонт на покриви в София и цялата страна. Хидроизолация, изграждане на нови покриви и тенекеджийски услуги с 15 години гаранция.",
+    keywords: ["ремонт на покриви", "ремонт на покриви София", "хидроизолация", "изграждане на покрив", "покривни услуги", "цени ремонт на покриви", "майстор за покриви"],
+    authors: [{ name: "ИРИС БИЛД ИНЖЕНЕРИНГ" }],
+    creator: "ИРИС БИЛД ИНЖЕНЕРИНГ",
+    publisher: "ИРИС БИЛД ИНЖЕНЕРИНГ",
+    formatDetection: {
+        email: false,
+        address: false,
+        telephone: false,
+    },
+    openGraph: {
+        title: "Ремонт на покриви София - ИРИС БИЛД ИНЖЕНЕРИНГ",
+        description: "Качествен ремонт на покриви с гаранция. Потърсете ни за безплатен оглед!",
+        url: 'https://iris-build.bg',
+        siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
+        locale: 'bg_BG',
+        type: 'website',
+    },
 };
 
 export default function RootLayout({
@@ -19,22 +38,61 @@ export default function RootLayout({
 }: Readonly<{
     children: React.ReactNode;
 }>) {
+    const jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "RoofingContractor",
+        "name": "ИРИС БИЛД ИНЖЕНЕРИНГ",
+        "image": "https://iris-build.bg/images/logo.jpg",
+        "url": "https://iris-build.bg",
+        "telephone": "+359892041499",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "София",
+            "addressLocality": "София",
+            "postalCode": "1000",
+            "addressCountry": "BG"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 42.6977,
+            "longitude": 23.3219
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
+        "priceRange": "$$"
+    };
+
     return (
         <html lang="bg">
             <head>
                 <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
                 <link rel="icon" href="/favicon.ico" type="image/x-icon" />
-
-                {/* CSS files migrated to public directory */}
+                
                 <link rel="stylesheet" href="/css/flexslider.css" type="text/css" media="all" />
                 <link rel="stylesheet" href="/css/owl.carousel.css" type="text/css" media="all" />
                 <link rel="stylesheet" href="/css/bootstrap.css" />
                 <link rel="stylesheet" href="/css/style.css" type="text/css" media="all" />
                 <link rel="stylesheet" href="/css/fontawesome-all.css" />
-
                 <link href="//fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&amp;subset=latin-ext" rel="stylesheet" />
             </head>
             <body className={`${inter.variable} font-sans antialiased text-gray-800 bg-slate-50`}>
+                <Script
+                    id="json-ld"
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+                />
                 {children}
 
                 {/* Scripts */}

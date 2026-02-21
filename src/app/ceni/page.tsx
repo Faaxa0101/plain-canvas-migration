@@ -1,6 +1,12 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { CheckCircle2, Phone, ArrowRight } from 'lucide-react';
+import { CheckCircle2, Phone } from 'lucide-react';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Цени за Ремонт на Покриви 2026",
+    description: "Актуални цени за ремонт на покриви с керемиди, хидроизолация и изграждане на нови покриви. Получете най-добрата оферта за вашия покрив днес.",
+};
 
 export default function Ceni() {
     const roofRepairServices = [
@@ -131,7 +137,7 @@ export default function Ceni() {
                     <div className="aspect-video overflow-hidden">
                         <img 
                             src={service.image} 
-                            alt={service.title} 
+                            alt={`${service.title} - Детайли и цена`} 
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
                     </div>

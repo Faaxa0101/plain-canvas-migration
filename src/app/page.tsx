@@ -216,7 +216,7 @@ export default function Home() {
 
                         <div className="lg:w-1/2 grid grid-cols-2 gap-4">
                             <div className="space-y-4 pt-10">
-                                <img src="/images/remont-pokrivi-a2.jpg" alt="Roof Work" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
+                                <img src="/images/remont-pokrivi-a2.jpg" alt="Майстори за ремонт на покриви в действие" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
                                 <div className="bg-[#ecc805] text-black p-8 rounded-[2rem] text-center shadow-xl">
                                     <div className="text-4xl font-black mb-1">15+</div>
                                     <div className="text-[10px] font-black uppercase tracking-widest opacity-80">Години Опит</div>
@@ -227,7 +227,7 @@ export default function Home() {
                                     <div className="text-4xl font-black mb-1">2100+</div>
                                     <div className="text-[10px] font-black uppercase tracking-widest opacity-80">Обекта</div>
                                 </div>
-                                <img src="/images/remont-pokrivi-a26.jpg" alt="Roof Quality" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
+                                <img src="/images/remont-pokrivi-a26.jpg" alt="Качествено завършен покрив - Ирис Билд" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
                             </div>
                         </div>
                     </div>
@@ -250,7 +250,7 @@ export default function Home() {
                             >
                                 <img 
                                     src={`/images/discount${num}.jpg`} 
-                                    alt="Roofing Promo" 
+                                    alt="Промоция за ремонт на покрив - Ирис Билд Инженеринг" 
                                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                                 />
                                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6 backdrop-blur-[2px]">
