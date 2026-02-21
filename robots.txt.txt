@@ -1,0 +1,12 @@
+# robots.txt for https://www.yourwebsite.com/
+
+User-agent: *
+Disallow: /private/
+Disallow: /tmp/
+Disallow: /backup/
+
+# Allow everything else
+Allow: /
+
+# Sitemap location (replace with your actual sitemap URL)
+Sitemap: https://www.yourwebsite.com/sitemap.xml
