@@ -1,6 +1,6 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Phone, CheckCircle2, Star, Shield, Zap, ArrowRight, UserCheck, HardHat, Hammer, Droplets } from 'lucide-react';
+import { Phone, CheckCircle2, Shield, Zap, ArrowRight, UserCheck, HardHat, Hammer, Droplets } from 'lucide-react';
 
 export default function Home() {
     return (
@@ -71,7 +71,6 @@ export default function Home() {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {/* Service 1 */}
                         <div className="group bg-slate-50 rounded-[2.5rem] p-10 border border-slate-100 hover:bg-slate-900 transition-all duration-500 hover:-translate-y-2 cursor-pointer relative overflow-hidden">
                             <div className="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
                                 <Hammer className="w-24 h-24 text-blue-500" />
@@ -88,7 +87,6 @@ export default function Home() {
                             </div>
                         </div>
 
-                        {/* Service 2 */}
                         <div className="group bg-slate-50 rounded-[2.5rem] p-10 border border-slate-100 hover:bg-slate-900 transition-all duration-500 hover:-translate-y-2 cursor-pointer relative overflow-hidden">
                             <div className="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
                                 <Droplets className="w-24 h-24 text-blue-500" />
@@ -105,7 +103,6 @@ export default function Home() {
                             </div>
                         </div>
 
-                        {/* Service 3 */}
                         <div className="group bg-slate-50 rounded-[2.5rem] p-10 border border-slate-100 hover:bg-slate-900 transition-all duration-500 hover:-translate-y-2 cursor-pointer relative overflow-hidden">
                             <div className="absolute top-0 right-0 p-6 opacity-10 group-hover:opacity-20 transition-opacity">
                                 <HardHat className="w-24 h-24 text-blue-500" />
@@ -215,23 +212,37 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Premium Promotions Section */}
+            {/* Promotions Grid */}
             <section className="py-24 sm:py-32 bg-slate-50">
                 <div className="container max-w-7xl mx-auto px-6 sm:px-8">
                     <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
                         <div className="inline-flex items-center gap-3 px-4 py-2 rounded-full bg-red-50 text-red-600 font-semibold mb-6">
-                            <i className="fas fa-tags"></i> Оферти
+                            <Zap className="w-4 h-4" /> Експресни Оферти
                         </div>
                         <h2 className="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight mb-6">
-                            Актуални промоции
+                            Изберете качеството
                         </h2>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
                         {[1, 2, 3, 4].map((num) => (
-                            <a href="tel:+359892041499" key={num} className="group relative rounded-[2rem] overflow-hidden shadow-sm hover:shadow-[0_20px_40px_rgba(0,0,0,0.08)] transition-all duration-500 block">
-                                <div className="aspect-[4/5] w-full bg-slate-200 relative">
-                                    <img src={`/images/discount${num}.jpg`} alt="Промоция" className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" />
+                            <a 
+                                href="tel:+359892041499" 
+                                key={num} 
+                                className="group relative rounded-[2rem] overflow-hidden shadow-sm hover:shadow-2xl transition-all duration-500 block aspect-[4/5] bg-slate-200"
+                            >
+                                <img 
+                                    src={`/images/discount${num}.jpg`} 
+                                    alt="Промоция" 
+                                    className="absolute inset-0 w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-1000" 
+                                />
+                                
+                                {/* Hover Effect: Only Phone Number */}
+                                <div className="absolute inset-0 bg-slate-900/40 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center p-6 backdrop-blur-[2px]">
+                                    <div className="bg-white text-slate-900 px-6 py-4 rounded-2xl font-black text-lg shadow-2xl transform translate-y-8 group-hover:translate-y-0 transition-all duration-500 flex items-center gap-3">
+                                        <Phone className="w-5 h-5 text-blue-600" />
+                                        0892 041 499
+                                    </div>
                                 </div>
                             </a>
                         ))}
