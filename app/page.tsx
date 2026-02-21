@@ -63,12 +63,12 @@ export default function Home() {
             </div>
             {/* //banner */}
 
-            {/* Redesigned content for high conversion */}
+            {/* Trust Bar */}
             <div className="bg-slate-50 py-12 border-b border-slate-100">
                 <div className="container mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                         <div className="flex items-center gap-5 justify-center md:justify-start">
-                            <div className="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center shadow-lg shrink-0">
+                            <div className="w-16 h-16 rounded-2xl bg-[#ecc805] text-black flex items-center justify-center shadow-lg shrink-0">
                                 <ShieldCheck className="w-8 h-8" />
                             </div>
                             <div>
@@ -77,7 +77,7 @@ export default function Home() {
                             </div>
                         </div>
                         <div className="flex items-center gap-5 justify-center md:justify-start">
-                            <div className="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center shadow-lg shrink-0">
+                            <div className="w-16 h-16 rounded-2xl bg-[#ecc805] text-black flex items-center justify-center shadow-lg shrink-0">
                                 <Clock className="w-8 h-8" />
                             </div>
                             <div>
@@ -86,7 +86,7 @@ export default function Home() {
                             </div>
                         </div>
                         <div className="flex items-center gap-5 justify-center md:justify-start">
-                            <div className="w-16 h-16 rounded-2xl bg-blue-600 text-white flex items-center justify-center shadow-lg shrink-0">
+                            <div className="w-16 h-16 rounded-2xl bg-[#ecc805] text-black flex items-center justify-center shadow-lg shrink-0">
                                 <Award className="w-8 h-8" />
                             </div>
                             <div>
@@ -98,24 +98,45 @@ export default function Home() {
                 </div>
             </div>
 
-            <section className="py-24 md:py-32 bg-white text-center">
+            {/* Redesigned content for high conversion */}
+            <section className="py-24 md:py-32 bg-white">
                 <div className="container mx-auto px-4">
-                    <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-12 uppercase tracking-tighter">Нашите Услуги</h2>
+                    <div className="text-center max-w-3xl mx-auto mb-20">
+                        <span className="text-[#ecc805] font-black tracking-widest text-xs uppercase mb-4 block">Нашите Услуги</span>
+                        <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 leading-none tracking-tighter uppercase">Професионални решения</h2>
+                        <div className="w-20 h-2 bg-[#ecc805] mx-auto rounded-full"></div>
+                    </div>
+
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-                        <div className="p-10 bg-slate-50 rounded-[2.5rem] hover:bg-white hover:shadow-2xl transition-all border border-transparent hover:border-slate-100">
-                             <Hammer className="w-12 h-12 text-blue-600 mb-6 mx-auto" />
-                             <h3 className="text-2xl font-black mb-4 uppercase">Ремонт</h3>
-                             <p className="text-slate-600 font-medium">Професионално пренареждане на керемиди и ремонт на скатни покриви.</p>
+                        <div className="group bg-slate-50 rounded-[2.5rem] p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
+                            <div className="w-20 h-20 bg-white text-[#ecc805] rounded-3xl flex items-center justify-center mb-10 shadow-sm group-hover:bg-[#ecc805] group-hover:text-black transition-all">
+                                <Hammer className="w-10 h-10" />
+                            </div>
+                            <h3 className="text-2xl font-black text-slate-900 mb-4 uppercase">Ремонт</h3>
+                            <p className="text-slate-600 font-medium mb-10">Професионално пренареждане на керемиди и ремонт на скатни покриви.</p>
+                            <a href="/ceni" className="mt-auto inline-flex items-center text-lg font-black text-[#ecc805] group-hover:translate-x-2 transition-transform">
+                                Виж Цени <ArrowRight className="ml-3 w-6 h-6" />
+                            </a>
                         </div>
-                        <div className="p-10 bg-slate-900 text-white rounded-[2.5rem] shadow-2xl">
-                             <Droplets className="w-12 h-12 text-blue-400 mb-6 mx-auto" />
-                             <h3 className="text-2xl font-black mb-4 uppercase">Хидроизолация</h3>
-                             <p className="text-slate-300 font-medium">Трайно решение за плоски покриви, тераси и основи.</p>
+                        <div className="group bg-slate-900 text-white rounded-[2.5rem] p-10 shadow-2xl flex flex-col">
+                            <div className="w-20 h-20 bg-white/10 text-[#ecc805] rounded-3xl flex items-center justify-center mb-10 shadow-sm group-hover:bg-[#ecc805] group-hover:text-black transition-all">
+                                <Droplets className="w-10 h-10" />
+                            </div>
+                            <h3 className="text-2xl font-black text-white mb-4 uppercase">Хидроизолация</h3>
+                            <p className="text-slate-300 font-medium mb-10">Трайно решение за плоски покриви, тераси и основи.</p>
+                            <a href="/ceni" className="mt-auto inline-flex items-center text-lg font-black text-white hover:text-[#ecc805] transition-colors">
+                                Виж Цени <ArrowRight className="ml-3 w-6 h-6" />
+                            </a>
                         </div>
-                        <div className="p-10 bg-slate-50 rounded-[2.5rem] hover:bg-white hover:shadow-2xl transition-all border border-transparent hover:border-slate-100">
-                             <Construction className="w-12 h-12 text-blue-600 mb-6 mx-auto" />
-                             <h3 className="text-2xl font-black mb-4 uppercase">Изграждане</h3>
-                             <p className="text-slate-600 font-medium">Проектиране и направа на изцяло нови покривни конструкции.</p>
+                        <div className="group bg-slate-50 rounded-[2.5rem] p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
+                            <div className="w-20 h-20 bg-white text-[#ecc805] rounded-3xl flex items-center justify-center mb-10 shadow-sm group-hover:bg-[#ecc805] group-hover:text-black transition-all">
+                                <Construction className="w-10 h-10" />
+                            </div>
+                            <h3 className="text-2xl font-black text-slate-900 mb-4 uppercase">Изграждане</h3>
+                            <p className="text-slate-600 font-medium mb-10">Проектиране и направа на изцяло нови покривни конструкции.</p>
+                            <a href="/ceni" className="mt-auto inline-flex items-center text-lg font-black text-[#ecc805] group-hover:translate-x-2 transition-transform">
+                                Виж Цени <ArrowRight className="ml-3 w-6 h-6" />
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -131,8 +152,8 @@ export default function Home() {
                             <div key={num} className="group relative aspect-[4/5] rounded-[2rem] overflow-hidden shadow-sm transition-all duration-500 hover:shadow-2xl">
                                 <img src={`/images/discount${num}.jpg`} alt="Promo" className="absolute inset-0 w-full h-full object-cover" />
                                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6 backdrop-blur-[2px]">
-                                    <a href="tel:+359892041499" className="bg-white text-slate-900 px-6 py-4 rounded-xl font-black text-lg shadow-2xl flex items-center gap-3 transform translate-y-4 group-hover:translate-y-0 transition-transform">
-                                        <Phone className="w-6 h-6 text-blue-600" />
+                                    <a href="tel:+359892041499" className="bg-[#ecc805] text-black px-6 py-4 rounded-xl font-black text-lg shadow-2xl flex items-center gap-3 transform translate-y-4 group-hover:translate-y-0 transition-transform">
+                                        <Phone className="w-6 h-6" />
                                         0892 041 499
                                     </a>
                                 </div>
@@ -142,11 +163,12 @@ export default function Home() {
                 </div>
             </section>
 
-            <section className="py-24 bg-blue-600 text-white text-center">
-                <div className="container mx-auto px-4">
+            <section className="py-24 bg-slate-900 text-white text-center relative overflow-hidden">
+                <div className="absolute top-0 left-0 w-full h-full bg-[#ecc805]/5 pointer-events-none"></div>
+                <div className="container mx-auto px-4 relative z-10">
                     <h2 className="text-4xl md:text-6xl font-black mb-8 uppercase tracking-tighter">Спешна нуждa от ремонт?</h2>
                     <p className="text-xl md:text-2xl mb-12 font-medium opacity-90 max-w-2xl mx-auto">Обадете ни се сега за безплатен оглед и професионална консултация.</p>
-                    <a href="tel:+359892041499" className="bg-white text-blue-600 px-12 py-6 rounded-2xl font-black text-2xl shadow-2xl hover:scale-105 transition-all inline-flex items-center gap-4">
+                    <a href="tel:+359892041499" className="bg-[#ecc805] text-black px-12 py-6 rounded-2xl font-black text-2xl shadow-2xl hover:scale-105 transition-all inline-flex items-center gap-4">
                         <Phone className="w-8 h-8" />
                         0892 041 499
                     </a>
