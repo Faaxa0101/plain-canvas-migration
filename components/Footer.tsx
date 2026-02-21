@@ -13,14 +13,14 @@ export default function Footer() {
                                 <div className="flex items-start gap-4">
                                     <Phone className="w-5 h-5 text-[#ecc805] shrink-0 mt-1" />
                                     <div>
-                                        <p className="text-slate-400 text-sm font-bold uppercase tracking-widest mb-1">Обадете ни се</p>
+                                        <p className="text-white/70 text-sm font-bold uppercase tracking-widest mb-1">Обадете ни се</p>
                                         <a href="tel:+359892041499" className="text-lg font-black hover:text-[#ecc805] transition-colors">0892 041 499</a>
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4">
                                     <Mail className="w-5 h-5 text-[#ecc805] shrink-0 mt-1" />
                                     <div>
-                                        <p className="text-slate-400 text-sm font-bold uppercase tracking-widest mb-1">Пишете ни</p>
+                                        <p className="text-white/70 text-sm font-bold uppercase tracking-widest mb-1">Пишете ни</p>
                                         <a href="mailto:elisacvetkova@abv.bg" className="text-lg font-black hover:text-[#ecc805] transition-colors break-all">elisacvetkova@abv.bg</a>
                                     </div>
                                 </div>
@@ -50,7 +50,7 @@ export default function Footer() {
 
                         <div>
                             <h3 className="text-xl font-black mb-8 uppercase tracking-tighter">ПОЛЕЗНО</h3>
-                            <div className="space-y-4 text-slate-400 font-medium">
+                            <div className="space-y-4 text-white/80 font-medium">
                                 <p>Можем да изготвим оферта за ремонт по телефона.</p>
                                 <p className="pt-4 border-t border-white/10">Обадете ни се за да реализираме безплатен оглед.</p>
                             </div>
@@ -66,8 +66,8 @@ export default function Footer() {
                 </div>
             </footer>
             <div className="bg-black py-8 border-t border-white/5">
-                <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm font-bold">
-                    <p>© 2026 made by <a href="https://maistor.faaxa.com" className="hover:text-[#ecc805] transition-colors">maistor.faaxa.com</a></p>
+                <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-white text-sm font-bold">
+                    <p>© 2026 made by <a href="https://maistor.faaxa.com" className="text-white hover:text-[#ecc805] transition-colors">maistor.faaxa.com</a></p>
                 </div>
             </div>
         </>
