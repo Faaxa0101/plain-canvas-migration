@@ -29,7 +29,7 @@ export default function Header() {
                         </div>
                         <div className="hidden sm:block">
                             <span className="block text-sm font-black text-slate-900 leading-none mb-1 uppercase tracking-tight">ИРИС БИЛД</span>
-                            <span className="block text-[10px] font-black text-blue-600 tracking-[0.2em] uppercase">ИНЖЕНЕРИНГ</span>
+                            <span className="block text-[10px] font-black text-[#efc802] tracking-[0.2em] uppercase">ИНЖЕНЕРИНГ</span>
                         </div>
                     </Link>
 
@@ -39,7 +39,7 @@ export default function Header() {
                             <li key={link.href}>
                                 <Link 
                                     href={link.href}
-                                    className="text-[12px] font-black text-slate-700 hover:text-blue-600 transition-colors tracking-widest uppercase relative"
+                                    className="text-[12px] font-black text-slate-700 hover:text-[#efc802] transition-colors tracking-widest uppercase relative"
                                 >
                                     {link.name}
                                 </Link>
@@ -50,7 +50,7 @@ export default function Header() {
                     <div className="flex items-center gap-4">
                         <a 
                             href="tel:+359892041499"
-                            className="hidden sm:flex items-center gap-2 bg-blue-600 text-white px-6 py-3 rounded-xl font-black text-xs hover:bg-slate-900 transition-all shadow-md active:scale-95"
+                            className="hidden sm:flex items-center gap-2 bg-[#efc802] text-black px-6 py-3 rounded-xl font-black text-xs hover:bg-slate-900 hover:text-white transition-all shadow-md active:scale-95"
                         >
                             <Phone className="w-4 h-4" />
                             <span>0892 041 499</span>
@@ -61,7 +61,7 @@ export default function Header() {
                             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                             aria-label="Toggle menu"
                         >
-                            {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+                            {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6 text-[#efc802]" />}
                         </button>
                     </div>
                 </nav>
@@ -69,13 +69,13 @@ export default function Header() {
 
             {/* Mobile Menu */}
             {isMobileMenuOpen && (
-                <div className="lg:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 p-8 space-y-6 shadow-xl">
+                <div className="lg:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 p-8 space-y-6 shadow-xl animate-in slide-in-from-top duration-300">
                     <ul className="flex flex-col gap-6">
                         {navLinks.map((link) => (
                             <li key={link.href}>
                                 <Link 
                                     href={link.href}
-                                    className="block text-2xl font-black text-slate-900 tracking-tight"
+                                    className="block text-2xl font-black text-slate-900 tracking-tight hover:text-[#efc802]"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                 >
                                     {link.name}
@@ -86,7 +86,7 @@ export default function Header() {
                     <div className="pt-6 border-t border-slate-100">
                         <a 
                             href="tel:+359892041499"
-                            className="flex items-center justify-center gap-3 bg-blue-600 text-white p-5 rounded-2xl font-black text-lg shadow-lg"
+                            className="flex items-center justify-center gap-3 bg-[#efc802] text-black p-5 rounded-2xl font-black text-lg shadow-lg"
                         >
                             <Phone className="w-6 h-6" />
                             ОБАДИ СЕ СЕГА
