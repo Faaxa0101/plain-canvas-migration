@@ -12,7 +12,8 @@ import {
     MessageSquare,
     Construction,
     Hammer,
-    Droplets
+    Droplets,
+    Play
 } from 'lucide-react';
 
 export default function Home() {
@@ -202,7 +203,7 @@ export default function Home() {
                                         <Zap className="w-7 h-7" />
                                     </div>
                                     <h4 className="text-xl font-black uppercase tracking-tight">Собствена Техника</h4>
-                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Разполагаме con всичко необходимо за работа на всякаква височина.</p>
+                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Разполагаме с всичко необходимо за работа на всякаква височина.</p>
                                 </div>
                                 <div className="space-y-4">
                                     <div className="w-14 h-14 bg-[#ecc805] text-black rounded-2xl flex items-center justify-center shadow-lg mx-auto lg:mx-0">
@@ -216,7 +217,7 @@ export default function Home() {
 
                         <div className="lg:w-1/2 grid grid-cols-2 gap-4">
                             <div className="space-y-4 pt-10">
-                                <img src="/images/remont-pokrivi-a2.jpg" alt="Roof Work" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
+                                <img src="/images/remont-pokrivi-a2.jpg" alt="Майстори за ремонт на покриви в действие" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
                                 <div className="bg-[#ecc805] text-black p-8 rounded-[2rem] text-center shadow-xl">
                                     <div className="text-4xl font-black mb-1">15+</div>
                                     <div className="text-[10px] font-black uppercase tracking-widest opacity-80">Години Опит</div>
@@ -227,8 +228,50 @@ export default function Home() {
                                     <div className="text-4xl font-black mb-1">2100+</div>
                                     <div className="text-[10px] font-black uppercase tracking-widest opacity-80">Обекта</div>
                                 </div>
-                                <img src="/images/remont-pokrivi-a26.jpg" alt="Roof Quality" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
+                                <img src="/images/remont-pokrivi-a26.jpg" alt="Качествено завършен покрив - Ирис Билд" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
                             </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* NEW: Video Showcase Section */}
+            <section className="py-24 bg-white relative overflow-hidden">
+                <div className="container mx-auto px-4">
+                    <div className="text-center max-w-3xl mx-auto mb-16">
+                        <span className="text-[#ecc805] font-black tracking-widest text-xs uppercase mb-4 block">Вижте ни в действие</span>
+                        <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter">Професионализъм в детайли</h2>
+                        <div className="w-20 h-2 bg-[#ecc805] mx-auto rounded-full mt-6"></div>
+                    </div>
+
+                    <div className="max-w-5xl mx-auto">
+                        <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-8 border-slate-50 bg-slate-900 group">
+                            <iframe 
+                                src="https://www.youtube.com/embed/JHNVnhxN_Ds?autoplay=0&rel=0" 
+                                title="IRIS BUILD ENGINEERING - Работа на терен"
+                                className="absolute inset-0 w-full h-full"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                allowFullScreen
+                            ></iframe>
+                        </div>
+                        
+                        <div className="mt-12 flex flex-col md:flex-row items-center justify-between gap-8 p-10 bg-slate-50 rounded-[2.5rem] border border-slate-100">
+                            <div className="flex items-center gap-6">
+                                <div className="w-16 h-16 bg-[#ecc805] rounded-2xl flex items-center justify-center shrink-0 shadow-lg">
+                                    <Play className="w-8 h-8 text-black fill-current" />
+                                </div>
+                                <div>
+                                    <h4 className="text-xl font-black text-slate-900 uppercase tracking-tight">Реални резултати</h4>
+                                    <p className="text-slate-500 font-bold">Вижте как преобразяваме всеки покрив стъпка по стъпка.</p>
+                                </div>
+                            </div>
+                            <a 
+                                href="tel:+359892041499" 
+                                className="flex items-center gap-3 bg-[#ecc805] text-black px-8 py-4 rounded-xl font-black text-sm hover:scale-105 transition-all shadow-xl"
+                            >
+                                <Phone className="w-5 h-5" />
+                                ПИТАЙТЕ НИ
+                            </a>
                         </div>
                     </div>
                 </div>
@@ -250,7 +293,7 @@ export default function Home() {
                             >
                                 <img 
                                     src={`/images/discount${num}.jpg`} 
-                                    alt="Roofing Promo" 
+                                    alt="Промоция за ремонт на покрив - Ирис Билд Инженеринг" 
                                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                                 />
                                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6 backdrop-blur-[2px]">
@@ -279,7 +322,7 @@ export default function Home() {
                             <span className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-5 py-2 rounded-full text-[10px] font-black tracking-widest uppercase mb-8">Безплатен Оглед и Оферта</span>
                             <h2 className="text-4xl md:text-7xl font-black mb-10 leading-[1.1] uppercase tracking-tighter">Не чакайте следващия дъжд!</h2>
                             <p className="text-lg md:text-2xl text-slate-300 mb-14 font-medium opacity-90 max-w-2xl mx-auto">
-                                Свържете се con нас сега за професионална консултация и оферта в рамките на деня.
+                                Свържете се с нас сега за професионална консултация и оферта в рамките на деня.
                             </p>
                             
                             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
