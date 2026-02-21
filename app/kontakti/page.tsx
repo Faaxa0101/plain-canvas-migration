@@ -29,11 +29,11 @@ export default function Contacts() {
 
             <section className="py-24">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
                         
                         {/* Contact Info Column */}
                         <div className="lg:col-span-5 space-y-8">
-                            <div className="bg-white p-10 rounded-[2.5rem] shadow-xl border border-slate-100 relative overflow-hidden group">
+                            <div className="h-full bg-white p-10 rounded-[2.5rem] shadow-xl border border-slate-100 relative overflow-hidden group">
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#efc802]/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
                                 
                                 <h2 className="text-2xl font-black text-slate-900 mb-8 uppercase tracking-tighter">Нашите Контакти</h2>
@@ -88,7 +88,7 @@ export default function Contacts() {
                         </div>
 
                         {/* Map Column */}
-                        <div className="lg:col-col-span-7 h-full min-h-[500px]">
+                        <div className="lg:col-span-7 min-h-[500px]">
                             <div className="w-full h-full bg-white rounded-[2.5rem] overflow-hidden shadow-2xl border-8 border-white relative group">
                                 <iframe 
                                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1500793.338685056!2d24.422323399278245!3d42.71987443489941!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40a8fec1c85bf089%3A0xa01269bf4c10!2sBulgaria!5e0!3m2!1sen!2sbg!4v1525273172823" 
