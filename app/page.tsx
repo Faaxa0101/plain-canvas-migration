@@ -136,7 +136,6 @@ export default function Home() {
 
                         {/* Service Card 2 - Highlighted */}
                         <div className="group bg-slate-900 rounded-[2.5rem] p-10 transition-all duration-500 hover:shadow-2xl flex flex-col relative overflow-hidden">
-                            <div className="absolute top-0 right-10 -translate-y-1/2 bg-[#ecc805] text-black text-[10px] font-black tracking-widest px-6 py-2 rounded-full uppercase z-10">Топ Продукт</div>
                             <div className="w-20 h-20 bg-white/10 text-[#ecc805] rounded-3xl flex items-center justify-center mb-10 backdrop-blur-md group-hover:bg-[#ecc805] group-hover:text-black transition-all">
                                 <Droplets className="w-10 h-10" />
                             </div>
@@ -148,7 +147,7 @@ export default function Home() {
                                 </li>
                                 <li className="flex items-start gap-3 text-slate-300 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#ecc805] shrink-0 mt-1" /> 
-                                    <span>Работа с течна гума</span>
+                                    <span>Работа con течна гума</span>
                                 </li>
                                 <li className="flex items-start gap-3 text-slate-300 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#ecc805] shrink-0 mt-1" /> 
@@ -203,7 +202,7 @@ export default function Home() {
                                         <Zap className="w-7 h-7" />
                                     </div>
                                     <h4 className="text-xl font-black uppercase tracking-tight">Собствена Техника</h4>
-                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Разполагаме с всичко необходимо за работа на всякаква височина.</p>
+                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Разполагаме con всичко необходимо за работа на всякаква височина.</p>
                                 </div>
                                 <div className="space-y-4">
                                     <div className="w-14 h-14 bg-[#ecc805] text-black rounded-2xl flex items-center justify-center shadow-lg mx-auto lg:mx-0">
@@ -235,7 +234,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* NEW: Video Showcase Section */}
+            {/* Video Showcase Section */}
             <section className="py-24 bg-white relative overflow-hidden">
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-16">
