@@ -7,6 +7,15 @@ import { cn } from '@/lib/utils';
 
 export default function Header() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+    const [isScrolled, setIsScrolled] = useState(false);
+
+    useEffect(() => {
+        const handleScroll = () => {
+            setIsScrolled(window.scrollY > 50);
+        };
+        window.addEventListener('scroll', handleScroll);
+        return () => window.removeEventListener('scroll', handleScroll);
+    }, []);
 
     const navLinks = [
         { name: 'НАЧАЛО', href: '/' },
@@ -17,11 +26,15 @@ export default function Header() {
     ];
 
     return (
-        <header className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-slate-200 py-3 shadow-sm">
+        <header className={cn(
+            "fixed top-0 left-0 right-0 z-[100] transition-all duration-300",
+            "bg-white border-b border-slate-100",
+            isScrolled ? "py-2 shadow-lg" : "py-4 shadow-sm"
+        )}>
             <div className="container mx-auto px-4 md:px-6">
                 <nav className="flex items-center justify-between">
                     <Link href="/" className="flex items-center gap-3 group">
-                        <div className="bg-white p-1 rounded-xl shadow-sm border border-slate-100 group-hover:scale-105 transition-transform">
+                        <div className="bg-white p-1 rounded-xl shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300">
                             <img 
                                 src="/images/logo.jpg" 
                                 alt="Iris Build Engineering Logo" 
@@ -40,7 +53,7 @@ export default function Header() {
                             <li key={link.href}>
                                 <Link 
                                     href={link.href}
-                                    className="text-sm font-bold text-slate-700 hover:text-blue-600 transition-colors tracking-wide"
+                                    className="text-xs font-black text-slate-700 hover:text-blue-600 transition-colors tracking-[0.1em] uppercase"
                                 >
                                     {link.name}
                                 </Link>
@@ -51,7 +64,7 @@ export default function Header() {
                     <div className="flex items-center gap-4">
                         <a 
                             href="tel:+359892041499"
-                            className="hidden sm:flex items-center gap-2 bg-slate-900 text-white px-5 py-2.5 rounded-full font-bold text-sm hover:bg-blue-600 transition-all hover:shadow-lg active:scale-95"
+                            className="hidden sm:flex items-center gap-3 bg-blue-600 text-white px-6 py-3 rounded-2xl font-black text-sm hover:bg-blue-700 transition-all hover:shadow-xl active:scale-95 shadow-[0_10px_20px_rgba(37,99,235,0.2)]"
                         >
                             <Phone className="w-4 h-4" />
                             <span>0892 041 499</span>
@@ -59,8 +72,9 @@ export default function Header() {
 
                         {/* Mobile Menu Toggle */}
                         <button 
-                            className="lg:hidden p-2 text-slate-900"
+                            className="lg:hidden p-2 text-slate-900 hover:bg-slate-50 rounded-xl transition-colors"
                             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                            aria-label="Toggle menu"
                         >
                             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
                         </button>
@@ -70,13 +84,13 @@ export default function Header() {
 
             {/* Mobile Menu Overlay */}
             {isMobileMenuOpen && (
-                <div className="lg:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 p-6 space-y-4 shadow-2xl animate-in slide-in-from-top-4 duration-300">
-                    <ul className="flex flex-col gap-4">
+                <div className="lg:hidden absolute top-full left-0 right-0 bg-white border-b border-slate-200 p-8 space-y-6 shadow-2xl animate-in slide-in-from-top-4 duration-300">
+                    <ul className="flex flex-col gap-6">
                         {navLinks.map((link) => (
                             <li key={link.href}>
                                 <Link 
                                     href={link.href}
-                                    className="block text-lg font-bold text-slate-800"
+                                    className="block text-xl font-black text-slate-900 tracking-tight"
                                     onClick={() => setIsMobileMenuOpen(false)}
                                 >
                                     {link.name}
@@ -84,12 +98,12 @@ export default function Header() {
                             </li>
                         ))}
                     </ul>
-                    <div className="pt-4 border-t border-slate-100">
+                    <div className="pt-6 border-t border-slate-100">
                         <a 
                             href="tel:+359892041499"
-                            className="flex items-center justify-center gap-3 bg-blue-600 text-white p-4 rounded-2xl font-black text-lg"
+                            className="flex items-center justify-center gap-3 bg-blue-600 text-white p-5 rounded-3xl font-black text-lg shadow-xl"
                         >
-                            <Phone className="w-5 h-5" />
+                            <Phone className="w-6 h-6" />
                             ОБАДИ СЕ СЕГА
                         </a>
                     </div>
