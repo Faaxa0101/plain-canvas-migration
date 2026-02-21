@@ -67,8 +67,7 @@ export default function Footer() {
             </footer>
             <div className="bg-black py-8 border-t border-white/5">
                 <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm font-bold">
-                    <p>© 2024 All rights reserved ® IRIS BUILD ENGINEERING</p>
-                    <p>Design by <a href="https://pokrivniteremonti.com" className="hover:text-[#ecc805]">pokrivniteremonti.com</a></p>
+                    <p>© 2026 made by <a href="https://maistor.faaxa.com" className="hover:text-[#ecc805] transition-colors">maistor.faaxa.com</a></p>
                 </div>
             </div>
         </>
