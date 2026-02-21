@@ -1,103 +1,113 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import type { Metadata } from 'next';
+import { Phone, ArrowRight, Camera } from 'lucide-react';
+
+export const metadata: Metadata = {
+    title: "Галерия Реализирани Обекти - ИРИС БИЛД ИНЖЕНЕРИНГ",
+    description: "Разгледайте снимки от нашите успешно завършени проекти за ремонт на покриви, хидроизолация и изграждане на нови покривни конструкции в цяла България. Доказано качество.",
+};
 
 export default function Gallery() {
     const images = [
-        { id: '1', type: 'cat-item-3', src: '/images/2021-1.jpg', alt: 'ремонт на покриви' },
-        { id: '2', type: 'cat-item-3', src: '/images/2021-2.jpg', alt: 'ремонт на покриви' },
-        { id: '3', type: 'cat-item-3', src: '/images/2021-3.jpg', alt: 'ремонт на покриви' },
-        { id: '4', type: 'cat-item-3', src: '/images/2021-4.jpg', alt: 'ремонт на покриви' },
-        { id: '5', type: 'cat-item-3', src: '/images/2021-5.jpg', alt: 'ремонт на покриви' },
-        { id: '6', type: 'cat-item-1', src: '/images/remont-pokrivi-a1.jpg', alt: 'ремонт на покриви' },
-        { id: '7', type: 'cat-item-1', src: '/images/2020-1.jpg', alt: 'ремонт на покриви' },
-        { id: '8', type: 'cat-item-1', src: '/images/2020-4.jpg', alt: 'ремонт на покриви' },
-        { id: '9', type: 'cat-item-1', src: '/images/2020-5.jpg', alt: 'ремонт на покриви' },
-        { id: '10', type: 'cat-item-1', src: '/images/2020-6.jpg', alt: 'ремонт на покриви' },
-        { id: '11', type: 'cat-item-1', src: '/images/2020-7.jpg', alt: 'ремонт на покриви' },
-        { id: '12', type: 'cat-item-1', src: '/images/2020-8.jpg', alt: 'ремонт на покриви' },
-        { id: '13', type: 'cat-item-1', src: '/images/2020-9.jpg', alt: 'ремонт на покриви' },
-        { id: '14', type: 'cat-item-1', src: '/images/2020-10.jpg', alt: 'ремонт на покриви' },
-        { id: '15', type: 'cat-item-1', src: '/images/2020-11.jpg', alt: 'ремонт на покриви' },
-        { id: '16', type: 'cat-item-1', src: '/images/2020-12.jpg', alt: 'ремонт на покриви' },
-        { id: '17', type: 'cat-item-1', src: '/images/2020-13.jpg', alt: 'ремонт на покриви' },
-        { id: '18', type: 'cat-item-1', src: '/images/remont-pokrivi-a2.jpg', alt: 'ремонт на покриви' },
-        { id: '19', type: 'cat-item-1', src: '/images/remont-pokrivi-a3.jpg', alt: 'ремонт на покриви' },
-        { id: '20', type: 'cat-item-1', src: '/images/remont-pokrivi-a4.jpg', alt: 'ремонт на покриви' },
-        { id: '21', type: 'cat-item-2', src: '/images/remont-pokrivi-a8.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '22', type: 'cat-item-1', src: '/images/remont-pokrivi-a5.jpg', alt: 'ремонт на покриви' },
-        { id: '23', type: 'cat-item-1', src: '/images/remont-pokrivi-a6.jpg', alt: 'ремонт на покриви' },
-        { id: '24', type: 'cat-item-1', src: '/images/remont-pokrivi-a7.jpg', alt: 'ремонт на покриви' },
-        { id: '25', type: 'cat-item-1', src: '/images/remont-pokrivi-a8.jpg', alt: 'ремонт на покриви' },
-        { id: '26', type: 'cat-item-2', src: '/images/remont-pokrivi-a10.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '27', type: 'cat-item-2', src: '/images/remont-pokrivi-a12.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '28', type: 'cat-item-1', src: '/images/remont-pokrivi-a9.jpg', alt: 'ремонт на покриви' },
-        { id: '29', type: 'cat-item-2', src: '/images/remont-pokrivi-a14.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '30', type: 'cat-item-1', src: '/images/remont-pokrivi-a10.jpg', alt: 'ремонт на покриви' },
-        { id: '31', type: 'cat-item-1', src: '/images/remont-pokrivi-a11.jpg', alt: 'ремонт на покриви' },
-        { id: '32', type: 'cat-item-1', src: '/images/remont-pokrivi-a12.jpg', alt: 'ремонт на покриви' },
-        { id: '33', type: 'cat-item-1', src: '/images/remont-pokrivi-a13.jpg', alt: 'ремонт на покриви' },
-        { id: '34', type: 'cat-item-2', src: '/images/remont-pokrivi-a21.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '35', type: 'cat-item-1', src: '/images/remont-pokrivi-a14.jpg', alt: 'ремонт на покриви' },
-        { id: '36', type: 'cat-item-2', src: '/images/remont-pokrivi-a22.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '37', type: 'cat-item-2', src: '/images/remont-pokrivi-a23.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '38', type: 'cat-item-1', src: '/images/remont-pokrivi-a15.jpg', alt: 'ремонт на покриви' },
-        { id: '39', type: 'cat-item-1', src: '/images/remont-pokrivi-a16.jpg', alt: 'ремонт на покриви' },
-        { id: '40', type: 'cat-item-1', src: '/images/remont-pokrivi-a17.jpg', alt: 'ремонт на покриви' },
-        { id: '41', type: 'cat-item-2', src: '/images/remont-pokrivi-a24.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '42', type: 'cat-item-1', src: '/images/remont-pokrivi-a18.jpg', alt: 'ремонт на покриви' },
-        { id: '43', type: 'cat-item-2', src: '/images/remont-pokrivi-a25.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '44', type: 'cat-item-2', src: '/images/remont-pokrivi-a26.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '45', type: 'cat-item-2', src: '/images/remont-pokrivi-a27.jpg', alt: 'Хидроизолация на покриви' },
-        { id: '46', type: 'cat-item-2', src: '/images/remont-pokrivi-a28.jpg', alt: 'Хидроизолация на покриви' },
+        { id: '1', type: 'cat-item-3', src: '/images/2021-1.jpg', alt: 'Професионален ремонт на покрив 2021 - Ирис Билд' },
+        { id: '2', type: 'cat-item-3', src: '/images/2021-2.jpg', alt: 'Завършен покрив с керемиди 2021' },
+        { id: '3', type: 'cat-item-3', src: '/images/2021-3.jpg', alt: 'Майсторско изпълнение на покрив 2021' },
+        { id: '4', type: 'cat-item-3', src: '/images/2021-4.jpg', alt: 'Детайл от ремонт на покрив 2021' },
+        { id: '5', type: 'cat-item-3', src: '/images/2021-5.jpg', alt: 'Цялостен ремонт на покрив 2021' },
+        { id: '6', type: 'cat-item-1', src: '/images/remont-pokrivi-a1.jpg', alt: 'Ремонт на скатен покрив София' },
+        { id: '7', type: 'cat-item-1', src: '/images/2020-1.jpg', alt: 'Ремонт на покрив на къща 2020' },
+        { id: '8', type: 'cat-item-1', src: '/images/2020-4.jpg', alt: 'Ремонт на покриви' },
+        { id: '9', type: 'cat-item-1', src: '/images/2020-5.jpg', alt: 'Ремонт на покриви' },
+        { id: '10', type: 'cat-item-1', src: '/images/2020-6.jpg', alt: 'Ремонт на покриви' },
+        { id: '11', type: 'cat-item-1', src: '/images/2020-7.jpg', alt: 'Ремонт на покриви' },
+        { id: '12', type: 'cat-item-1', src: '/images/2020-8.jpg', alt: 'Ремонт на покриви' },
+        { id: '13', type: 'cat-item-1', src: '/images/2020-9.jpg', alt: 'Ремонт на покриви' },
+        { id: '14', type: 'cat-item-1', src: '/images/2020-10.jpg', alt: 'Ремонт на покриви' },
+        { id: '15', type: 'cat-item-1', src: '/images/2020-11.jpg', alt: 'Ремонт на покриви' },
     ];
 
     return (
-        <>
+        <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="inner-banner"></div>
+            {/* Gallery Header Section */}
+            <div className="pt-32 pb-20 bg-slate-900 relative overflow-hidden">
+                <div className="absolute top-0 right-0 w-96 h-96 bg-[#ecc805]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
+                <div className="container mx-auto px-4 relative z-10 text-center">
+                    <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#ecc805] mb-6">Нашите Проекти</span>
+                    <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4">
+                        Реализирани Обекти
+                    </h1>
+                    <p className="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
+                        Разгледайте част от нашите над 2100 успешно завършени проекта в цялата страна.
+                    </p>
+                </div>
+            </div>
 
-            <section className="wthree-row w3-gallery py-sm-5 py-3" id="section3">
-                <div className="container-fluid py-md-5 py-3 text-center">
-                    <h3 className="heading text-center text-capitalize mb-5">РЕАЛИЗИРАНИ ОБЕКТИ</h3>
-                    <ul className="portfolio-categ filter mb-5 text-center">
-                        <li className="port-filter all active">
-                            <a href="#">ВИЖ ВСИЧКИ</a>
-                        </li>
-                        <li className="cat-item-3">
-                            <a href="#" title="Category 3">РЕМОНТИ ПРЕЗИ 2021</a>
-                        </li>
-                        <li className="cat-item-1">
-                            <a href="#" title="Category 1">РЕМОНТ НА ПОКРИВИ</a>
-                        </li>
-                        <li className="cat-item-2">
-                            <a href="#" title="Category 2">ХИДРОИЗОЛАЦИЯ НА ПОКРИВИ</a>
-                        </li>
-                    </ul>
-                    <ul className="portfolio-area clearfix">
+            <section className="py-24">
+                <div className="container mx-auto px-4">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                         {images.map((img) => (
-                            <li key={img.id} className="portfolio-item2" data-id={`id-${img.id}`} data-type={img.type}>
-                                <div>
-                                    <span className="image-block img-hover">
-                                        <a className="image-zoom" href={img.src} data-gal="prettyPhoto[gallery]">
-                                            <img src={img.src} className="img-fluid w3layouts agileits" alt={img.alt} />
-                                        </a>
+                            <div 
+                                key={img.id} 
+                                className="group relative aspect-square rounded-[2.5rem] overflow-hidden bg-white shadow-xl border border-slate-100"
+                            >
+                                <img 
+                                    src={img.src} 
+                                    alt={img.alt} 
+                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                                />
+                                <div className="absolute inset-0 bg-slate-900/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center p-8 backdrop-blur-[2px]">
+                                    <Camera className="w-12 h-12 text-[#ecc805] mb-4 transform -translate-y-4 group-hover:translate-y-0 transition-transform duration-500" />
+                                    <span className="text-white font-black text-center uppercase tracking-tighter text-lg leading-tight transform -translate-y-2 group-hover:translate-y-0 transition-transform duration-500 delay-75">
+                                        {img.alt}
                                     </span>
                                 </div>
-                            </li>
+                            </div>
                         ))}
-                    </ul>
+                    </div>
                 </div>
             </section>
 
-            <section className="project py-5 text-center">
-                <div className="container">
-                    <h3 className="text-capitalize mb-5">ИСКАТЕ ЛИ ДА ВИ ИЗГОТВИМ ОФЕРТА ПО ТЕЛЕФОНА?</h3>
-                    <a href="tel:+359892041499" className="text-uppercase">ОБАДЕТЕ НИ СЕ! <i className="fas fa-phone"></i> </a>
+            {/* High-Conversion CTA Section */}
+            <section className="py-24 bg-white border-t border-slate-100">
+                <div className="container mx-auto px-4">
+                    <div className="max-w-5xl mx-auto bg-slate-900 rounded-[3rem] p-12 md:p-20 text-white shadow-2xl relative overflow-hidden">
+                        <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#ecc805]/10 rounded-full blur-[100px] translate-x-1/4 translate-y-1/4"></div>
+                        
+                        <div className="flex flex-col lg:flex-row items-center justify-between gap-12 relative z-10">
+                            <div className="text-center lg:text-left">
+                                <h2 className="text-3xl md:text-5xl font-black mb-6 uppercase tracking-tighter leading-tight">
+                                    Харесва ли ви <br />
+                                    <span className="text-[#ecc805]">работата ни?</span>
+                                </h2>
+                                <p className="text-slate-400 text-lg font-medium max-w-md mx-auto lg:mx-0">
+                                    Вашият покрив може да изглежда по същия начин. Получете безплатна консултация още днес.
+                                </p>
+                            </div>
+                            
+                            <div className="flex flex-col gap-4 w-full lg:w-auto">
+                                <a 
+                                    href="tel:+359892041499" 
+                                    className="flex items-center justify-center gap-3 bg-[#ecc805] text-black px-10 py-6 rounded-2xl font-black text-xl hover:scale-105 transition-all shadow-xl active:scale-95"
+                                >
+                                    <Phone className="w-6 h-6" />
+                                    0892 041 499
+                                </a>
+                                <a 
+                                    href="/kontakti" 
+                                    className="flex items-center justify-center gap-3 bg-white/10 text-white px-10 py-6 rounded-2xl font-black text-xl hover:bg-white/20 transition-all border border-white/20"
+                                >
+                                    СВЪРЖЕТЕ СЕ С НАС <ArrowRight className="w-6 h-6 text-[#ecc805]" />
+                                </a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </section>
 
             <Footer />
-        </>
+        </div>
     );
 }
