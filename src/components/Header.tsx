@@ -6,16 +6,7 @@ import { Phone, Menu, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 export default function Header() {
-    const [isScrolled, setIsScrolled] = useState(false);
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-
-    useEffect(() => {
-        const handleScroll = () => {
-            setIsScrolled(window.scrollY > 20);
-        };
-        window.addEventListener('scroll', handleScroll);
-        return () => window.removeEventListener('scroll', handleScroll);
-    }, []);
 
     const navLinks = [
         { name: 'НАЧАЛО', href: '/' },
@@ -26,12 +17,7 @@ export default function Header() {
     ];
 
     return (
-        <header className={cn(
-            "fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b",
-            isScrolled 
-                ? "bg-white/80 backdrop-blur-md py-3 border-slate-200 shadow-sm" 
-                : "bg-transparent py-5 border-transparent"
-        )}>
+        <header className="fixed top-0 left-0 right-0 z-50 bg-white border-b border-slate-200 py-3 shadow-sm">
             <div className="container mx-auto px-4 md:px-6">
                 <nav className="flex items-center justify-between">
                     <Link href="/" className="flex items-center gap-3 group">
