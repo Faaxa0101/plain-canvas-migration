@@ -11,6 +11,7 @@ export default function Header() {
         { name: 'КОИ СМЕ НИЕ', href: '/remont' },
         { name: 'ЦЕНИ', href: '/ceni' },
         { name: 'ГАЛЕРИЯ', href: '/galeria' },
+        { name: 'БЛОГ', href: '/blog' },
         { name: 'КОНТАКТИ', href: '/kontakti' },
     ];
 
