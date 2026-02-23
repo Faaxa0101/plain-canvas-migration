@@ -1,5 +1,6 @@
+
 import Link from 'next/link';
-import { Phone, Mail, MapPin, ChevronRight } from 'lucide-react';
+import { Phone, Mail, ChevronRight } from 'lucide-react';
 
 export default function Footer() {
     return (
