@@ -9,6 +9,7 @@ export default function Header() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
     const navLinks = [
+        { name: 'УСЛУГИ', href: '/services' },
         { name: 'КОИ СМЕ НИЕ', href: '/remont' },
         { name: 'ЦЕНИ', href: '/ceni' },
         { name: 'ГАЛЕРИЯ', href: '/galeria' },
