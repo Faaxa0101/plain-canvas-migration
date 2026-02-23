@@ -4,8 +4,14 @@ import type { Metadata } from 'next';
 import { Phone, Mail, MapPin, Clock, ShieldCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: "Контакти - ИРИС БИЛД ИНЖЕНЕРИНГ | Безплатен Оглед",
-    description: "Свържете се с нас за безплатен оглед и оферта за ремонт на покрив. Обслужваме София и цялата страна 24/7. Професионално качество с гаранция.",
+    title: "Контакти за ремонт на покриви София, Варна, Бургас - Безплатен оглед",
+    description: "Свържете се с нас за безплатен оглед и оферта за ремонт на покриви в София, Варна, Бургас, Пловдив, Благоевград, Шумен и Враца. Работим 24/7.",
+    keywords: [
+        "ремонт на покриви контакти", 
+        "майстор за покриви софия", 
+        "ремонт на покриви благоевград", 
+        "ремонт на покриви враца"
+    ],
 };
 
 export default function Contacts() {
@@ -19,10 +25,10 @@ export default function Contacts() {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Свържете се с нас</span>
                     <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4">
-                        Готови сме да помогнем
+                        Ремонт на покриви в цяла България
                     </h1>
                     <p className="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
-                        Потърсете ни за безплатна консултация, оглед или авариен ремонт на вашия покрив.
+                        Потърсете ни за ремонт на покриви в София, Пловдив, Варна, Бургас, Благоевград, Шумен и Враца.
                     </p>
                 </div>
             </div>
@@ -46,7 +52,7 @@ export default function Contacts() {
                                         <div>
                                             <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Телефон за връзка</p>
                                             <a href="tel:+359892041499" className="text-2xl font-black text-slate-900 hover:text-[#efc802] transition-colors">0892 041 499</a>
-                                            <p className="text-sm text-slate-500 font-medium mt-1">Обадете ни се за експресна оферта</p>
+                                            <p className="text-sm text-slate-500 font-medium mt-1">Обадете ни се за ремонт на покрив в София и страната</p>
                                         </div>
                                     </div>
 
@@ -66,8 +72,8 @@ export default function Contacts() {
                                         </div>
                                         <div>
                                             <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Район на действие</p>
-                                            <p className="text-xl font-black text-slate-900 uppercase">София и цялата страна</p>
-                                            <p className="text-sm text-slate-500 font-medium mt-1">Работим във всички населени места</p>
+                                            <p className="text-xl font-black text-slate-900 uppercase">София, Пловдив, Варна, Бургас и страната</p>
+                                            <p className="text-sm text-slate-500 font-medium mt-1">Работим във всички населени места в България</p>
                                         </div>
                                     </div>
                                 </div>
@@ -98,7 +104,7 @@ export default function Contacts() {
                                     style={{ border: 0 }} 
                                     allowFullScreen 
                                     loading="lazy"
-                                    title="Област на обслужване"
+                                    title="Ремонт на покриви София и страната"
                                     className="grayscale group-hover:grayscale-0 transition-all duration-700"
                                 ></iframe>
                             </div>
@@ -119,7 +125,7 @@ export default function Contacts() {
                             <span className="text-[#efc802]">експресна оферта</span>
                         </h3>
                         <p className="text-slate-400 text-lg mb-12 font-medium max-w-xl mx-auto leading-relaxed">
-                            Не губете време в чакане. Обадете се директно на нашите майстори и получете цена веднага по телефона.
+                            Не губете време в чакане. Обадете се за ремонт на покриви в София, Варна, Бургас, Пловдив, Шумен, Благоевград и Враца.
                         </p>
                         
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-6">

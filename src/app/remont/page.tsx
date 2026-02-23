@@ -15,8 +15,14 @@ import {
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: "За Нас - ИРИС БИЛД ИНЖЕНЕРИНГ | 15+ Години Опит",
-    description: "Научете повече за екипа на Ирис Билд Инженеринг. Професионални майстори за ремонт на покриви с над 2100 успешно завършени обекта в цяла България.",
+    title: "Лидер в ремонт на покриви София и страната - ИРИС БИЛД ИНЖЕНЕРИНГ",
+    description: "Научете повече за Ирис Билд Инженеринг - експерти в ремонт на покриви в София, Варна, Бургас и страната. Над 15 години опит и хиляди доволни клиенти.",
+    keywords: [
+        "ремонт на покриви фирма", 
+        "майстори за покриви варна", 
+        "ремонт на покриви бургас", 
+        "ремонт на покриви пловдив"
+    ],
 };
 
 export default function Remont() {
@@ -30,10 +36,10 @@ export default function Remont() {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#ecc805] mb-6">Кои сме ние</span>
                     <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4">
-                        ИРИС БИЛД ИНЖЕНЕРИНГ
+                        Експертен Ремонт на Покриви
                     </h1>
                     <p className="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
-                        Повече от 15 години изграждаме сигурност и уют над главите на нашите клиенти.
+                        Повече от 15 години извършваме професионален ремонт на покриви в София, Пловдив, Варна, Бургас и страната.
                     </p>
                 </div>
             </div>
@@ -44,24 +50,24 @@ export default function Remont() {
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
                         <div className="space-y-8">
                             <h2 className="text-3xl md:text-5xl font-black text-slate-900 uppercase tracking-tighter border-l-8 border-[#ecc805] pl-6 leading-none">
-                                Лидер в Покривните <br /> Ремонти
+                                Лидер в Ремонта на <br /> Покриви София
                             </h2>
                             <p className="text-slate-600 text-lg font-medium leading-relaxed">
-                                Ние сме специализирана строителна фирма с фокус върху изграждането, ремонта и хидроизолацията на покривни конструкции. Нашата мисия е да предоставим безкомпромисно качество, което устоява на времето и природата.
+                                Ние сме специализирана строителна фирма с фокус върху изграждането, ремонта и хидроизолацията на покривни конструкции. Работим в София, Варна, Бургас, Пловдив, Шумен, Благоевград и Враца.
                             </p>
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                                 <div className="flex items-start gap-4 p-6 bg-slate-50 rounded-3xl border border-slate-100">
                                     <ShieldCheck className="w-8 h-8 text-[#ecc805] shrink-0" />
                                     <div>
                                         <h4 className="font-black text-slate-900 uppercase tracking-tight mb-1">Сигурност</h4>
-                                        <p className="text-slate-500 text-sm font-bold leading-tight">Пълна писмена гаранция за всеки обект.</p>
+                                        <p className="text-slate-500 text-sm font-bold leading-tight">Пълна писмена гаранция за ремонт на покрив.</p>
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4 p-6 bg-slate-50 rounded-3xl border border-slate-100">
                                     <Zap className="w-8 h-8 text-[#ecc805] shrink-0" />
                                     <div>
                                         <h4 className="font-black text-slate-900 uppercase tracking-tight mb-1">Скорост</h4>
-                                        <p className="text-slate-500 text-sm font-bold leading-tight">Експресно изпълнение без компромиси.</p>
+                                        <p className="text-slate-500 text-sm font-bold leading-tight">Експресно изпълнение в цяла България.</p>
                                     </div>
                                 </div>
                             </div>
@@ -69,8 +75,8 @@ export default function Remont() {
                         <div className="relative group">
                             <div className="absolute -inset-4 bg-[#ecc805]/20 rounded-[3rem] blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
                             <div className="relative grid grid-cols-2 gap-4">
-                                <img src="/images/remont-pokrivi-a2.jpg" alt="Майстори на покрив" className="rounded-[2.5rem] w-full aspect-square object-cover shadow-2xl border-4 border-white" />
-                                <img src="/images/remont-pokrivi-a1.jpg" alt="Завършен покрив" className="rounded-[2.5rem] w-full aspect-square object-cover shadow-2xl border-4 border-white mt-12" />
+                                <img src="/images/remont-pokrivi-a2.jpg" alt="Ремонт на покриви Пловдив" className="rounded-[2.5rem] w-full aspect-square object-cover shadow-2xl border-4 border-white" />
+                                <img src="/images/remont-pokrivi-a1.jpg" alt="Ремонт на покриви Варна" className="rounded-[2.5rem] w-full aspect-square object-cover shadow-2xl border-4 border-white mt-12" />
                             </div>
                         </div>
                     </div>
@@ -107,7 +113,7 @@ export default function Remont() {
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-20">
                         <span className="text-[#ecc805] font-black tracking-widest text-xs uppercase mb-4 block">Защо да ни се доверите?</span>
-                        <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 leading-none tracking-tighter uppercase">Ние сме най-добрите</h2>
+                        <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 leading-none tracking-tighter uppercase">Ние сме най-добрите в ремонт на покриви</h2>
                         <div className="w-20 h-2 bg-[#ecc805] mx-auto rounded-full"></div>
                     </div>
 
@@ -118,7 +124,7 @@ export default function Remont() {
                             </div>
                             <h3 className="text-xl font-black mb-4 uppercase tracking-tighter">Собствен Екип</h3>
                             <p className="text-slate-500 font-bold leading-relaxed">
-                                Не използваме прекупвачи. Всички наши майстори са на трудов договор и с дългогодишен стаж.
+                                Не използваме прекупвачи. Всички наши майстори са с дългогодишен професионален стаж в ремонт на покриви.
                             </p>
                         </div>
                         <div className="p-10 rounded-[2.5rem] bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-2xl transition-all duration-500 group">
@@ -127,7 +133,7 @@ export default function Remont() {
                             </div>
                             <h3 className="text-xl font-black mb-4 uppercase tracking-tighter">Собствена Техника</h3>
                             <p className="text-slate-500 font-bold leading-relaxed">
-                                Разполагаме с камиони, скелета и професионални машини, което ни прави независими и по-бързи.
+                                Разполагаме с камиони и скелета, което ни прави независими и по-бързи в София, Варна и Бургас.
                             </p>
                         </div>
                         <div className="p-10 rounded-[2.5rem] bg-slate-50 border border-slate-100 hover:bg-white hover:shadow-2xl transition-all duration-500 group">
@@ -136,7 +142,7 @@ export default function Remont() {
                             </div>
                             <h3 className="text-xl font-black mb-4 uppercase tracking-tighter">Най-добри цени</h3>
                             <p className="text-slate-500 font-bold leading-relaxed">
-                                Директни цени от изпълнител без излишни оскъпявания. Офертата ни е крайна и без скрити такси.
+                                Директни цени за ремонт на покриви от изпълнител без излишни оскъпявания.
                             </p>
                         </div>
                     </div>
@@ -153,14 +159,14 @@ export default function Remont() {
                             <span className="text-[#ecc805]">професионалния опит!</span>
                         </h3>
                         <p className="text-slate-400 text-lg mb-12 font-medium max-w-xl mx-auto">
-                            Вашият нов покрив е само на едно телефонно обаждане разстояние. Получете безплатен оглед още днес.
+                            Вашият нов покрив е само на едно телефонно обаждане разстояние. Обслужваме София, Варна, Бургас и страната.
                         </p>
                         <a 
                             href="tel:+359892041499" 
                             className="inline-flex items-center gap-4 bg-[#ecc805] text-black px-12 py-6 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
                         >
                             <Phone className="w-8 h-8" />
-                            ОБАДЕТЕ НИ СЕ СЕГА!
+                            ОБАДЕТЕТЕ НИ СЕ СЕГА!
                         </a>
                     </div>
                 </div>

@@ -104,7 +104,7 @@ export default function Home() {
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-20">
                         <span className="text-[#ecc805] font-black tracking-widest text-xs uppercase mb-4 block">Нашите Услуги</span>
-                        <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 leading-none tracking-tighter uppercase">Професионални решения</h2>
+                        <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-6 leading-none tracking-tighter uppercase">Професионални решения за ремонт на покриви</h2>
                         <div className="w-20 h-2 bg-[#ecc805] mx-auto rounded-full"></div>
                     </div>
 
@@ -147,7 +147,7 @@ export default function Home() {
                                 </li>
                                 <li className="flex items-start gap-3 text-slate-300 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#ecc805] shrink-0 mt-1" /> 
-                                    <span>Работа con течна гума</span>
+                                    <span>Работа с течна гума</span>
                                 </li>
                                 <li className="flex items-start gap-3 text-slate-300 font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#ecc805] shrink-0 mt-1" /> 
@@ -193,8 +193,8 @@ export default function Home() {
                 <div className="container mx-auto px-4">
                     <div className="flex flex-col lg:flex-row items-center gap-16">
                         <div className="lg:w-1/2 space-y-8 text-center lg:text-left">
-                            <h2 className="text-4xl md:text-6xl font-black leading-tight uppercase tracking-tighter">Лидер в покривните услуги</h2>
-                            <p className="text-slate-400 text-xl font-medium">С над 15 години реален опит, ние предлагаме качество, на което можете да разчитате.</p>
+                            <h2 className="text-4xl md:text-6xl font-black leading-tight uppercase tracking-tighter">Лидер в покривните услуги в цяла България</h2>
+                            <p className="text-slate-400 text-xl font-medium">Обслужваме София, Пловдив, Варна, Бургас, Благоевград, Шумен, Враца и страната.</p>
                             
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 pt-6">
                                 <div className="space-y-4">
@@ -202,7 +202,7 @@ export default function Home() {
                                         <Zap className="w-7 h-7" />
                                     </div>
                                     <h4 className="text-xl font-black uppercase tracking-tight">Собствена Техника</h4>
-                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Разполагаме con всичко необходимо за работа на всякаква височина.</p>
+                                    <p className="text-slate-500 text-sm leading-relaxed font-bold">Разполагаме с всичко необходимо за професионален ремонт на покриви.</p>
                                 </div>
                                 <div className="space-y-4">
                                     <div className="w-14 h-14 bg-[#ecc805] text-black rounded-2xl flex items-center justify-center shadow-lg mx-auto lg:mx-0">
@@ -216,7 +216,7 @@ export default function Home() {
 
                         <div className="lg:w-1/2 grid grid-cols-2 gap-4">
                             <div className="space-y-4 pt-10">
-                                <img src="/images/remont-pokrivi-a2.jpg" alt="Майстори за ремонт на покриви в действие" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
+                                <img src="/images/remont-pokrivi-a2.jpg" alt="Майстори за ремонт на покриви София" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
                                 <div className="bg-[#ecc805] text-black p-8 rounded-[2rem] text-center shadow-xl">
                                     <div className="text-4xl font-black mb-1">15+</div>
                                     <div className="text-[10px] font-black uppercase tracking-widest opacity-80">Години Опит</div>
@@ -227,7 +227,7 @@ export default function Home() {
                                     <div className="text-4xl font-black mb-1">2100+</div>
                                     <div className="text-[10px] font-black uppercase tracking-widest opacity-80">Обекта</div>
                                 </div>
-                                <img src="/images/remont-pokrivi-a26.jpg" alt="Качествено завършен покрив - Ирис Билд" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
+                                <img src="/images/remont-pokrivi-a26.jpg" alt="Качествен ремонт на покриви Пловдив" className="rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-4 border-white/5" />
                             </div>
                         </div>
                     </div>
@@ -239,7 +239,7 @@ export default function Home() {
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-16">
                         <span className="text-[#ecc805] font-black tracking-widest text-xs uppercase mb-4 block">Вижте ни в действие</span>
-                        <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter">Професионализъм в детайли</h2>
+                        <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter">Експертен ремонт на покриви</h2>
                         <div className="w-20 h-2 bg-[#ecc805] mx-auto rounded-full mt-6"></div>
                     </div>
 
@@ -247,7 +247,7 @@ export default function Home() {
                         <div className="relative aspect-video rounded-[3rem] overflow-hidden shadow-2xl border-8 border-slate-50 bg-slate-900 group">
                             <iframe 
                                 src="https://www.youtube.com/embed/JHNVnhxN_Ds?autoplay=0&rel=0" 
-                                title="IRIS BUILD ENGINEERING - Работа на терен"
+                                title="IRIS BUILD ENGINEERING - Ремонт на покриви в цяла България"
                                 className="absolute inset-0 w-full h-full"
                                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
                                 allowFullScreen
@@ -260,8 +260,8 @@ export default function Home() {
                                     <Play className="w-8 h-8 text-black fill-current" />
                                 </div>
                                 <div>
-                                    <h4 className="text-xl font-black text-slate-900 uppercase tracking-tight">Реални резултати</h4>
-                                    <p className="text-slate-500 font-bold">Вижте как преобразяваме всеки покрив стъпка по стъпка.</p>
+                                    <h4 className="text-xl font-black text-slate-900 uppercase tracking-tight">Работим в цялата страна</h4>
+                                    <p className="text-slate-500 font-bold">София, Пловдив, Варна, Бургас, Благоевград, Шумен, Враца.</p>
                                 </div>
                             </div>
                             <a 
@@ -281,7 +281,7 @@ export default function Home() {
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-16">
                         <span className="text-[#ecc805] font-black tracking-widest text-xs uppercase mb-4 block">Актуални Оферти</span>
-                        <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter">Нашите Промоции</h2>
+                        <h2 className="text-4xl font-black text-slate-900 uppercase tracking-tighter">Промоции за ремонт на покриви</h2>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -292,7 +292,7 @@ export default function Home() {
                             >
                                 <img 
                                     src={`/images/discount${num}.jpg`} 
-                                    alt="Промоция за ремонт на покрив - Ирис Билд Инженеринг" 
+                                    alt="Промоция за ремонт на покриви 2026" 
                                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
                                 />
                                 <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6 backdrop-blur-[2px]">
@@ -318,10 +318,10 @@ export default function Home() {
                         <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#ecc805]/10 rounded-full blur-[100px] translate-x-1/4 translate-y-1/4"></div>
                         
                         <div className="relative z-10 max-w-4xl mx-auto">
-                            <span className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-5 py-2 rounded-full text-[10px] font-black tracking-widest uppercase mb-8">Безплатен Оглед и Оферта</span>
+                            <span className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-5 py-2 rounded-full text-[10px] font-black tracking-widest uppercase mb-8">Безплатен Оглед и Оферта за цяла България</span>
                             <h2 className="text-4xl md:text-7xl font-black mb-10 leading-[1.1] uppercase tracking-tighter">Не чакайте следващия дъжд!</h2>
                             <p className="text-lg md:text-2xl text-slate-300 mb-14 font-medium opacity-90 max-w-2xl mx-auto">
-                                Свържете се с нас сега за професионална консултация и оферта в рамките на деня.
+                                Свържете се с нас за експресен ремонт на покриви в София, Пловдив, Варна, Бургас и страната.
                             </p>
                             
                             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">

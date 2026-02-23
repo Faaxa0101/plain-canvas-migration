@@ -4,8 +4,15 @@ import { CheckCircle2, Phone } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Цени за Ремонт на Покриви 2026",
-    description: "Актуални цени за ремонт на покриви с керемиди, хидроизолация и изграждане на нови покриви. Получете най-добрата оферта за вашия покрив днес.",
+    title: "Цени за ремонт на покриви София, Варна, Бургас - Актуални 2026",
+    description: "Вижте нашите актуални цени за ремонт на покриви в София, Варна, Бургас, Пловдив и цяла България. Най-добро съотношение цена-качество с гаранция.",
+    keywords: [
+        "ремонт на покриви цени", 
+        "цени ремонт на покриви софия", 
+        "цени ремонт на покриви варна", 
+        "цени ремонт на покриви бургас", 
+        "хидроизолация цени"
+    ],
 };
 
 export default function Ceni() {
@@ -137,7 +144,7 @@ export default function Ceni() {
                     <div className="aspect-video overflow-hidden">
                         <img 
                             src={service.image} 
-                            alt={`${service.title} - Детайли и цена`} 
+                            alt={`${service.title} - Ремонт на покриви цени`} 
                             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                         />
                     </div>
@@ -184,10 +191,10 @@ export default function Ceni() {
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#ecc805]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10">
                     <h1 className="text-4xl md:text-6xl font-black text-white text-center uppercase tracking-tighter mb-4">
-                        Актуални Цени
+                        Цени за Ремонт на Покриви
                     </h1>
                     <p className="text-[#ecc805] text-center font-black tracking-[0.2em] uppercase text-xs">
-                        Най-доброто съотношение качество - цена
+                        Най-добрите цени за София, Варна, Бургас и цяла България
                     </p>
                 </div>
             </div>
@@ -196,21 +203,21 @@ export default function Ceni() {
                 <div className="container mx-auto px-4">
                     <div className="mb-20">
                         <h2 className="text-3xl font-black text-slate-900 mb-12 uppercase tracking-tighter border-l-8 border-[#ecc805] pl-6">
-                            Ремонт на покриви с керемиди
+                            Ремонт на покриви София - Цени с керемиди
                         </h2>
                         {renderGrid(roofRepairServices)}
                     </div>
 
                     <div className="mb-20">
                         <h2 className="text-3xl font-black text-slate-900 mb-12 uppercase tracking-tighter border-l-8 border-[#ecc805] pl-6">
-                            Изграждане и услуги
+                            Изграждане на покриви Варна и Бургас
                         </h2>
                         {renderGrid(specializedServices)}
                     </div>
 
                     <div className="mb-20">
                         <h2 className="text-3xl font-black text-slate-900 mb-12 uppercase tracking-tighter border-l-8 border-[#ecc805] pl-6">
-                            Хидроизолация на покриви
+                            Хидроизолация на покриви Пловдив и страната
                         </h2>
                         {renderGrid(hydroServices)}
                     </div>
@@ -226,14 +233,14 @@ export default function Ceni() {
                             <span className="text-[#ecc805]">оферта по телефона?</span>
                         </h3>
                         <p className="text-slate-400 text-lg mb-12 font-medium max-w-xl mx-auto">
-                            Спестете време и получете професионална консултация веднага.
+                            Спестете време и получете професионална консултация веднага за всяка точка на България.
                         </p>
                         <a 
                             href="tel:+359892041499" 
                             className="inline-flex items-center gap-4 bg-[#ecc805] text-black px-12 py-6 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
                         >
                             <Phone className="w-8 h-8" />
-                            ОБАДЕТЕ НИ СЕ!
+                            ОБАДЕТЕТЕ НИ СЕ!
                         </a>
                     </div>
                 </div>

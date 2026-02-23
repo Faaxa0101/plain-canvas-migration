@@ -4,27 +4,32 @@ import type { Metadata } from 'next';
 import { Phone, ArrowRight, Camera } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: "Галерия Реализирани Обекти - ИРИС БИЛД ИНЖЕНЕРИНГ",
-    description: "Разгледайте снимки от нашите успешно завършени проекти за ремонт на покриви, хидроизолация и изграждане на нови покривни конструкции в цяла България. Доказано качество.",
+    title: "Галерия ремонт на покриви София, Пловдив, Варна - Нашите обекти",
+    description: "Разгледайте снимки от нашите завършени обекти за ремонт на покриви в София, Пловдив, Варна и Бургас. Доказано качество и професионализъм.",
+    keywords: [
+        "ремонт на покриви снимки", 
+        "галерия ремонт на покриви", 
+        "завършени обекти покриви"
+    ],
 };
 
 export default function Gallery() {
     const images = [
-        { id: '1', type: 'cat-item-3', src: '/images/2021-1.jpg', alt: 'Професионален ремонт на покрив 2021 - Ирис Билд' },
-        { id: '2', type: 'cat-item-3', src: '/images/2021-2.jpg', alt: 'Завършен покрив с керемиди 2021' },
-        { id: '3', type: 'cat-item-3', src: '/images/2021-3.jpg', alt: 'Майсторско изпълнение на покрив 2021' },
-        { id: '4', type: 'cat-item-3', src: '/images/2021-4.jpg', alt: 'Детайл от ремонт на покрив 2021' },
-        { id: '5', type: 'cat-item-3', src: '/images/2021-5.jpg', alt: 'Цялостен ремонт на покрив 2021' },
-        { id: '6', type: 'cat-item-1', src: '/images/remont-pokrivi-a1.jpg', alt: 'Ремонт на скатен покрив София' },
-        { id: '7', type: 'cat-item-1', src: '/images/2020-1.jpg', alt: 'Ремонт на покрив на къща 2020' },
-        { id: '8', type: 'cat-item-1', src: '/images/2020-4.jpg', alt: 'Ремонт на покриви' },
-        { id: '9', type: 'cat-item-1', src: '/images/2020-5.jpg', alt: 'Ремонт на покриви' },
-        { id: '10', type: 'cat-item-1', src: '/images/2020-6.jpg', alt: 'Ремонт на покриви' },
-        { id: '11', type: 'cat-item-1', src: '/images/2020-7.jpg', alt: 'Ремонт на покриви' },
-        { id: '12', type: 'cat-item-1', src: '/images/2020-8.jpg', alt: 'Ремонт на покриви' },
-        { id: '13', type: 'cat-item-1', src: '/images/2020-9.jpg', alt: 'Ремонт на покриви' },
-        { id: '14', type: 'cat-item-1', src: '/images/2020-10.jpg', alt: 'Ремонт на покриви' },
-        { id: '15', type: 'cat-item-1', src: '/images/2020-11.jpg', alt: 'Ремонт на покриви' },
+        { id: '1', type: 'cat-item-3', src: '/images/2021-1.jpg', alt: 'Ремонт на покриви София 2021' },
+        { id: '2', type: 'cat-item-3', src: '/images/2021-2.jpg', alt: 'Ремонт на покриви Пловдив 2021' },
+        { id: '3', type: 'cat-item-3', src: '/images/2021-3.jpg', alt: 'Ремонт на покриви Варна 2021' },
+        { id: '4', type: 'cat-item-3', src: '/images/2021-4.jpg', alt: 'Ремонт на покриви Бургас 2021' },
+        { id: '5', type: 'cat-item-3', src: '/images/2021-5.jpg', alt: 'Ремонт на покриви Благоевград 2021' },
+        { id: '6', type: 'cat-item-1', src: '/images/remont-pokrivi-a1.jpg', alt: 'Ремонт на покриви Шумен' },
+        { id: '7', type: 'cat-item-1', src: '/images/2020-1.jpg', alt: 'Ремонт на покриви Враца' },
+        { id: '8', type: 'cat-item-1', src: '/images/2020-4.jpg', alt: 'Качествен ремонт на покриви' },
+        { id: '9', type: 'cat-item-1', src: '/images/2020-5.jpg', alt: 'Майстори за ремонт на покриви' },
+        { id: '10', type: 'cat-item-1', src: '/images/2020-6.jpg', alt: 'Изграждане на нови покриви' },
+        { id: '11', type: 'cat-item-1', src: '/images/2020-7.jpg', alt: 'Хидроизолация на покриви' },
+        { id: '12', type: 'cat-item-1', src: '/images/2020-8.jpg', alt: 'Ремонт на покриви цени' },
+        { id: '13', type: 'cat-item-1', src: '/images/2020-9.jpg', alt: 'Покривни ремонти България' },
+        { id: '14', type: 'cat-item-1', src: '/images/2020-10.jpg', alt: 'Ремонт на покрив на къща' },
+        { id: '15', type: 'cat-item-1', src: '/images/2020-11.jpg', alt: 'Спешен ремонт на покрив' },
     ];
 
     return (
@@ -40,7 +45,7 @@ export default function Gallery() {
                         Реализирани Обекти
                     </h1>
                     <p className="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
-                        Разгледайте част от нашите над 2100 успешно завършени проекта в цялата страна.
+                        Разгледайте нашите проекти за ремонт на покриви в София, Варна, Бургас, Пловдив и цялата страна.
                     </p>
                 </div>
             </div>
@@ -83,7 +88,7 @@ export default function Gallery() {
                                     <span className="text-[#ecc805]">работата ни?</span>
                                 </h2>
                                 <p className="text-slate-400 text-lg font-medium max-w-md mx-auto lg:mx-0">
-                                    Вашият покрив може да изглежда по същия начин. Получете безплатна консултация още днес.
+                                    Вашият покрив може да бъде следващият ни успех. Обслужваме София, Пловдив, Варна и Бургас.
                                 </p>
                             </div>
                             
