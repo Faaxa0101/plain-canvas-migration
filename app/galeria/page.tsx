@@ -1,31 +1,42 @@
+'use client';
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import type { Metadata } from 'next';
-import { Phone, ArrowRight, Camera } from 'lucide-react';
+import { useState } from 'react';
+import { Phone, ArrowRight, Camera, Filter } from 'lucide-react';
 
-export const metadata: Metadata = {
-    title: "Галерия Реализирани Обекти - ИРИС БИЛД ИНЖЕНЕРИНГ",
-    description: "Разгледайте снимки от нашите успешно завършени проекти за ремонт на покриви, хидроизолация и изграждане на нови покривни конструкции в цяла България. Доказано качество.",
-};
+const IMAGES = [
+    { id: '1', type: 'repair', src: '/images/2021-1.jpg', alt: 'Ремонт на покриви София 2021' },
+    { id: '2', type: 'repair', src: '/images/2021-2.jpg', alt: 'Ремонт на покриви Пловдив 2021' },
+    { id: '3', type: 'repair', src: '/images/2021-3.jpg', alt: 'Ремонт на покриви Варна 2021' },
+    { id: '4', type: 'repair', src: '/images/2021-4.jpg', alt: 'Ремонт на покриви Бургас 2021' },
+    { id: '5', type: 'repair', src: '/images/2021-5.jpg', alt: 'Ремонт на покриви Благоевград 2021' },
+    { id: '6', type: 'repair', src: '/images/remont-pokrivi-a1.jpg', alt: 'Професионален ремонт на покрив' },
+    { id: '7', type: 'repair', src: '/images/2020-1.jpg', alt: 'Ремонт на покриви Враца' },
+    { id: '8', type: 'repair', src: '/images/2020-4.jpg', alt: 'Качествен ремонт на покриви' },
+    { id: '9', type: 'repair', src: '/images/2020-5.jpg', alt: 'Майстори за ремонт на покриви' },
+    { id: '10', type: 'new', src: '/images/2020-6.jpg', alt: 'Изграждане на нови покриви' },
+    { id: '11', type: 'repair', src: '/images/2020-7.jpg', alt: 'Хидроизолация на покриви' },
+    { id: '12', type: 'new', src: '/images/2020-8.jpg', alt: 'Ремонт на покриви цени' },
+    { id: '13', type: 'repair', src: '/images/2020-9.jpg', alt: 'Покривни ремонти България' },
+    { id: '14', type: 'repair', src: '/images/2020-10.jpg', alt: 'Ремонт на покрив на къща' },
+    { id: '15', type: 'repair', src: '/images/2020-11.jpg', alt: 'Спешен ремонт на покрив' },
+    { id: '16', type: 'new', src: '/images/remont-pokrivi-a2.jpg', alt: 'Нова покривна конструкция' },
+    { id: '17', type: 'new', src: '/images/remont-pokrivi-a26.jpg', alt: 'Завършен обект с керемиди' },
+];
+
+const CATEGORIES = [
+    { id: 'all', name: 'Всички' },
+    { id: 'repair', name: 'Ремонт на покриви' },
+    { id: 'new', name: 'Нови покриви' },
+];
 
 export default function Gallery() {
-    const images = [
-        { id: '1', type: 'cat-item-3', src: '/images/2021-1.jpg', alt: 'Професионален ремонт на покрив 2021 - Ирис Билд' },
-        { id: '2', type: 'cat-item-3', src: '/images/2021-2.jpg', alt: 'Завършен покрив с керемиди 2021' },
-        { id: '3', type: 'cat-item-3', src: '/images/2021-3.jpg', alt: 'Майсторско изпълнение на покрив 2021' },
-        { id: '4', type: 'cat-item-3', src: '/images/2021-4.jpg', alt: 'Детайл от ремонт на покрив 2021' },
-        { id: '5', type: 'cat-item-3', src: '/images/2021-5.jpg', alt: 'Цялостен ремонт на покрив 2021' },
-        { id: '6', type: 'cat-item-1', src: '/images/remont-pokrivi-a1.jpg', alt: 'Ремонт на скатен покрив София' },
-        { id: '7', type: 'cat-item-1', src: '/images/2020-1.jpg', alt: 'Ремонт на покрив на къща 2020' },
-        { id: '8', type: 'cat-item-1', src: '/images/2020-4.jpg', alt: 'Ремонт на покриви' },
-        { id: '9', type: 'cat-item-1', src: '/images/2020-5.jpg', alt: 'Ремонт на покриви' },
-        { id: '10', type: 'cat-item-1', src: '/images/2020-6.jpg', alt: 'Ремонт на покриви' },
-        { id: '11', type: 'cat-item-1', src: '/images/2020-7.jpg', alt: 'Ремонт на покриви' },
-        { id: '12', type: 'cat-item-1', src: '/images/2020-8.jpg', alt: 'Ремонт на покриви' },
-        { id: '13', type: 'cat-item-1', src: '/images/2020-9.jpg', alt: 'Ремонт на покриви' },
-        { id: '14', type: 'cat-item-1', src: '/images/2020-10.jpg', alt: 'Ремонт на покриви' },
-        { id: '15', type: 'cat-item-1', src: '/images/2020-11.jpg', alt: 'Ремонт на покриви' },
-    ];
+    const [activeCategory, setActiveCategory] = useState('all');
+
+    const filteredImages = activeCategory === 'all' 
+        ? IMAGES 
+        : IMAGES.filter(img => img.type === activeCategory);
 
     return (
         <div className="min-h-screen bg-slate-50">
@@ -35,23 +46,48 @@ export default function Gallery() {
             <div className="pt-32 pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#ecc805]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
-                    <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#ecc805] mb-6">Нашите Проекти</span>
+                    <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#ecc805] mb-6">Доказано Качество</span>
                     <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4">
                         Реализирани Обекти
                     </h1>
                     <p className="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
-                        Разгледайте част от нашите над 2100 успешно завършени проекта в цялата страна.
+                        Разгледайте нашите проекти за ремонт на покриви в София, Варна, Бургас, Пловдив и цялата страна.
                     </p>
                 </div>
             </div>
 
+            {/* Category Filter Section */}
+            <div className="bg-white border-b border-slate-100 sticky top-[72px] z-50">
+                <div className="container mx-auto px-4 py-6">
+                    <div className="flex flex-wrap items-center justify-center gap-4">
+                        <div className="flex items-center gap-2 mr-4 text-slate-400 font-black text-xs uppercase tracking-widest">
+                            <Filter className="w-4 h-4" /> Филтрирай:
+                        </div>
+                        {CATEGORIES.map((cat) => (
+                            <button
+                                key={cat.id}
+                                onClick={() => setActiveCategory(cat.id)}
+                                className={`px-6 py-3 rounded-full font-black text-xs uppercase tracking-widest transition-all duration-300 ${
+                                    activeCategory === cat.id
+                                    ? 'bg-[#ecc805] text-black shadow-lg shadow-[#ecc805]/20'
+                                    : 'bg-slate-50 text-slate-500 hover:bg-slate-100'
+                                }`}
+                            >
+                                {cat.name}
+                            </button>
+                        ))}
+                    </div>
+                </div>
+            </div>
+
+            {/* Gallery Grid */}
             <section className="py-24">
                 <div className="container mx-auto px-4">
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        {images.map((img) => (
+                        {filteredImages.map((img) => (
                             <div 
                                 key={img.id} 
-                                className="group relative aspect-square rounded-[2.5rem] overflow-hidden bg-white shadow-xl border border-slate-100"
+                                className="group relative aspect-square rounded-[2.5rem] overflow-hidden bg-white shadow-xl border border-slate-100 animate-in fade-in zoom-in duration-500"
                             >
                                 <img 
                                     src={img.src} 
@@ -67,6 +103,11 @@ export default function Gallery() {
                             </div>
                         ))}
                     </div>
+                    {filteredImages.length === 0 && (
+                        <div className="text-center py-20">
+                            <p className="text-slate-400 font-bold">Няма намерени снимки в тази категория.</p>
+                        </div>
+                    )}
                 </div>
             </section>
 
@@ -83,7 +124,7 @@ export default function Gallery() {
                                     <span className="text-[#ecc805]">работата ни?</span>
                                 </h2>
                                 <p className="text-slate-400 text-lg font-medium max-w-md mx-auto lg:mx-0">
-                                    Вашият покрив може да изглежда по същия начин. Получете безплатна консултация още днес.
+                                    Вашият покрив може да бъде следващият ни успех. Обслужваме София, Пловдив, Варна и Бургас.
                                 </p>
                             </div>
                             
