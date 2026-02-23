@@ -1,7 +1,8 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import { Calendar, User, ChevronRight, ArrowRight } from 'lucide-react';
+import { Calendar, User, ArrowRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -79,10 +80,10 @@ export default function BlogPage() {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Експертно мнение</span>
                     <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4">
-                        Блог и Съвети
+                        Блог и Съвети за Ремонт на Покриви
                     </h1>
                     <p className="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
-                        Всичко, което трябва да знаете за вашия покрив - от цени до избор на материали.
+                        Всичко за ремонта на покриви в София, Пловдив, Варна и страната - от цени до избор на материали.
                     </p>
                 </div>
             </div>

@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Phone, Calendar, User, ArrowLeft, Clock, ShieldCheck, CheckCircle2 } from 'lucide-react';
@@ -5,7 +6,6 @@ import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
-// Static data for individual blog posts
 const BLOG_POSTS: Record<string, any> = {
     'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia': {
         title: 'Как да изберем правилния майстор за ремонт на покриви в София?',
@@ -103,7 +103,7 @@ const BLOG_POSTS: Record<string, any> = {
         date: '20 Април, 2026',
         image: 'https://picsum.photos/seed/blog7/1200/600',
         content: `
-            <p><strong>Ремонтът на покриви във Варна и Бургас</strong> изисква материали с висока устойчивост на корозия заради соления морски въздух.</p>
+            <p><strong>Ремонтът на покриви във Варна и Бургас</strong> изисква материали with висока устойчивост на корозия заради соления морски въздух.</p>
             
             <h2>Морският климат</h2>
             <p>Влагата по Черноморието е много по-висока, което изисква перфектно изпълнена хидроизолация и дишащи мембрани.</p>
