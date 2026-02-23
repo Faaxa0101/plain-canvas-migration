@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { Phone, Mail, MapPin, ChevronRight } from 'lucide-react';
 
@@ -33,8 +34,11 @@ export default function Footer() {
                                 <Link className="flex items-center gap-2 font-bold hover:text-[#ecc805] transition-colors" href="/">
                                     <ChevronRight className="w-4 h-4 text-[#ecc805]" /> НАЧАЛО
                                 </Link>
-                                <Link className="flex items-center gap-2 font-bold hover:text-[#ecc805] transition-colors" href="/remont">
-                                    <ChevronRight className="w-4 h-4 text-[#ecc805]" /> КОИ СМЕ НИЕ
+                                <Link className="flex items-center gap-2 font-bold hover:text-[#ecc805] transition-colors" href="/services">
+                                    <ChevronRight className="w-4 h-4 text-[#ecc805]" /> УСЛУГИ
+                                </Link>
+                                <Link className="flex items-center gap-2 font-bold hover:text-[#ecc805] transition-colors" href="/za-nas">
+                                    <ChevronRight className="w-4 h-4 text-[#ecc805]" /> ЗА НАС
                                 </Link>
                                 <Link className="flex items-center gap-2 font-bold hover:text-[#ecc805] transition-colors" href="/ceni">
                                     <ChevronRight className="w-4 h-4 text-[#ecc805]" /> ЦЕНИ

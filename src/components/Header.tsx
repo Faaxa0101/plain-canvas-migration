@@ -10,7 +10,7 @@ export default function Header() {
 
     const navLinks = [
         { name: 'УСЛУГИ', href: '/services' },
-        { name: 'КОИ СМЕ НИЕ', href: '/remont' },
+        { name: 'ЗА НАС', href: '/za-nas' },
         { name: 'ЦЕНИ', href: '/ceni' },
         { name: 'ГАЛЕРИЯ', href: '/galeria' },
         { name: 'БЛОГ', href: '/blog' },

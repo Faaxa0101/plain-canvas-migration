@@ -732,6 +732,12 @@ video {
 .top-6 {
   top: 1.5rem;
 }
+.-bottom-10 {
+  bottom: -2.5rem;
+}
+.-left-10 {
+  left: -2.5rem;
+}
 .isolate {
   isolation: isolate;
 }
@@ -1999,6 +2005,9 @@ video {
 .text-white\/80 {
   color: rgb(255 255 255 / 0.8);
 }
+.text-black\/70 {
+  color: rgb(0 0 0 / 0.7);
+}
 .underline-offset-4 {
   text-underline-offset: 4px;
 }
@@ -2330,6 +2339,11 @@ video {
 .hover\:shadow-\[0_0_0_1px_hsl\(var\(--sidebar-accent\)\)\]:hover {
   --tw-shadow: 0 0 0 1px hsl(var(--sidebar-accent));
   --tw-shadow-colored: 0 0 0 1px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+.hover\:shadow-xl:hover {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 .hover\:grayscale-0:hover {
