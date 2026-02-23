@@ -1,7 +1,7 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Phone, CheckCircle2, ShieldCheck, ArrowLeft, Clock, Award, Hammer, Droplets, Construction, Wind, Home, Zap } from 'lucide-react';
+import { Phone, CheckCircle2, ShieldCheck, ArrowLeft, ArrowRight, Clock, Award, Hammer, Droplets, Construction, Wind, Home, Zap } from 'lucide-react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -69,7 +69,7 @@ const SERVICE_DATA: Record<string, any> = {
             <p>Ние не просто лепим воалит – ние подготвяме основата перфектно. Почистването, грундирането и детайлното изпълнение на ъгли и бордове са това, което ни отличава от конкуренцията. Лошо изпълнената хидроизолация е пари, хвърлени на вятъра.</p>
 
             <h2>Технически спецификации</h2>
-            <p>Работим с материали на General Membrane, Salanbo и други сертифицирани производители. Гарантираме устойчивост на температури от -20°C до +120°C.</p>
+            <p>Работим с материали на General Membrane, Salanbo and други сертифицирани производители. Гарантираме устойчивост на температури от -20°C до +120°C.</p>
         `
     },
     'novi-pokrivi': {
