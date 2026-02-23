@@ -1,3 +1,41 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "service-repair",
+      "description": "Professional roof repair process",
+      "imageUrl": "https://picsum.photos/seed/repair-1/1200/800",
+      "imageHint": "roofing repair"
+    },
+    {
+      "id": "service-hydro",
+      "description": "Hydro-insulation application",
+      "imageUrl": "https://picsum.photos/seed/hydro-1/1200/800",
+      "imageHint": "waterproofing roof"
+    },
+    {
+      "id": "service-new",
+      "description": "New roof construction",
+      "imageUrl": "https://picsum.photos/seed/new-1/1200/800",
+      "imageHint": "new roof"
+    },
+    {
+      "id": "service-metal",
+      "description": "Sheet metal roofing details",
+      "imageUrl": "https://picsum.photos/seed/metal-1/1200/800",
+      "imageHint": "metal roofing"
+    },
+    {
+      "id": "service-attic",
+      "description": "Attic space renovation",
+      "imageUrl": "https://picsum.photos/seed/attic-1/1200/800",
+      "imageHint": "attic room"
+    },
+    {
+      "id": "service-emergency",
+      "description": "Emergency roof leak repair",
+      "imageUrl": "https://picsum.photos/seed/emergency-1/1200/800",
+      "imageHint": "roof leak"
+    }
+  ]
 }

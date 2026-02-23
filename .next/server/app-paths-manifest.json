@@ -3,5 +3,6 @@
   "/kontakti/page": "app/kontakti/page.js",
   "/galeria/page": "app/galeria/page.js",
   "/blog/page": "app/blog/page.js",
-  "/blog/[slug]/page": "app/blog/[slug]/page.js"
+  "/blog/[slug]/page": "app/blog/[slug]/page.js",
+  "/services/page": "app/services/page.js"
 }
