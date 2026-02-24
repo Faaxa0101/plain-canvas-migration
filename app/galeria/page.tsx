@@ -5,27 +5,7 @@ import Footer from '@/components/Footer';
 import { useState } from 'react';
 import { Phone, ArrowRight, Camera } from 'lucide-react';
 
-const IMAGES = [
-    { id: '1', type: 'repair', src: '/images/2021-1.jpg', alt: 'Ремонт на покриви София 2021' },
-    { id: '2', type: 'repair', src: '/images/2021-2.jpg', alt: 'Ремонт на покриви Пловдив 2021' },
-    { id: '3', type: 'repair', src: '/images/2021-3.jpg', alt: 'Ремонт на покриви Варна 2021' },
-    { id: '4', type: 'repair', src: '/images/2021-4.jpg', alt: 'Ремонт на покриви Бургас 2021' },
-    { id: '5', type: 'repair', src: '/images/2021-5.jpg', alt: 'Ремонт на покриви Благоевград 2021' },
-    { id: '6', type: 'repair', src: '/images/remont-pokrivi-a1.jpg', alt: 'Професионален ремонт на покрив' },
-    { id: '7', type: 'repair', src: '/images/2020-1.jpg', alt: 'Ремонт на покриви Враца' },
-    { id: '8', type: 'repair', src: '/images/2020-4.jpg', alt: 'Качествен ремонт на покриви' },
-    { id: '9', type: 'repair', src: '/images/2020-5.jpg', alt: 'Майстори за ремонт на покриви' },
-    { id: '10', type: 'new', src: '/images/2020-6.jpg', alt: 'Изграждане на нови покриви' },
-    { id: '11', type: 'hydro', src: '/images/2020-7.jpg', alt: 'Хидроизолация на покриви София' },
-    { id: '12', type: 'new', src: '/images/2020-8.jpg', alt: 'Ремонт на покриви цени' },
-    { id: '13', type: 'repair', src: '/images/2020-9.jpg', alt: 'Покривни ремонти България' },
-    { id: '14', type: 'repair', src: '/images/2020-10.jpg', alt: 'Ремонт на покрив на къща' },
-    { id: '15', type: 'repair', src: '/images/2020-11.jpg', alt: 'Спешен ремонт на покрив' },
-    { id: '16', type: 'new', src: '/images/remont-pokrivi-a2.jpg', alt: 'Нова покривна конструкция' },
-    { id: '17', type: 'new', src: '/images/remont-pokrivi-a26.jpg', alt: 'Завършен обект с керемиди' },
-    { id: '18', type: 'hydro', src: 'https://picsum.photos/seed/hydro-gal-1/800/800', alt: 'Хидроизолация на плосък покрив' },
-    { id: '19', type: 'hydro', src: 'https://picsum.photos/seed/hydro-gal-2/800/800', alt: 'Течна гума за тераса' },
-];
+const IMAGES: any[] = [];
 
 const CATEGORIES = [
     { id: 'all', name: 'ВИЖ ВСИЧКИ' },
@@ -40,7 +20,7 @@ export default function Gallery() {
     const filteredImages = activeCategory === 'all' 
         ? IMAGES 
         : activeCategory === '2021'
-            ? IMAGES.filter(img => img.alt.includes('2021'))
+            ? IMAGES.filter(img => img.alt?.includes('2021'))
             : IMAGES.filter(img => img.type === activeCategory);
 
     return (
@@ -61,7 +41,7 @@ export default function Gallery() {
                 </div>
             </div>
 
-            {/* Redesigned Category Filter Section to match screenshot */}
+            {/* Category Filter Section */}
             <div className="bg-white border-b border-slate-100 z-50">
                 <div className="container mx-auto px-4 py-8">
                     <div className="flex flex-wrap items-center justify-center gap-4 md:gap-8">
@@ -107,7 +87,11 @@ export default function Gallery() {
                     </div>
                     {filteredImages.length === 0 && (
                         <div className="text-center py-20">
-                            <p className="text-slate-400 font-bold">Няма намерени снимки в тази категория.</p>
+                            <div className="w-20 h-20 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                                <Camera className="w-10 h-10 text-slate-300" />
+                            </div>
+                            <p className="text-slate-400 font-black uppercase tracking-widest text-sm">Галерията се обновява...</p>
+                            <p className="text-slate-400 font-medium mt-2">Очаквайте скоро новите ни проекти.</p>
                         </div>
                     )}
                 </div>
