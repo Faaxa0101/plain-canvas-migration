@@ -62,7 +62,7 @@ export default function Gallery() {
             </div>
 
             {/* Redesigned Category Filter Section to match screenshot */}
-            <div className="bg-white border-b border-slate-100 sticky top-[72px] z-50">
+            <div className="bg-white border-b border-slate-100 z-50">
                 <div className="container mx-auto px-4 py-8">
                     <div className="flex flex-wrap items-center justify-center gap-4 md:gap-8">
                         {CATEGORIES.map((cat) => (

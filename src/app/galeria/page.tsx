@@ -62,7 +62,7 @@ export default function Gallery() {
             </div>
 
             {/* Redesigned Category Filter Section to match screenshot */}
-            <div className="bg-white border-b border-slate-100 sticky top-[72px] z-50">
+            <div className="bg-white border-b border-slate-100 z-50">
                 <div className="container mx-auto px-4 py-8">
                     <div className="flex flex-wrap items-center justify-center gap-4 md:gap-8">
                         {CATEGORIES.map((cat) => (
@@ -133,7 +133,7 @@ export default function Gallery() {
                             <div className="flex flex-col gap-4 w-full lg:w-auto">
                                 <a 
                                     href="tel:+359892041499" 
-                                    className="flex items-center justify-center gap-3 bg-[#efc802] text-black px-10 py-6 rounded-2xl font-black text-xl hover:scale-105 transition-all shadow-xl active:scale-95"
+                                    className="flex items-center justify-center gap-3 bg-[#efc802] text-black px-10 py-6 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-xl active:scale-95"
                                 >
                                     <Phone className="w-6 h-6" />
                                     0892 041 499
