@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: "Цени за ремонт на покриви София, Варна, Бургас - Актуални 2026",
-    description: "Вижте нашите актуални цени за ремонт на покриви в София, Варна, Бургас, Пловдив и цяла България. Най-добро съотношение цена-качество con гаранция.",
+    description: "Вижте нашите актуални цени за ремонт на покриви в София, Варна, Бургас, Пловдив и цяла България. Най-добро съотношение цена-качество с гаранция.",
     keywords: [
         "ремонт на покриви цени", 
         "цени ремонт на покриви софия", 
@@ -40,7 +40,7 @@ export default function Ceni() {
                 "Дифузно фолио (дишаща мембрана)",
                 "Наковаване на летви",
                 "Нареждане на керемиди",
-                "Измазване на капаци con вароцимент",
+                "Измазване на капаци с вароцимент",
                 "Транспортиране на отпадъци"
             ]
         },
@@ -67,7 +67,7 @@ export default function Ceni() {
             features: [
                 "Демонтаж на стара конструкция",
                 "Изграждане до дъсчена ламперия",
-                "Покриване con нови керемиди",
+                "Покриване с нови керемиди",
                 "Сух монтаж на билни капаци"
             ]
         },
@@ -86,7 +86,7 @@ export default function Ceni() {
             image: "https://picsum.photos/seed/price-6/600/400",
             features: [
                 "Монтаж на стиропор и дюбели",
-                "Шпакловка con мрежа",
+                "Шпакловка с мрежа",
                 "Дълбокопроникващ грунд",
                 "Финишна шпакловка и мазилка"
             ]
@@ -187,8 +187,8 @@ export default function Ceni() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            {/* Page Header - Increased top padding to pt-28 to clear fixed header */}
-            <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden">
+            {/* Page Header - Significant increase in padding-top for mobile header clearance */}
+            <div className="pt-32 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#ecc805]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
@@ -204,7 +204,7 @@ export default function Ceni() {
                 <div className="container mx-auto px-4">
                     <div className="mb-16 sm:mb-20">
                         <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-8 sm:mb-12 uppercase tracking-tighter border-l-4 sm:border-l-8 border-[#ecc805] pl-4 sm:pl-6 leading-tight">
-                            Ремонт на покриви София - Цени con керемиди
+                            Ремонт на покриви София - Цени с керемиди
                         </h2>
                         {renderGrid(roofRepairServices)}
                     </div>

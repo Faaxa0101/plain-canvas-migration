@@ -19,7 +19,7 @@ import {
 
 export const metadata: Metadata = {
     title: "За Нас - ИРИС БИЛД ИНЖЕНЕРИНГ | Лидер в Ремонт на Покриви в цяла България",
-    description: "Научете повече за историята и екипа на Ирис Билд Инженеринг. Професионален ремонт на покриви в София, Пловдив, Варна, Бургас и страната con над 15 години доказан опит и хиляди обекти.",
+    description: "Научете повече за историята и екипа на Ирис Билд Инженеринг. Професионален ремонт на покриви в София, Пловдив, Варна, Бургас и страната с над 15 години доказан опит и хиляди обекти.",
     keywords: [
         "ремонт на покриви фирма", 
         "майстори за покриви софия", 
@@ -42,7 +42,7 @@ export default function AboutUs() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            {/* Page Header - Increased top padding to pt-32 to clear fixed header */}
+            {/* Page Header - Increased top padding to pt-32 to clear fixed header on all mobile devices */}
             <div className="pt-32 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
@@ -69,7 +69,7 @@ export default function AboutUs() {
                                     Ирис Билд Инженеринг не е просто строителна компания. Ние сме екип от визионери и професионалисти, които разбират, че покривът е най-важният защитен елемент на всяка сграда. Когато търсите <strong>ремонт на покриви в София</strong> или в който и да е друг град в България, вие търсите спокойствие.
                                 </p>
                                 <p>
-                                    Започнахме преди повече от 15 години като малка семейна фирма. Днес, con над 2100 успешно завършени проекта, ние сме утвърден лидер на пазара. Нашата експертиза обхваща всичко от <Link href="/services/remont-na-pokrivi" className="text-[#efc802] font-black underline">стандартни ремонти con керемиди</Link> до сложна <Link href="/services/hidroizolacia" className="text-[#efc802] font-black underline">хидроизолация на плоски покриви</Link> и изграждане на мащабни <Link href="/services/novi-pokrivi" className="text-[#efc802] font-black underline">нови покривни конструкции</Link>.
+                                    Започнахме преди повече от 15 години като малка семейна фирма. Днес, с над 2100 успешно завършени проекта, ние сме утвърден лидер на пазара. Нашата експертиза обхваща всичко от <Link href="/services/remont-na-pokrivi" className="text-[#efc802] font-black underline">стандартни ремонти с керемиди</Link> до сложна <Link href="/services/hidroizolacia" className="text-[#efc802] font-black underline">хидроизолация на плоски покриви</Link> и изграждане на мащабни <Link href="/services/novi-pokrivi" className="text-[#efc802] font-black underline">нови покривни конструкции</Link>.
                                 </p>
                             </div>
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
@@ -84,7 +84,7 @@ export default function AboutUs() {
                                     <Users className="w-6 h-6 sm:w-8 sm:h-8 text-[#efc802] shrink-0" />
                                     <div>
                                         <h4 className="font-black text-slate-900 text-sm sm:text-base uppercase tracking-tight mb-1">Екип</h4>
-                                        <p className="text-slate-500 text-xs sm:text-sm font-bold leading-tight">Собствени майстори con над 15г. опит на терен.</p>
+                                        <p className="text-slate-500 text-xs sm:text-sm font-bold leading-tight">Собствени майстори с над 15г. опит на терен.</p>
                                     </div>
                                 </div>
                             </div>
@@ -125,7 +125,7 @@ export default function AboutUs() {
                             </div>
                             <h3 className="text-xl sm:text-2xl font-black uppercase">Отговорност</h3>
                             <p className="text-slate-400 text-sm sm:text-base font-medium leading-relaxed px-4">
-                                Поемаме пълна отговорност за всеки детайл. Работим con собствена техника и транспорт.
+                                Поемаме пълна отговорност за всеки детайл. Работим със собствена техника и транспорт.
                             </p>
                         </div>
                         <div className="space-y-4 sm:space-y-6 group">
@@ -134,7 +134,7 @@ export default function AboutUs() {
                             </div>
                             <h3 className="text-xl sm:text-2xl font-black uppercase">Професионализъм</h3>
                             <p className="text-slate-400 text-sm sm:text-base font-medium leading-relaxed px-4">
-                                Постоянно внедряваме нови технологии. Вижте нашия <Link href="/blog" className="text-white underline">блог con съвети</Link> за нови методи.
+                                Постоянно внедряваме нови технологии. Вижте нашия <Link href="/blog" className="text-white underline">блог със съвети</Link> за нови методи.
                             </p>
                         </div>
                     </div>
@@ -149,7 +149,7 @@ export default function AboutUs() {
                         <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-tight">Ремонт на Покриви в цяла България</h2>
                         <div className="w-16 h-1.5 bg-[#efc802] mx-auto rounded-full mb-10"></div>
                         <p className="text-slate-600 text-sm sm:text-lg font-medium leading-relaxed">
-                            Ирис Билд Инженеринг разполага con мобилни екипи, готови да реагират във всяка точка на страната. Предлагаме професионален ремонт на покриви con гарантирано качество за всички населени места.
+                            Ирис Билд Инженеринг разполага с мобилни екипи, готови да реагират във всяка точка на страната. Предлагаме професионален ремонт на покриви с гарантирано качество за всички населени места.
                         </p>
                     </div>
 
@@ -167,7 +167,7 @@ export default function AboutUs() {
                     <div className="mt-12 sm:mt-20 p-6 sm:p-10 bg-slate-900 rounded-[1.5rem] sm:rounded-[3rem] text-white flex flex-col md:flex-row items-center justify-between gap-8">
                         <div className="max-w-2xl text-center md:text-left">
                             <h3 className="text-xl sm:text-3xl font-black uppercase mb-4 tracking-tighter">Не виждате вашия град?</h3>
-                            <p className="text-slate-400 text-sm sm:text-base font-medium">Спокойно, ние работим в цяла България! Свържете се con нас за безплатен оглед и оферта, независимо къде се намира вашият имот.</p>
+                            <p className="text-slate-400 text-sm sm:text-base font-medium">Спокойно, ние работим в цяла България! Свържете се с нас за безплатен оглед и оферта, независимо къде се намира вашият имот.</p>
                         </div>
                         <Link href="/kontakti" className="w-full md:w-auto inline-flex items-center justify-center gap-3 bg-[#efc802] text-black px-8 py-4 rounded-xl sm:rounded-2xl font-black text-sm uppercase tracking-widest hover:scale-105 transition-all shadow-xl active:scale-95">
                             Заяви Оглед <ArrowRight className="w-5 h-5" />
@@ -209,7 +209,7 @@ export default function AboutUs() {
                             <span className="text-[#efc802]">здрав покрив?</span>
                         </h3>
                         <p className="text-slate-400 text-sm sm:text-lg mb-8 sm:mb-12 font-medium max-w-xl mx-auto">
-                            Свържете се con нашия екип още днес за безплатен оглед и професионална консултация във вашия град.
+                            Свържете се с нашия екип още днес за безплатен оглед и професионална консултация във вашия град.
                         </p>
                         <a 
                             href="tel:+359892041499" 

@@ -21,8 +21,8 @@ export default function Home() {
         <div className="min-h-screen bg-white">
             <Header />
 
-            {/* banner - Increased padding-top to pt-32 for better mobile clearance */}
-            <div className="banner pt-32 sm:pt-32">
+            {/* banner - Increased padding-top significantly for mobile clearance */}
+            <div className="banner pt-[120px] sm:pt-32">
                 <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
                     <ol className="carousel-indicators">
                         <li data-target="#carouselExampleIndicators" data-slide-to="0" className="active"></li>
@@ -34,21 +34,21 @@ export default function Home() {
                             <div className="carousel-caption">
                                 <h3 className="text-2xl sm:text-4xl md:text-6xl uppercase font-black">Качествен Ремонт<span>на Покриви</span></h3>
                                 <p className="text-capitalize mt-2 sm:mt-3 mb-4 sm:mb-8 text-sm sm:text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА &gt;</a>
+                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА ></a>
                             </div>
                         </div>
                         <div className="carousel-item item2">
                             <div className="carousel-caption">
                                 <h3 className="text-2xl sm:text-4xl md:text-6xl uppercase font-black">Хидроизолация<span>на Покриви</span></h3>
                                 <p className="text-capitalize mt-2 sm:mt-3 mb-4 sm:mb-8 text-sm sm:text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА &gt;</a>
+                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА ></a>
                             </div>
                         </div>
                         <div className="carousel-item item3">
                             <div className="carousel-caption">
                                 <h3 className="text-2xl sm:text-4xl md:text-6xl uppercase font-black">Изграждане на<span>Нови Покриви</span></h3>
                                 <p className="text-capitalize mt-2 sm:mt-3 mb-4 sm:mb-8 text-sm sm:text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА &gt;</a>
+                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА ></a>
                             </div>
                         </div>
                     </div>

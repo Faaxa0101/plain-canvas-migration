@@ -1926,6 +1926,9 @@ video {
 .pt-28 {
   padding-top: 7rem;
 }
+.pt-\[120px\] {
+  padding-top: 120px;
+}
 .text-left {
   text-align: left;
 }
