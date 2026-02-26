@@ -1923,6 +1923,9 @@ video {
 .pb-12 {
   padding-bottom: 3rem;
 }
+.pt-28 {
+  padding-top: 7rem;
+}
 .text-left {
   text-align: left;
 }
@@ -3313,6 +3316,10 @@ video {
 
   .sm\:pt-20 {
     padding-top: 5rem;
+  }
+
+  .sm\:pt-32 {
+    padding-top: 8rem;
   }
 
   .sm\:text-left {
