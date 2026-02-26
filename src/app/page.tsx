@@ -13,7 +13,8 @@ import {
     Construction,
     Hammer,
     Droplets,
-    Play
+    Play,
+    ChevronDown
 } from 'lucide-react';
 
 export default function Home() {
@@ -21,8 +22,51 @@ export default function Home() {
         <div className="min-h-screen bg-white">
             <Header />
 
-            {/* banner - Increased padding-top significantly for mobile clearance */}
-            <div className="banner pt-[120px] sm:pt-32">
+            {/* Mobile Hero - Visible only on mobile/tablet */}
+            <section className="block lg:hidden relative h-[80vh] min-h-[500px] pt-16 overflow-hidden">
+                {/* Background Image with Dark Overlay */}
+                <div className="absolute inset-0 z-0">
+                    <img 
+                        src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
+                        alt="Ремонт на покриви" 
+                        className="w-full h-full object-cover"
+                    />
+                    <div className="absolute inset-0 bg-black/60 backdrop-blur-[1px]"></div>
+                </div>
+
+                {/* Content Container */}
+                <div className="container mx-auto px-6 relative z-10 h-full flex flex-col justify-center items-start">
+                    <h1 className="text-[3.2rem] font-black text-white uppercase tracking-tighter leading-[0.9] mb-6 drop-shadow-2xl">
+                        КАЧЕСТВЕН <br />
+                        РЕМОНТ <br />
+                        <span className="text-white">НА ПОКРИВИ</span>
+                    </h1>
+                    
+                    <p className="text-white font-bold text-[10px] sm:text-xs uppercase tracking-[0.15em] mb-10 opacity-90">
+                        IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ
+                    </p>
+
+                    <a 
+                        href="tel:+359892041499" 
+                        className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all"
+                    >
+                        <span>ОБАДИ СЕ СЕГА {'>'}</span>
+                        <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center ml-6 shadow-inner">
+                            <ChevronDown className="w-6 h-6 text-[#efc802]" />
+                        </div>
+                    </a>
+
+                    {/* Bottom Indicators - Purely Visual to match image */}
+                    <div className="absolute bottom-10 left-6 flex gap-3">
+                        <div className="w-2.5 h-2.5 rounded-full bg-[#efc802]"></div>
+                        <div className="w-2.5 h-2.5 rounded-full bg-white"></div>
+                        <div className="w-2.5 h-2.5 rounded-full bg-white"></div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Desktop Carousel - Hidden on mobile/tablet */}
+            <div className="hidden lg:block banner pt-20">
                 <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
                     <ol className="carousel-indicators">
                         <li data-target="#carouselExampleIndicators" data-slide-to="0" className="active"></li>
@@ -32,30 +76,30 @@ export default function Home() {
                     <div className="carousel-inner" role="listbox">
                         <div className="carousel-item active">
                             <div className="carousel-caption">
-                                <h3 className="text-2xl sm:text-4xl md:text-6xl uppercase font-black">Качествен Ремонт<span>на Покриви</span></h3>
-                                <p className="text-capitalize mt-2 sm:mt-3 mb-4 sm:mb-8 text-sm sm:text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА ></a>
+                                <h3 className="text-6xl uppercase font-black">Качествен Ремонт<span>на Покриви</span></h3>
+                                <p className="text-capitalize mt-3 mb-8 text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
+                                <a href="tel:+359892041499" className="text-base px-10 py-4 bg-[#efc802] text-black font-black rounded-xl hover:bg-white transition-colors">ОБАДИ СЕ СЕГА ></a>
                             </div>
                         </div>
                         <div className="carousel-item item2">
                             <div className="carousel-caption">
-                                <h3 className="text-2xl sm:text-4xl md:text-6xl uppercase font-black">Хидроизолация<span>на Покриви</span></h3>
-                                <p className="text-capitalize mt-2 sm:mt-3 mb-4 sm:mb-8 text-sm sm:text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА ></a>
+                                <h3 className="text-6xl uppercase font-black">Хидроизолация<span>на Покриви</span></h3>
+                                <p className="text-capitalize mt-3 mb-8 text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
+                                <a href="tel:+359892041499" className="text-base px-10 py-4 bg-[#efc802] text-black font-black rounded-xl hover:bg-white transition-colors">ОБАДИ СЕ СЕГА ></a>
                             </div>
                         </div>
                         <div className="carousel-item item3">
                             <div className="carousel-caption">
-                                <h3 className="text-2xl sm:text-4xl md:text-6xl uppercase font-black">Изграждане на<span>Нови Покриви</span></h3>
-                                <p className="text-capitalize mt-2 sm:mt-3 mb-4 sm:mb-8 text-sm sm:text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-sm sm:text-base px-6 py-3 bg-[#efc802] text-black font-black rounded-xl">ОБАДИ СЕ СЕГА ></a>
+                                <h3 className="text-6xl uppercase font-black">Изграждане на<span>Нови Покриви</span></h3>
+                                <p className="text-capitalize mt-3 mb-8 text-base font-bold">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
+                                <a href="tel:+359892041499" className="text-base px-10 py-4 bg-[#efc802] text-black font-black rounded-xl hover:bg-white transition-colors">ОБАДИ СЕ СЕГА ></a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            {/* High-Conversion Trust Bar */}
+            {/* Trust Bar */}
             <div className="bg-slate-50 py-8 sm:py-12 border-b border-slate-100">
                 <div className="container mx-auto px-4">
                     <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
@@ -90,7 +134,7 @@ export default function Home() {
                 </div>
             </div>
 
-            {/* Premium Services */}
+            {/* Services */}
             <section className="py-16 sm:py-24 md:py-32 bg-white">
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-20">
@@ -100,7 +144,6 @@ export default function Home() {
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                        {/* Service Card 1 */}
                         <div className="group bg-slate-50 rounded-[2rem] sm:rounded-[2.5rem] p-8 sm:p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
                             <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#ecc805] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 shadow-sm group-hover:bg-[#ecc805] group-hover:text-black transition-all">
                                 <Hammer className="w-8 h-8 sm:w-10 sm:h-10" />
@@ -121,11 +164,10 @@ export default function Home() {
                                 </li>
                             </ul>
                             <a href="/services/remont-na-pokrivi" className="inline-flex items-center text-base sm:text-lg font-black text-[#ecc805] group-hover:translate-x-2 transition-transform">
-                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 sm:h-6" />
+                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 h-6" />
                             </a>
                         </div>
 
-                        {/* Card 2 - Highlighted */}
                         <div className="group bg-slate-900 rounded-[2rem] sm:rounded-[2.5rem] p-8 sm:p-10 transition-all duration-500 hover:shadow-2xl flex flex-col relative overflow-hidden scale-100 md:scale-105 z-10 shadow-xl">
                             <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white/10 text-[#ecc805] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 backdrop-blur-md group-hover:bg-[#ecc805] group-hover:text-black transition-all">
                                 <Droplets className="w-8 h-8 sm:w-10 sm:h-10" />
@@ -146,11 +188,10 @@ export default function Home() {
                                 </li>
                             </ul>
                             <a href="/services/hidroizolacia" className="inline-flex items-center text-base sm:text-lg font-black text-white hover:text-[#ecc805] transition-colors">
-                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 sm:h-6" />
+                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 h-6" />
                             </a>
                         </div>
 
-                        {/* Card 3 */}
                         <div className="group bg-slate-50 rounded-[2rem] sm:rounded-[2.5rem] p-8 sm:p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
                             <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#ecc805] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 shadow-sm group-hover:bg-[#ecc805] group-hover:text-black transition-all">
                                 <Construction className="w-8 h-8 sm:w-10 sm:h-10" />
@@ -171,7 +212,7 @@ export default function Home() {
                                 </li>
                             </ul>
                             <a href="/services/novi-pokrivi" className="inline-flex items-center text-base sm:text-lg font-black text-[#ecc805] group-hover:translate-x-2 transition-transform">
-                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 sm:h-6" />
+                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 h-6" />
                             </a>
                         </div>
                     </div>
@@ -225,7 +266,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Video Showcase Section */}
+            {/* Video Showcase */}
             <section className="py-16 sm:py-24 bg-white relative overflow-hidden">
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
@@ -267,7 +308,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Promotions Grid */}
+            {/* Promotions */}
             <section className="py-16 sm:py-24 bg-slate-50">
                 <div className="container mx-auto px-4">
                     <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
