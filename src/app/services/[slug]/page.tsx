@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Phone, CheckCircle2, ShieldCheck, ArrowLeft, ArrowRight, Clock, Award, Hammer, Droplets, Construction, Wind, Home, Zap } from 'lucide-react';
@@ -75,7 +74,7 @@ const SERVICE_DATA: Record<string, any> = {
         category: 'Нови Покриви',
         image: 'https://picsum.photos/seed/new-1/1200/600',
         description: 'Професионално изграждане на нови покриви от А до Я. Модерни конструкции con доживотна здравина.',
-        keywords: 'нови покриви, изграждане на покрив, изграждане на покрив софия, нови покриви пловдив, метални керемиди, дървени покриви',
+        keywords: 'нови покриви, изграждане на покрив, изграждане на покрив софия, нови покриви пловдив, metalni keremidi, дървени покриви',
         content: `
             <p>Изграждането на нов покрив изисква инженерен подход. ИРИС БИЛД ИНЖЕНЕРИНГ предлага цялостно <strong>изграждане на покриви в София</strong> и страната. Преди да започнете, запознайте се с нашите <a href="/ceni">ценови пакети за нови покриви</a>.</p>
 
@@ -156,13 +155,12 @@ export default async function ServicePage({ params }: { params: any }) {
         notFound();
     }
 
-    const Icon = service.icon;
-
     return (
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-24 pb-16 bg-white">
+            {/* Increased pt-28 for mobile to clear header */}
+            <div className="pt-28 sm:pt-32 pb-16 bg-white">
                 <div className="container mx-auto px-4">
                     <Link 
                         href="/services" 
@@ -214,7 +212,7 @@ export default async function ServicePage({ params }: { params: any }) {
                                 </p>
                                 <a 
                                     href="tel:+359892041499" 
-                                    className="inline-flex items-center gap-4 bg-[#efc802] text-black px-10 py-5 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-xl active:scale-95"
+                                    className="inline-flex items-center gap-4 bg-[#efc802] text-black px-10 py-5 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-xl"
                                 >
                                     <Phone className="w-7 h-7" />
                                     ОБАДЕТЕ СЕ СЕГА

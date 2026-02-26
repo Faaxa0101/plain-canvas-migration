@@ -21,8 +21,8 @@ export default function Home() {
         <div className="min-h-screen bg-white">
             <Header />
 
-            {/* banner - Increased padding-top to clear fixed header */}
-            <div className="banner pt-24 sm:pt-32">
+            {/* banner - Increased padding-top to pt-32 for better mobile clearance */}
+            <div className="banner pt-32 sm:pt-32">
                 <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
                     <ol className="carousel-indicators">
                         <li data-target="#carouselExampleIndicators" data-slide-to="0" className="active"></li>

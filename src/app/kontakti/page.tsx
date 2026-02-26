@@ -19,8 +19,8 @@ export default function Contacts() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            {/* Contact Header Section */}
-            <div className="pt-20 sm:pt-24 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden">
+            {/* Contact Header Section - Increased pt-28 for mobile */}
+            <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] sm:text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Свържете се con нас</span>
