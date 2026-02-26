@@ -20,7 +20,7 @@ import {
 
 export const metadata: Metadata = {
     title: "За Нас - ИРИС БИЛД ИНЖЕНЕРИНГ | Лидер в Ремонт на Покриви в цяла България",
-    description: "Научете повече за историята и екипа на Ирис Билд Инженеринг. Професионален ремонт на покриви в София, Пловдив, Варна, Бургас и страната с над 15 години доказан опит и хиляди обекти.",
+    description: "Научете повече за историята и екипа на Ирис Билд Инженеринг. Професионален ремонт на покриви в София, Пловдив, Варна, Бургас и страната con над 15 години доказан опит и хиляди обекти.",
     keywords: [
         "ремонт на покриви фирма", 
         "майстори за покриви софия", 
@@ -44,7 +44,7 @@ export default function AboutUs() {
             <Header />
 
             {/* Page Header */}
-            <div className="pt-32 pb-20 bg-slate-900 relative overflow-hidden">
+            <div className="pt-24 pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#efc802]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Вашият доверен партньор</span>
@@ -70,7 +70,7 @@ export default function AboutUs() {
                                     Ирис Билд Инженеринг не е просто строителна компания. Ние сме екип от визионери и професионалисти, които разбират, че покривът е най-важният защитен елемент на всяка сграда. Когато търсите <strong>ремонт на покриви в София</strong> или в който и да е друг град в България, вие търсите спокойствие.
                                 </p>
                                 <p>
-                                    Започнахме преди повече от 15 години като малка семейна фирма. Днес, с над 2100 успешно завършени проекта, ние сме утвърден лидер на пазара. Нашата експертиза обхваща всичко от <Link href="/services/remont-na-pokrivi" className="text-[#efc802] font-black underline">стандартни ремонти с керемиди</Link> до сложна <Link href="/services/hidroizolacia" className="text-[#efc802] font-black underline">хидроизолация на плоски покриви</Link> и изграждане на мащабни <Link href="/services/novi-pokrivi" className="text-[#efc802] font-black underline">нови покривни конструкции</Link>.
+                                    Започнахме преди повече от 15 години като малка семейна фирма. Днес, con над 2100 успешно завършени проекта, ние сме утвърден лидер на пазара. Нашата експертиза обхваща всичко от <Link href="/services/remont-na-pokrivi" className="text-[#efc802] font-black underline">стандартни ремонти con керемиди</Link> до сложна <Link href="/services/hidroizolacia" className="text-[#efc802] font-black underline">хидроизолация на плоски покриви</Link> и изграждане на мащабни <Link href="/services/novi-pokrivi" className="text-[#efc802] font-black underline">нови покривни конструкции</Link>.
                                 </p>
                                 <p>
                                     Ние вярваме в прозрачността. Ето защо нашите <Link href="/ceni" className="text-[#efc802] font-black underline">цени за ремонт на покриви</Link> са винаги ясни и крайни, без скрити такси или изненадващи разходи в края на проекта. Всеки наш клиент получава писмена гаранция от 15 години, което е доказателство за вярата ни в материалите и труда, който влагаме.
@@ -88,7 +88,7 @@ export default function AboutUs() {
                                     <Users className="w-8 h-8 text-[#efc802] shrink-0" />
                                     <div>
                                         <h4 className="font-black text-slate-900 uppercase tracking-tight mb-1">Екип</h4>
-                                        <p className="text-slate-500 text-sm font-bold leading-tight">Собствени майстори с над 15г. опит на терен.</p>
+                                        <p className="text-slate-500 text-sm font-bold leading-tight">Собствени майстори con над 15г. опит на терен.</p>
                                     </div>
                                 </div>
                             </div>
@@ -129,7 +129,7 @@ export default function AboutUs() {
                             </div>
                             <h3 className="text-2xl font-black uppercase">Отговорност</h3>
                             <p className="text-slate-400 font-medium">
-                                Поемаме пълна отговорност за всеки детайл – от първата керемида до последния улук. Работим със собствена техника и транспорт.
+                                Поемаме пълна отговорност за всеки детайл – от първата керемида до последния улук. Работим con собствена техника и транспорт.
                             </p>
                         </div>
                         <div className="space-y-6 group">
@@ -138,7 +138,7 @@ export default function AboutUs() {
                             </div>
                             <h3 className="text-2xl font-black uppercase">Професионализъм</h3>
                             <p className="text-slate-400 font-medium">
-                                Постоянно внедряваме нови технологии. Вижте нашия <Link href="/blog" className="text-white underline">блог със съвети</Link> за най-новите методи в строителството.
+                                Постоянно внедряваме нови технологии. Вижте нашия <Link href="/blog" className="text-white underline">блог con съвети</Link> за най-новите методи в строителството.
                             </p>
                         </div>
                     </div>
@@ -153,7 +153,7 @@ export default function AboutUs() {
                         <h2 className="text-4xl md:text-6xl font-black text-slate-900 uppercase tracking-tighter mb-8">Ремонт на Покриви в цяла България</h2>
                         <div className="w-20 h-2 bg-[#efc802] mx-auto rounded-full mb-10"></div>
                         <p className="text-slate-600 text-lg font-medium leading-relaxed">
-                            Ирис Билд Инженеринг разполага с мобилни екипи, готови да реагират във всяка точка на страната. Ние предлагаме професионален ремонт на покриви с гарантирано качество и безплатен оглед за всички населени места. Без значение дали живеете в голям град или малко село, ние сме на ваше разположение.
+                            Ирис Билд Инженеринг разполага con мобилни екипи, готови да реагират във всяка точка на страната. Ние предлагаме професионален ремонт на покриви con гарантирано качество и безплатен оглед за всички населени места. Без значение дали живеете в голям град или малко село, ние сме на ваше разположение.
                         </p>
                     </div>
 
@@ -171,9 +171,9 @@ export default function AboutUs() {
                     <div className="mt-20 p-10 bg-slate-900 rounded-[3rem] text-white flex flex-col md:flex-row items-center justify-between gap-8">
                         <div className="max-w-2xl">
                             <h3 className="text-2xl md:text-3xl font-black uppercase mb-4 tracking-tighter">Не виждате вашия град?</h3>
-                            <p className="text-slate-400 font-medium">Спокойно, ние работим в цяла България! Свържете се с нас за безплатен оглед и оферта, независимо къде се намира вашият имот.</p>
+                            <p className="text-slate-400 font-medium">Спокойно, ние работим в цяла България! Свържете се con нас за безплатен оглед и оферта, независимо къде се намира вашият имот.</p>
                         </div>
-                        <Link href="/kontakti" className="inline-flex items-center gap-3 bg-[#efc802] text-black px-10 py-5 rounded-2xl font-black text-sm uppercase tracking-widest hover:scale-105 transition-all shadow-xl">
+                        <Link href="/kontakti" className="inline-flex items-center gap-3 bg-[#efc802] text-black px-10 py-5 rounded-2xl font-black text-sm uppercase tracking-widest hover:scale-105 transition-all shadow-xl active:scale-95">
                             Заяви Оглед Тук <ArrowRight className="w-5 h-5" />
                         </Link>
                     </div>
@@ -212,7 +212,7 @@ export default function AboutUs() {
                             <span className="text-[#efc802]">здрав покрив?</span>
                         </h3>
                         <p className="text-slate-400 text-lg mb-12 font-medium max-w-xl mx-auto">
-                            Свържете се с нашия екип още днес за безплатен оглед и професионална консултация във вашия град.
+                            Свържете се con нашия екип още днес за безплатен оглед и професионална консултация във вашия град.
                         </p>
                         <a 
                             href="tel:+359892041499" 

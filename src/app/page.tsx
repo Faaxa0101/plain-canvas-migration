@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { 
@@ -22,7 +23,7 @@ export default function Home() {
             <Header />
 
             {/* banner - STRICTLY PRESERVED ORIGINAL BOOTSTRAP SLIDER */}
-            <div className="banner">
+            <div className="banner pt-16 sm:pt-24">
                 <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
                     <ol className="carousel-indicators">
                         <li data-target="#carouselExampleIndicators" data-slide-to="0" className="active"></li>

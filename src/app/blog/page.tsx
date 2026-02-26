@@ -39,7 +39,7 @@ const POSTS = [
     {
         slug: 'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma',
         title: 'Хидроизолация на покриви: Защо е критична за вашия дом?',
-        excerpt: 'Предотвратете течовете и влагата навреме с качествена хидроизолация. Всичко за материалите и методите.',
+        excerpt: 'Предотвратете течовете и влагата навреме con качествена хидроизолация. Всичко за материалите и методите.',
         date: '05 Май, 2026',
         category: 'Хидроизолация',
         image: 'https://picsum.photos/seed/blog4/800/600',
@@ -54,7 +54,7 @@ const POSTS = [
     },
     {
         slug: 'kak-da-podgotvim-pokriva-za-zimata-narachnik',
-        title: 'Как да подготвим покрива си за зимата: Пълен наръчник',
+        title: 'Как да подготвим покрива si за зимата: Пълен наръчник',
         excerpt: 'Не чакайте първия сняг. Прочетете как да инспектирате и подготвите покривната конструкция за студените месеци.',
         date: '25 Април, 2026',
         category: 'Ремонт на покриви',
@@ -75,7 +75,7 @@ export default function BlogPage() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-32 pb-20 bg-slate-900 relative overflow-hidden">
+            <div className="pt-24 pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#efc802]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Експертно мнение</span>

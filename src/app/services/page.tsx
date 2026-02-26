@@ -77,7 +77,7 @@ export default function ServicesPage() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-32 pb-20 bg-slate-900 relative overflow-hidden">
+            <div className="pt-24 pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#efc802]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Нашите Експертизи</span>

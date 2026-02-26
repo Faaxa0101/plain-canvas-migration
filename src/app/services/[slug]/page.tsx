@@ -49,7 +49,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: Droplets,
         category: 'Хидроизолация',
         image: 'https://picsum.photos/seed/hydro-1/1200/600',
-        description: 'Качествена хидроизолация за плоски и скатни покриви. Спрете течовете завинаги с Ирис Билд.',
+        description: 'Качествена хидроизолация за плоски и скатни покриви. Спрете течовете завинаги con Ирис Билд.',
         keywords: 'хидроизолация, хидроизолация на покриви, хидроизолация софия, течна гума, газопламъчно лепене, хидроизолация цени',
         content: `
             <p>Хидроизолацията е критичен компонент за дълготрайността на всяка сграда. В ИРИС БИЛД ИНЖЕНЕРИНГ използваме най-модерните методи за <strong>хидроизолация на покриви в София</strong> и страната, осигурявайки 100% защита от влага и течове. За да видите какви материали използваме и на каква стойност, вижте нашите <a href="/ceni">цени за хидроизолация</a>.</p>
@@ -74,7 +74,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: Construction,
         category: 'Нови Покриви',
         image: 'https://picsum.photos/seed/new-1/1200/600',
-        description: 'Професионално изграждане на нови покриви от А до Я. Модерни конструкции с доживотна здравина.',
+        description: 'Професионално изграждане на нови покриви от А до Я. Модерни конструкции con доживотна здравина.',
         keywords: 'нови покриви, изграждане на покрив, изграждане на покрив софия, нови покриви пловдив, метални керемиди, дървени покриви',
         content: `
             <p>Изграждането на нов покрив изисква инженерен подход. ИРИС БИЛД ИНЖЕНЕРИНГ предлага цялостно <strong>изграждане на покриви в София</strong> и страната. Преди да започнете, запознайте се с нашите <a href="/ceni">ценови пакети за нови покриви</a>.</p>
@@ -88,7 +88,7 @@ const SERVICE_DATA: Record<string, any> = {
             </ul>
 
             <h2>Метални керемиди – модерният избор</h2>
-            <p>Все повече клиенти избират метални керемиди. Те са идеални при <a href="/services/nadstroika-na-tavani">надстройка на тавани</a> поради ниското си тегло. За безплатен оглед и консултация, свържете се с нас чрез <a href="/kontakti">формата за контакти</a>.</p>
+            <p>Все повече клиенти избират метални керемиди. Те са идеални при <a href="/services/nadstroika-na-tavani">надстройка на тавани</a> поради ниското си тегло. За безплатен оглед и консултация, свържете се con нас чрез <a href="/kontakti">формата за контакти</a>.</p>
         `
     },
     'tenekedjiiski-uslugi': {
@@ -111,12 +111,12 @@ const SERVICE_DATA: Record<string, any> = {
         `
     },
     'nadstroika-na-tavani': {
-        title: 'Надстройка на Тавани - Увеличете Жилищната си Площ',
+        title: 'Надстройка на Тавани - Увеличете Жилищната si Площ',
         icon: Home,
         category: 'Надстройка на Тавани',
         image: 'https://picsum.photos/seed/attic-1/1200/600',
         description: 'Превърнете тъмния таван в модерна мансарда. Професионално повдигане и надстройка на тавани.',
-        keywords: 'nadstroika-na-tavani, повдигане на покрив, тавански помещения, мансарда изграждане, ремонт на таван',
+        keywords: 'надстройка на тавани, повдигане на покрив, тавански помещения, мансарда изграждане, ремонт на таван',
         content: `
             <p>Имате нужда от повече място? Изберете <strong>надстройка на таван</strong>. Ние преобразяваме стари тавани в мансарди. Вижте <a href="/ceni">цените за надстройка</a> на нашия сайт.</p>
             <p>Този процес включва сложен <a href="/services/remont-na-pokrivi">ремонт на покрива</a> и често цялостно <a href="/services/novi-pokrivi">изграждане на нов покрив</a>. Задължително трябва да се предвиди и сериозна <a href="/services/hidroizolacia">хидроизолация</a>. Пишете ни за оглед в <a href="/kontakti">КОНТАКТИ</a>.</p>
@@ -130,7 +130,7 @@ const SERVICE_DATA: Record<string, any> = {
         description: 'Спешен ремонт на покриви в София. Бърза реакция при бури и големи течове 24/7.',
         keywords: 'авариен ремонт на покрив, спешен ремонт покрив софия, теч от покрива помощ, поправка на покрив веднага',
         content: `
-            <p>Течът е сериозен? ИРИС БИЛД ИНЖЕНЕРИНГ предлага <strong>аварийни ремонти на покриви в София</strong> с реакция до 24 часа. Не чакайте, а ни <a href="tel:+359892041499">се обадете веднага</a>.</p>
+            <p>Течът е сериозен? ИРИС БИЛД ИНЖЕНЕРИНГ предлага <strong>аварийни ремонти на покриви в София</strong> con реакция до 24 часа. Не чакайте, а ни <a href="tel:+359892041499">се обадете веднага</a>.</p>
             <p>Аварията често изисква частичен <a href="/services/remont-na-pokrivi">ремонт на покриви</a> или спешна <a href="/services/hidroizolacia">хидроизолация</a>. След спиране на теча, можем да ви предложим оферта за цялостно <a href="/services/novi-pokrivi">изграждане</a>. Проверете нашите <a href="/ceni">ЦЕНИ</a>.</p>
         `
     }
@@ -162,7 +162,7 @@ export default async function ServicePage({ params }: { params: any }) {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-32 pb-16 bg-white">
+            <div className="pt-24 pb-16 bg-white">
                 <div className="container mx-auto px-4">
                     <Link 
                         href="/services" 
@@ -214,7 +214,7 @@ export default async function ServicePage({ params }: { params: any }) {
                                 </p>
                                 <a 
                                     href="tel:+359892041499" 
-                                    className="inline-flex items-center gap-4 bg-[#efc802] text-black px-10 py-5 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-xl"
+                                    className="inline-flex items-center gap-4 bg-[#efc802] text-black px-10 py-5 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-xl active:scale-95"
                                 >
                                     <Phone className="w-7 h-7" />
                                     ОБАДЕТЕ СЕ СЕГА
@@ -223,7 +223,7 @@ export default async function ServicePage({ params }: { params: any }) {
                         </div>
 
                         <div className="lg:col-span-4 space-y-8">
-                            <div className="sticky top-32">
+                            <div className="sticky top-24">
                                 <div className="bg-white border border-slate-100 rounded-[3rem] p-10 shadow-xl overflow-hidden relative">
                                     <div className="absolute top-0 right-0 w-24 h-24 bg-[#efc802]/5 rounded-full blur-2xl"></div>
                                     <h3 className="text-2xl font-black mb-8 uppercase tracking-tighter border-b border-slate-50 pb-4">Защо да изберете нас?</h3>

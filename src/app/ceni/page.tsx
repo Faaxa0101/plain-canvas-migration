@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { CheckCircle2, Phone } from 'lucide-react';
@@ -5,7 +6,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: "Цени за ремонт на покриви София, Варна, Бургас - Актуални 2026",
-    description: "Вижте нашите актуални цени за ремонт на покриви в София, Варна, Бургас, Пловдив и цяла България. Най-добро съотношение цена-качество с гаранция.",
+    description: "Вижте нашите актуални цени за ремонт на покриви в София, Варна, Бургас, Пловдив и цяла България. Най-добро съотношение цена-качество con гаранция.",
     keywords: [
         "ремонт на покриви цени", 
         "цени ремонт на покриви софия", 
@@ -40,7 +41,7 @@ export default function Ceni() {
                 "Дифузно фолио (дишаща мембрана)",
                 "Наковаване на летви",
                 "Нареждане на керемиди",
-                "Измазване на капаци с вароцимент",
+                "Измазване на капаци con вароцимент",
                 "Транспортиране на отпадъци"
             ]
         },
@@ -67,7 +68,7 @@ export default function Ceni() {
             features: [
                 "Демонтаж на стара конструкция",
                 "Изграждане до дъсчена ламперия",
-                "Покриване с нови керемиди",
+                "Покриване con нови керемиди",
                 "Сух монтаж на билни капаци"
             ]
         },
@@ -86,7 +87,7 @@ export default function Ceni() {
             image: "/images/pokrivi-ceni-6.jpg",
             features: [
                 "Монтаж на стиропор и дюбели",
-                "Шпакловка с мрежа",
+                "Шпакловка con мрежа",
                 "Дълбокопроникващ грунд",
                 "Финишна шпакловка и мазилка"
             ]
@@ -187,7 +188,7 @@ export default function Ceni() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-32 pb-20 bg-slate-900 relative overflow-hidden">
+            <div className="pt-24 pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#ecc805]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10">
                     <h1 className="text-4xl md:text-6xl font-black text-white text-center uppercase tracking-tighter mb-4">
@@ -203,7 +204,7 @@ export default function Ceni() {
                 <div className="container mx-auto px-4">
                     <div className="mb-20">
                         <h2 className="text-3xl font-black text-slate-900 mb-12 uppercase tracking-tighter border-l-8 border-[#ecc805] pl-6">
-                            Ремонт на покриви София - Цени с керемиди
+                            Ремонт на покриви София - Цени con керемиди
                         </h2>
                         {renderGrid(roofRepairServices)}
                     </div>

@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -5,7 +6,7 @@ import { Phone, Mail, MapPin, Clock, ShieldCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
     title: "Контакти за ремонт на покриви София, Варна, Бургас - Безплатен оглед",
-    description: "Свържете се с нас за безплатен оглед и оферта за ремонт на покриви в София, Варна, Бургас, Пловдив, Благоевград, Шумен и Враца. Работим 24/7.",
+    description: "Свържете се con нас за безплатен оглед и оферта за ремонт на покриви в София, Варна, Бургас, Пловдив, Благоевград, Шумен и Враца. Работим 24/7.",
     keywords: [
         "ремонт на покриви контакти", 
         "майстор за покриви софия", 
@@ -20,10 +21,10 @@ export default function Contacts() {
             <Header />
 
             {/* Contact Header Section */}
-            <div className="pt-32 pb-20 bg-slate-900 relative overflow-hidden">
+            <div className="pt-24 pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#efc802]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
-                    <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Свържете се с нас</span>
+                    <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Свържете се con нас</span>
                     <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4">
                         Ремонт на покриви в цяла България
                     </h1>
