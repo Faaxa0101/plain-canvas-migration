@@ -1030,6 +1030,9 @@ video {
 .h-\[80vh\] {
   height: 80vh;
 }
+.h-\[85vh\] {
+  height: 85vh;
+}
 .max-h-96 {
   max-height: 24rem;
 }
@@ -1053,6 +1056,9 @@ video {
 }
 .min-h-\[300px\] {
   min-height: 300px;
+}
+.min-h-\[550px\] {
+  min-height: 550px;
 }
 .w-0 {
   width: 0px;
@@ -1714,6 +1720,9 @@ video {
 }
 .bg-black\/60 {
   background-color: rgb(0 0 0 / 0.6);
+}
+.bg-white\/50 {
+  background-color: rgb(255 255 255 / 0.5);
 }
 .bg-gradient-to-br {
   background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));

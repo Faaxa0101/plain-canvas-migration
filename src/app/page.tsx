@@ -23,7 +23,7 @@ export default function Home() {
             <Header />
 
             {/* Mobile Hero - Visible only on mobile/tablet */}
-            <section className="block lg:hidden relative h-[80vh] min-h-[500px] pt-16 overflow-hidden">
+            <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-24 overflow-hidden">
                 {/* Background Image with Dark Overlay */}
                 <div className="absolute inset-0 z-0">
                     <img 
@@ -56,11 +56,11 @@ export default function Home() {
                         </div>
                     </a>
 
-                    {/* Bottom Indicators - Purely Visual to match image */}
+                    {/* Bottom Indicators - Purely Visual to match reference */}
                     <div className="absolute bottom-10 left-6 flex gap-3">
                         <div className="w-2.5 h-2.5 rounded-full bg-[#efc802]"></div>
-                        <div className="w-2.5 h-2.5 rounded-full bg-white"></div>
-                        <div className="w-2.5 h-2.5 rounded-full bg-white"></div>
+                        <div className="w-2.5 h-2.5 rounded-full bg-white/50"></div>
+                        <div className="w-2.5 h-2.5 rounded-full bg-white/50"></div>
                     </div>
                 </div>
             </section>
@@ -260,117 +260,6 @@ export default function Home() {
                                     <div className="text-[8px] sm:text-[10px] font-black uppercase tracking-widest opacity-80">Обекта</div>
                                 </div>
                                 <img src="/images/remont-pokrivi-a26.jpg" alt="Завършен покрив" className="rounded-[1.5rem] sm:rounded-[2rem] w-full aspect-[3/4] object-cover shadow-2xl border-2 sm:border-4 border-white/5" />
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Video Showcase */}
-            <section className="py-16 sm:py-24 bg-white relative overflow-hidden">
-                <div className="container mx-auto px-4">
-                    <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
-                        <span className="text-[#ecc805] font-black tracking-[0.2em] text-[10px] sm:text-xs uppercase mb-4 block">Вижте ни в действие</span>
-                        <h2 className="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tighter">Професионализъм в детайли</h2>
-                        <div className="w-16 h-1.5 bg-[#ecc805] mx-auto rounded-full mt-6"></div>
-                    </div>
-
-                    <div className="max-w-5xl mx-auto">
-                        <div className="relative aspect-video rounded-[1.5rem] sm:rounded-[3rem] overflow-hidden shadow-2xl border-4 sm:border-8 border-slate-50 bg-slate-900 group">
-                            <iframe 
-                                src="https://www.youtube.com/embed/JHNVnhxN_Ds?autoplay=0&rel=0" 
-                                title="IRIS BUILD ENGINEERING - Работа на терен"
-                                className="absolute inset-0 w-full h-full"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-                                allowFullScreen
-                            ></iframe>
-                        </div>
-                        
-                        <div className="mt-8 sm:mt-12 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 p-6 sm:p-10 bg-slate-50 rounded-[1.5rem] sm:rounded-[2.5rem] border border-slate-100">
-                            <div className="flex items-center gap-4 sm:gap-6 text-center sm:text-left">
-                                <div className="w-12 h-12 sm:w-16 sm:h-16 bg-[#ecc805] rounded-xl sm:rounded-2xl flex items-center justify-center shrink-0 shadow-lg">
-                                    <Play className="w-6 h-6 sm:w-8 sm:h-8 text-black fill-current" />
-                                </div>
-                                <div>
-                                    <h4 className="text-lg sm:text-xl font-black text-slate-900 uppercase tracking-tight">Реални резултати</h4>
-                                    <p className="text-slate-500 text-xs sm:text-sm font-bold">Проследете целия процес стъпка по стъпка.</p>
-                                </div>
-                            </div>
-                            <a 
-                                href="tel:+359892041499" 
-                                className="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#ecc805] text-black px-8 py-4 rounded-xl font-black text-sm hover:scale-105 transition-all shadow-xl active:scale-95"
-                            >
-                                <Phone className="w-5 h-5" />
-                                ПИТАЙТЕ НИ
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* Promotions */}
-            <section className="py-16 sm:py-24 bg-slate-50">
-                <div className="container mx-auto px-4">
-                    <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
-                        <span className="text-[#ecc805] font-black tracking-[0.2em] text-[10px] sm:text-xs uppercase mb-4 block">Актуални Оферти</span>
-                        <h2 className="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tighter">Нашите Промоции</h2>
-                    </div>
-
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-                        {[1, 2, 3, 4].map((num) => (
-                            <div 
-                                key={num} 
-                                className="group relative aspect-[4/5] rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden bg-slate-200 shadow-sm transition-all duration-500 hover:shadow-2xl cursor-pointer"
-                            >
-                                <img 
-                                    src={`https://picsum.photos/seed/promo-${num}/600/800`} 
-                                    alt="Промоция ремонт на покриви" 
-                                    className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" 
-                                />
-                                <div className="absolute inset-0 bg-slate-900/40 sm:bg-transparent opacity-100 sm:opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-center justify-center p-6 backdrop-blur-[1px] sm:backdrop-blur-[2px]">
-                                    <a 
-                                        href="tel:+359892041499"
-                                        className="bg-[#ecc805] text-black px-5 py-3 sm:px-6 sm:py-4 rounded-xl font-black text-sm sm:text-lg shadow-2xl flex items-center gap-3 transform translate-y-0 sm:translate-y-4 group-hover:translate-y-0 transition-transform duration-500"
-                                    >
-                                        <Phone className="w-5 h-5 sm:w-6 h-6" />
-                                        0892 041 499
-                                    </a>
-                                </div>
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            {/* Monster CTA */}
-            <section className="py-16 sm:py-24 md:py-32 bg-white">
-                <div className="container mx-auto px-4">
-                    <div className="relative bg-gradient-to-br from-slate-900 to-slate-800 rounded-[2rem] sm:rounded-[3rem] p-8 sm:p-16 md:p-20 text-center text-white shadow-2xl overflow-hidden">
-                        <div className="absolute top-0 left-0 w-40 sm:w-80 h-40 sm:h-80 bg-[#ecc805]/10 rounded-full blur-[60px] sm:blur-[100px] -translate-x-1/2 -translate-y-1/2"></div>
-                        <div className="absolute bottom-0 right-0 w-40 sm:w-80 h-40 sm:h-80 bg-[#ecc805]/10 rounded-full blur-[60px] sm:blur-[100px] translate-x-1/4 translate-y-1/4"></div>
-                        
-                        <div className="relative z-10 max-w-4xl mx-auto">
-                            <span className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-md px-4 py-1.5 rounded-full text-[8px] sm:text-[10px] font-black tracking-widest uppercase mb-6 sm:mb-8">Безплатен Оглед и Оферта</span>
-                            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black mb-8 sm:mb-10 leading-tight uppercase tracking-tighter">Не чакайте следващия дъжд!</h2>
-                            <p className="text-sm sm:text-lg md:text-2xl text-slate-300 mb-10 sm:mb-14 font-medium opacity-90 max-w-2xl mx-auto">
-                                Свържете се с нас сега за професионална консултация и оферта в рамките на деня за София и цялата страна.
-                            </p>
-                            
-                            <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
-                                <a 
-                                    href="tel:+359892041499" 
-                                    className="w-full sm:w-auto flex items-center justify-center gap-3 bg-[#ecc805] text-black px-8 py-4 sm:px-10 sm:py-6 rounded-2xl font-black text-lg sm:text-xl hover:scale-105 transition-all shadow-xl active:scale-95"
-                                >
-                                    <Phone className="w-6 h-6 sm:w-7 h-7" />
-                                    0892 041 499
-                                </a>
-                                <a 
-                                    href="/kontakti" 
-                                    className="w-full sm:w-auto flex items-center justify-center gap-3 bg-white/10 text-white px-8 py-4 sm:px-10 sm:py-6 rounded-2xl font-black text-lg sm:text-xl hover:bg-white/20 transition-all border border-white/30 backdrop-blur-sm active:scale-95"
-                                >
-                                    <MessageSquare className="w-6 h-6 sm:w-7 h-7 text-[#ecc805]" />
-                                    Пишете ни
-                                </a>
                             </div>
                         </div>
                     </div>
