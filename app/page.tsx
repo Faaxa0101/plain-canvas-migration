@@ -19,11 +19,11 @@ export default function Home() {
             <Header />
 
             {/* Mobile Hero - Optimized for conversion based on reference */}
-            <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-24 overflow-hidden">
+            <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-20 overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img 
                         src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
-                        alt="Ремонт на покриви София" 
+                        alt="Ремонт на покриви" 
                         className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-black/60 backdrop-blur-[1px]"></div>
@@ -44,7 +44,7 @@ export default function Home() {
                         href="tel:+359892041499" 
                         className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all"
                     >
-                        <span>ОБАДИ СЕ СЕГА {'>'}</span>
+                        <span>ОБАДИ СЕ СЕГА</span>
                         <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center ml-6 shadow-inner">
                             <ChevronDown className="w-6 h-6 text-[#efc802]" />
                         </div>
@@ -58,13 +58,13 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Desktop Hero Carousel - Hidden on mobile */}
+            {/* Desktop Hero Carousel */}
             <div className="hidden lg:block banner pt-20">
                 <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
                     <div className="carousel-inner" role="listbox">
                         <div className="carousel-item active">
                             <div className="carousel-caption">
-                                <h3 className="text-6xl uppercase font-black tracking-tighter">Качествен Ремонт<span>на Покриви</span></h3>
+                                <h3 className="text-6xl uppercase font-black tracking-tighter leading-tight">Качествен Ремонт <br /> <span>на Покриви</span></h3>
                                 <p className="text-capitalize mt-3 mb-8 text-base font-bold uppercase tracking-widest">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
                                 <a href="tel:+359892041499" className="text-base px-10 py-4 bg-[#efc802] text-black font-black rounded-xl hover:bg-white transition-colors uppercase tracking-widest">ОБАДИ СЕ СЕГА ></a>
                             </div>
