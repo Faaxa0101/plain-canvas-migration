@@ -19,16 +19,16 @@ export default function Header() {
     return (
         <header className="fixed top-0 left-0 right-0 z-[100] bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
             <div className="container mx-auto px-4 sm:px-6">
-                <nav className="flex items-center justify-between h-16 sm:h-20 gap-2">
+                <nav className="flex items-center justify-between h-14 sm:h-16 md:h-20 gap-2">
                     <Link href="/" className="flex items-center gap-2 sm:gap-3 group shrink-0">
-                        <div className="bg-white p-1 rounded-xl shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300 overflow-hidden shrink-0">
+                        <div className="bg-white p-0.5 sm:p-1 rounded-lg sm:rounded-xl shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300 overflow-hidden shrink-0">
                             <img 
                                 src="/images/logo.jpg" 
                                 alt="Iris Build Logo" 
-                                className="h-8 sm:h-10 md:h-12 w-auto object-contain"
+                                className="h-7 sm:h-10 md:h-12 w-auto object-contain"
                             />
                         </div>
-                        <div className="hidden min-[400px]:block leading-none">
+                        <div className="hidden min-[450px]:block leading-none">
                             <span className="block text-[10px] sm:text-xs font-black text-slate-900 uppercase tracking-tight">ИРИС БИЛД</span>
                             <span className="block text-[8px] sm:text-[9px] font-black text-[#efc802] tracking-[0.1em] sm:tracking-[0.2em] uppercase">ИНЖЕНЕРИНГ</span>
                         </div>
@@ -51,18 +51,18 @@ export default function Header() {
                     <div className="flex items-center gap-2 sm:gap-4">
                         <a 
                             href="tel:+359892041499"
-                            className="flex items-center gap-2 bg-[#efc802] text-black px-3 py-2.5 sm:px-6 sm:py-3 rounded-xl font-black text-[10px] sm:text-xs hover:bg-slate-900 hover:text-white transition-all shadow-md active:scale-95 whitespace-nowrap"
+                            className="flex items-center gap-2 bg-[#efc802] text-black px-3 py-2 sm:px-6 sm:py-3 rounded-xl font-black text-[10px] sm:text-xs hover:bg-slate-900 hover:text-white transition-all shadow-md active:scale-95 whitespace-nowrap"
                         >
-                            <Phone className="w-3.5 h-3.5 sm:w-4 h-4" />
-                            <span className="hidden min-[360px]:inline">0892 041 499</span>
+                            <Phone className="w-3 h-3 sm:w-4 h-4" />
+                            <span className="inline">0892 041 499</span>
                         </a>
 
                         <button 
-                            className="lg:hidden p-2 text-slate-900 hover:bg-slate-50 rounded-xl transition-colors shrink-0"
+                            className="lg:hidden p-1.5 text-slate-900 hover:bg-slate-50 rounded-xl transition-colors shrink-0"
                             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                             aria-label="Toggle menu"
                         >
-                            {isMobileMenuOpen ? <X className="w-6 h-6 text-[#efc802]" /> : <Menu className="w-6 h-6 text-[#efc802]" />}
+                            {isMobileMenuOpen ? <X className="w-5 h-5 text-[#efc802]" /> : <Menu className="w-5 h-5 text-[#efc802]" />}
                         </button>
                     </div>
                 </nav>
@@ -70,7 +70,7 @@ export default function Header() {
 
             {/* Mobile Menu */}
             {isMobileMenuOpen && (
-                <div className="lg:hidden fixed inset-0 top-16 bg-white z-[90] overflow-y-auto animate-in fade-in slide-in-from-right duration-300">
+                <div className="lg:hidden fixed inset-0 top-14 sm:top-16 bg-white z-[90] overflow-y-auto animate-in fade-in slide-in-from-right duration-300">
                     <div className="container mx-auto px-6 py-8 flex flex-col gap-8">
                         <ul className="flex flex-col gap-6">
                             {navLinks.map((link) => (
