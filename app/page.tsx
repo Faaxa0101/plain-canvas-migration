@@ -2,7 +2,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { 
     ShieldCheck, 
-    Award, 
+    Zap, 
     Clock, 
     Hammer, 
     Droplets, 
@@ -12,7 +12,6 @@ import {
     MapPin,
     Star,
     ChevronDown,
-    Zap,
     TrendingUp,
     Truck,
     Check
@@ -32,10 +31,10 @@ const BULGARIAN_CITIES = [
 ];
 
 const SERVICES_SEO = [
-    { title: "Ремонт на покриви с керемиди", desc: "Професионално пренареждане на керемиди Bramac, Tondach и Kebe." },
-    { title: "Хидроизолация на плоски покриви", desc: "Полагане на воалит и течна гума за блокове и тераси." },
-    { title: "Изграждане на нови покривни конструкции", desc: "Проектиране и монтаж на дървени и метални конструкции." },
-    { title: "Тенекеджийски услуги и улуци", desc: "Монтаж на безшевни улуци и обшиване на комини и бордове." }
+    { title: "Ремонт на покриви с керемиди", desc: "Професионално пренареждане на керемиди Bramac, Tondach и Kebe с нова скара." },
+    { title: "Хидроизолация на плоски покриви", desc: "Полагане на воалит и течна гума за блокове, тераси и гаражи." },
+    { title: "Изграждане на нови покривни конструкции", desc: "Проектиране и монтаж на дървени и метални конструкции от нулата." },
+    { title: "Тенекеджийски услуги и улуци", desc: "Монтаж на безшевни улуци и обшиване на комини с ламарина." }
 ];
 
 export default function Home() {
@@ -61,13 +60,13 @@ export default function Home() {
                         <span className="text-white">НА ПОКРИВИ</span>
                     </h1>
                     
-                    <p className="text-white font-bold text-[10px] sm:text-xs uppercase tracking-[0.15em] mb-10 opacity-90 animate-in fade-in slide-in-from-left duration-700 delay-100">
+                    <p className="text-white font-bold text-[10px] sm:text-xs uppercase tracking-[0.15em] mb-10 opacity-90">
                         IRIS BUILD ENGINEERING - №1 В БЪЛГАРИЯ
                     </p>
 
                     <a 
                         href="tel:+359892041499" 
-                        className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all animate-in zoom-in duration-500 delay-300"
+                        className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all"
                     >
                         <span>ОБАДИ СЕ СЕГА</span>
                         <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center ml-6 shadow-inner">
@@ -182,7 +181,7 @@ export default function Home() {
                         <div className="relative">
                             <div className="absolute -inset-4 bg-[#efc802]/10 rounded-[3rem] blur-3xl scale-110"></div>
                             <img 
-                                src="https://i.ibb.co/mrRJFsrx/remont-pokrivi-a1.jpg" 
+                                src="https://i.ibb.co/PGLB631G/Gemini-Generated-Image-20mlg420mlg420ml.png" 
                                 alt="Майстори на Ирис Билд извършват ремонт на покрив" 
                                 className="relative rounded-[3rem] shadow-2xl border-8 border-white object-cover aspect-[4/5]"
                             />
