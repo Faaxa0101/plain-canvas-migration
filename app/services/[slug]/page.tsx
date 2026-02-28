@@ -127,7 +127,7 @@ const SERVICE_DATA: Record<string, any> = {
         category: 'Аварийни Ремонти',
         image: 'https://i.ibb.co/VphR6hPd/Gemini-Generated-Image-hhvprehhvprehhvp.png',
         description: 'Спешен ремонт на покриви в София. Бърза реакция при бури и големи течове 24/7.',
-        keywords: 'авариен ремонт на покрив, спешен ремонт покрив софия, теч от покрива помощ, поправка на покрив веднага',
+        keywords: 'авариен ремонт на покрив, bugarian roof repair emergency, спешен ремонт покрив софия, теч от покрива помощ, поправка на покрив веднага',
         content: `
             <p>Течът е сериозен? ИРИС БИЛД ИНЖЕНЕРИНГ предлага <strong>аварийни ремонти на покриви в София</strong> с реакция до 24 часа. Не чакайте, а ни <a href="tel:+359892041499">се обадете веднага</a>.</p>
             <p>Аварията често изисква частичен <a href="/services/remont-na-pokrivi">ремонт на покриви</a> или спешна <a href="/services/hidroizolacia">хидроизолация</a>. След спиране на теча, можем да ви предложим оферта за цялостно <a href="/services/novi-pokrivi">изграждане</a>. Проверете нашите <a href="/ceni">ЦЕНИ</a>.</p>
@@ -159,7 +159,8 @@ export default async function ServicePage({ params }: { params: any }) {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-32 pb-16 bg-white">
+            {/* Content Container - pt-28 for mobile to clear header */}
+            <div className="pt-28 sm:pt-32 pb-16 bg-white">
                 <div className="container mx-auto px-4">
                     <Link 
                         href="/services" 
@@ -220,7 +221,7 @@ export default async function ServicePage({ params }: { params: any }) {
                         </div>
 
                         <div className="lg:col-span-4 space-y-8">
-                            <div className="sticky top-32">
+                            <div className="sticky top-24">
                                 <div className="bg-white border border-slate-100 rounded-[3rem] p-10 shadow-xl overflow-hidden relative">
                                     <div className="absolute top-0 right-0 w-24 h-24 bg-[#efc802]/5 rounded-full blur-2xl"></div>
                                     <h3 className="text-2xl font-black mb-8 uppercase tracking-tighter border-b border-slate-50 pb-4">Защо да изберете нас?</h3>
@@ -259,6 +260,14 @@ export default async function ServicePage({ params }: { params: any }) {
                                         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-4">Експерт на линия</p>
                                         <a href="tel:+359892041499" className="text-2xl font-black text-slate-900 block hover:text-[#efc802]">0892 041 499</a>
                                     </div>
+                                </div>
+
+                                <div className="mt-8 bg-[#efc802] p-8 rounded-[3rem] text-center shadow-lg group hover:scale-[1.02] transition-all">
+                                    <h4 className="text-lg font-black uppercase mb-2">Безплатен Оглед</h4>
+                                    <p className="text-xs font-bold opacity-80 mb-6 uppercase tracking-tighter">За София и цяла България</p>
+                                    <Link href="/kontakti" className="inline-flex items-center gap-2 bg-black text-white px-6 py-3 rounded-xl font-black text-xs uppercase tracking-widest">
+                                        Заяви Оглед <ArrowRight className="w-4 h-4" />
+                                    </Link>
                                 </div>
                             </div>
                         </div>
