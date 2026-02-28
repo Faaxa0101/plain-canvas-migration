@@ -126,7 +126,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: ShieldCheck,
         category: 'Аварийни Ремонти',
         image: 'https://i.ibb.co/VphR6hPd/Gemini-Generated-Image-hhvprehhvprehhvp.png',
-        description: 'Спешен ремонт на покриви в София. Бърза реакция при бури и големи течове 24/7.',
+        description: 'Спешен ремонт на покриви in София. Бърза реакция при бури и големи течове 24/7.',
         keywords: 'авариен ремонт на покрив, bugarian roof repair emergency, спешен ремонт покрив софия, теч от покрива помощ, поправка на покрив веднага',
         content: `
             <p>Течът е сериозен? ИРИС БИЛД ИНЖЕНЕРИНГ предлага <strong>аварийни ремонти на покриви в София</strong> с реакция до 24 часа. Не чакайте, а ни <a href="tel:+359892041499">се обадете веднага</a>.</p>
@@ -159,7 +159,7 @@ export default async function ServicePage({ params }: { params: any }) {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            {/* Content Container - pt-28 for mobile to clear header */}
+            {/* Content Container - pt-32 for mobile to clear header */}
             <div className="pt-28 sm:pt-32 pb-16 bg-white">
                 <div className="container mx-auto px-4">
                     <Link 
