@@ -126,40 +126,19 @@ export default function GradovePage() {
             </section>
 
             <section className="py-24 bg-slate-50">
-                <div className="container mx-auto px-4 max-w-5xl">
-                    <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-                        <div>
-                            <h2 className="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-none">
-                                Защо сме лидер в <br /> <span className="text-[#efc802]">цяла България?</span>
-                            </h2>
-                            <div className="space-y-6 text-slate-600 font-medium">
-                                <p><strong>1. Физическо присъствие:</strong> Имаме складови бази и екипи, стратегически разположени в София, Пловдив и Шумен.</p>
-                                <p><strong>2. Прозрачни цени:</strong> Без значение от отдалечеността на обекта, ние предлагаме конкурентни <Link href="/ceni" className="text-[#efc802] font-black underline">цени за ремонт на покриви</Link>.</p>
-                                <p><strong>3. Експертиза:</strong> Познаваме спецификите на старите възрожденски покриви във Велико Търново и новите плоски покриви по Черноморието.</p>
-                            </div>
-                            <div className="mt-10">
-                                <Link href="/kontakti" className="inline-flex items-center gap-3 bg-slate-900 text-white px-8 py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-[#efc802] hover:text-black transition-all">
-                                    ЗАЯВИ БЕЗПЛАТЕН ОГЛЕД <ArrowRight className="w-4 h-4" />
-                                </Link>
-                            </div>
-                        </div>
-                        <div className="relative">
-                            <div className="absolute -inset-4 bg-[#efc802]/10 rounded-[3rem] blur-3xl"></div>
-                            <div className="relative rounded-[3rem] overflow-hidden shadow-2xl border-8 border-white aspect-[4/5]">
-                                <img src="https://picsum.photos/seed/bulgaria-roof/800/1000" alt="Ремонт на покриви в България" className="w-full h-full object-cover" />
-                                <div className="absolute bottom-6 left-6 right-6 bg-slate-900/90 backdrop-blur-md p-6 rounded-2xl border border-white/10">
-                                    <div className="flex items-center gap-4">
-                                        <div className="w-12 h-12 bg-[#efc802] rounded-xl flex items-center justify-center shrink-0">
-                                            <ShieldCheck className="w-6 h-6 text-black" />
-                                        </div>
-                                        <div>
-                                            <p className="text-[10px] font-black uppercase text-[#efc802] tracking-widest mb-1">Пълно покритие</p>
-                                            <p className="text-sm font-black text-white">Обслужваме всички 265 общини в България</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
+                <div className="container mx-auto px-4 max-w-4xl text-center">
+                    <h2 className="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-none">
+                        Защо сме лидер в <br /> <span className="text-[#efc802]">цяла България?</span>
+                    </h2>
+                    <div className="space-y-6 text-slate-600 font-medium text-lg max-w-2xl mx-auto">
+                        <p><strong>1. Физическо присъствие:</strong> Имаме складови бази и екипи, стратегически разположени в София, Пловдив и Шумен.</p>
+                        <p><strong>2. Прозрачни цени:</strong> Без значение от отдалечеността на обекта, ние предлагаме конкурентни <Link href="/ceni" className="text-[#efc802] font-black underline">цени за ремонт на покриви</Link>.</p>
+                        <p><strong>3. Експертиза:</strong> Познаваме спецификите на старите възрожденски покриви във Велико Търново и новите плоски покриви по Черноморието.</p>
+                    </div>
+                    <div className="mt-12">
+                        <Link href="/kontakti" className="inline-flex items-center gap-3 bg-slate-900 text-white px-10 py-5 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-[#efc802] hover:text-black transition-all shadow-xl">
+                            ЗАЯВИ БЕЗПЛАТЕН ОГЛЕД <ArrowRight className="w-4 h-4 ml-2" />
+                        </Link>
                     </div>
                 </div>
             </section>
@@ -173,7 +152,7 @@ export default function GradovePage() {
                             <span className="bg-black text-white px-4 py-1">още днес?</span>
                         </h3>
                         <p className="text-black/70 text-base sm:text-xl mb-12 font-bold max-w-xl mx-auto">
-                            Не губете време. Свържете се con нас за експресна оферта за ремонт на покриви във вашия град.
+                            Не губете време. Свържете се с нас за експресна оферта за ремонт на покриви във вашия град.
                         </p>
                         <a 
                             href="tel:+359892041499" 
@@ -182,7 +161,7 @@ export default function GradovePage() {
                             <Phone className="w-8 h-8 sm:w-10 sm:h-10" />
                             0892 041 499
                         </a>
-                        <p className="mt-8 text-[10px] font-black uppercase tracking-[0.2em] opacity-50">Работим 24/7 в цялата страна</p>
+                        <p className="mt-8 text-[10px] font-black uppercase tracking-[0.2em] opacity-50">Работим 24/7 в цяла България</p>
                     </div>
                 </div>
             </section>
