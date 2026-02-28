@@ -1,12 +1,12 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import { Calendar, User, ArrowRight } from 'lucide-react';
+import { Calendar, User, ArrowRight, Clock } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Блог за ремонт на покриви - Съвети, цени и новини | ИРИС БИЛД",
-    description: "Професионални съвети за ремонт на покриви в София, Пловдив, Варна и страната. Научете всичко за цените, материалите и хидроизолацията от експертите на Ирис Билд.",
+    title: "Блог за Ремонт на Покриви - Съвети, Цени и Новини | ИРИС БИЛД",
+    description: "Професионални съвети за ремонт на покриви в София, Пловдив, Варна и страната. Научете всичко за цените, материалите и хидроизолацията от експертите.",
     keywords: ["блог ремонт на покриви", "съвети за покрив", "ремонт на покриви софия блог", "цени покриви 2026", "хидроизолация съвети"],
 };
 
@@ -14,58 +14,34 @@ const POSTS = [
     {
         slug: 'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
         title: 'Как да изберем правилния майстор за ремонт на покриви в София?',
-        excerpt: 'Изборът на майстор е най-важното решение за дълготрайността на вашия покрив. Вижте на какво да обърнете внимание...',
-        date: '20 Май, 2026',
+        excerpt: 'Изборът на майстор е най-важното решение за дълготрайността на вашия покрив. Научете на какво да обърнете внимание при избора на фирма в София и как да разпознаете професионалистите.',
+        date: '28 Февруари, 2026',
         category: 'Ремонт на покриви',
-        image: 'https://picsum.photos/seed/blog1/800/600',
+        readTime: '15 мин'
     },
     {
         slug: 'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
         title: 'Цени за ремонт на покриви през 2026: Пълен наръчник',
-        excerpt: 'Разберете актуалните цени за труд и материали при ремонт на покриви в България за текущата година.',
-        date: '15 Май, 2026',
+        excerpt: 'Разберете актуалните цени за труд и материали при ремонт на покриви в България за текущата година. Пълна разбивка по градове и видове керемиди.',
+        date: '26 Февруари, 2026',
         category: 'Ремонт на покриви',
-        image: 'https://picsum.photos/seed/blog2/800/600',
+        readTime: '12 мин'
     },
     {
         slug: 'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
         title: 'Предимства на металните керемиди при изграждане на нов покрив',
-        excerpt: 'Защо металните керемиди стават все по-популярни при новото строителство в Пловдив и Благоевград?',
-        date: '10 Май, 2026',
+        excerpt: 'Защо металните керемиди стават все по-популярни при новото строителство в Пловдив и Благоевград? Предимства, живот и цена.',
+        date: '24 Февруари, 2026',
         category: 'Нови покриви',
-        image: 'https://picsum.photos/seed/blog3/800/600',
+        readTime: '10 мин'
     },
     {
         slug: 'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma',
         title: 'Хидроизолация на покриви: Защо е критична за вашия дом?',
-        excerpt: 'Предотвратете течовете и влагата навреме с качествена хидроизолация. Всичко за материалите и методите.',
-        date: '05 Май, 2026',
+        excerpt: 'Предотвратете течовете и влагата навреме с качествена хидроизолация. Всичко за материалите, методите и дълготрайната защита.',
+        date: '21 Февруари, 2026',
         category: 'Хидроизолация',
-        image: 'https://picsum.photos/seed/blog4/800/600',
-    },
-    {
-        slug: 'remont-na-pokrivi-plovdiv-specifiki-i-saveti',
-        title: 'Ремонт на покриви в Пловдив: Специфики и професионални съвети',
-        excerpt: 'Какви са предизвикателствата при покривните ремонти в региона на Пловдив и как да ги преодолеем.',
-        date: '01 Май, 2026',
-        category: 'Ремонт на покриви',
-        image: 'https://picsum.photos/seed/blog5/800/600',
-    },
-    {
-        slug: 'kak-da-podgotvim-pokriva-za-zimata-narachnik',
-        title: 'Как да подготвим покрива си за зимата: Пълен наръчник',
-        excerpt: 'Не чакайте първия сняг. Прочетете как да инспектирате и подготвите покривната конструкция за студените месеци.',
-        date: '25 Април, 2026',
-        category: 'Ремонт на покриви',
-        image: 'https://picsum.photos/seed/blog6/800/600',
-    },
-    {
-        slug: 'izgrajdane-na-pokriv-varna-burgas-predizvikatelstva',
-        title: 'Изграждане на покрив във Варна и Бургас: Морски предизвикателства',
-        excerpt: 'Как влагата и соленият въздух влияят на покрива и какви материали да изберем по Черноморието.',
-        date: '20 Април, 2026',
-        category: 'Нови покриви',
-        image: 'https://picsum.photos/seed/blog7/800/600',
+        readTime: '8 мин'
     }
 ];
 
@@ -81,7 +57,7 @@ export default function BlogPage() {
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
                         Блог и Съвети за Ремонт на Покриви
                     </h1>
-                    <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
+                    <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto leading-relaxed">
                         Всичко за ремонта на покриви в София, Пловдив, Варна, Бургас и страната - от цени до материали.
                     </p>
                 </div>
@@ -89,42 +65,40 @@ export default function BlogPage() {
 
             <section className="py-12 sm:py-24">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-10">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
                         {POSTS.map((post) => (
-                            <article key={post.slug} className="bg-white rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden shadow-xl border border-slate-100 group flex flex-col h-full hover:shadow-2xl transition-all duration-500">
-                                <Link href={`/blog/${post.slug}`} className="block relative aspect-[16/10] overflow-hidden">
-                                    <img 
-                                        src={post.image} 
-                                        alt={post.title} 
-                                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
-                                    />
-                                    <div className="absolute top-4 left-4 sm:top-6 sm:left-6">
-                                        <span className="bg-[#efc802] text-black px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-[8px] sm:text-[10px] font-black uppercase tracking-widest shadow-lg">
+                            <article key={post.slug} className="bg-white rounded-[2.5rem] sm:rounded-[3rem] overflow-hidden shadow-xl border border-slate-100 group flex flex-col h-full hover:shadow-2xl transition-all duration-500">
+                                <div className="p-10 sm:p-12 flex flex-col flex-grow">
+                                    <div className="flex flex-wrap items-center justify-between gap-4 mb-8">
+                                        <span className="bg-[#efc802]/10 text-[#efc802] px-4 py-1.5 rounded-full text-[10px] font-black uppercase tracking-widest">
                                             {post.category}
                                         </span>
-                                    </div>
-                                </Link>
-                                <div className="p-8 sm:p-10 flex flex-col flex-grow">
-                                    <div className="flex items-center gap-4 text-slate-400 text-[10px] sm:text-xs font-black uppercase tracking-widest mb-4 sm:mb-6">
-                                        <div className="flex items-center gap-2">
-                                            <Calendar className="w-3.5 h-3.5 sm:w-4 h-4 text-[#efc802]" /> {post.date}
-                                        </div>
-                                        <div className="flex items-center gap-2">
-                                            <User className="w-3.5 h-3.5 sm:w-4 h-4 text-[#efc802]" /> Ирис Билд
+                                        <div className="flex items-center gap-4 text-slate-400 text-[10px] font-black uppercase tracking-widest">
+                                            <div className="flex items-center gap-1.5">
+                                                <Calendar className="w-3.5 h-3.5 text-[#efc802]" /> {post.date}
+                                            </div>
+                                            <div className="flex items-center gap-1.5">
+                                                <Clock className="w-3.5 h-3.5 text-[#efc802]" /> {post.readTime}
+                                            </div>
                                         </div>
                                     </div>
-                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 sm:mb-6 group-hover:text-[#efc802] transition-colors leading-tight uppercase tracking-tighter">
+                                    <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-6 group-hover:text-[#efc802] transition-colors leading-tight uppercase tracking-tighter">
                                         <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                                     </h2>
-                                    <p className="text-slate-500 text-sm sm:text-base font-medium mb-8 sm:mb-10 line-clamp-3">
+                                    <p className="text-slate-500 text-sm sm:text-base font-medium mb-10 leading-relaxed line-clamp-4">
                                         {post.excerpt}
                                     </p>
-                                    <Link 
-                                        href={`/blog/${post.slug}`} 
-                                        className="mt-auto inline-flex items-center gap-2 text-slate-900 font-black text-xs sm:text-sm uppercase tracking-widest hover:text-[#efc802] transition-colors"
-                                    >
-                                        Прочети повече <ArrowRight className="w-4 h-4 sm:w-5 h-5" />
-                                    </Link>
+                                    <div className="mt-auto pt-8 border-t border-slate-50 flex items-center justify-between">
+                                        <div className="flex items-center gap-2 text-slate-400 text-[10px] font-black uppercase tracking-widest">
+                                            <User className="w-3.5 h-3.5 text-[#efc802]" /> Ирис Билд
+                                        </div>
+                                        <Link 
+                                            href={`/blog/${post.slug}`} 
+                                            className="inline-flex items-center gap-2 text-slate-900 font-black text-xs sm:text-sm uppercase tracking-widest hover:text-[#efc802] transition-colors"
+                                        >
+                                            Прочети повече <ArrowRight className="w-4 h-4" />
+                                        </Link>
+                                    </div>
                                 </div>
                             </article>
                         ))}

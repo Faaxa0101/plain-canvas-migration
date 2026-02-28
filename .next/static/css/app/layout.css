@@ -797,6 +797,12 @@ video {
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
 }
+.line-clamp-4 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+}
 .block {
   display: block;
 }
@@ -2355,6 +2361,10 @@ video {
 .hover\:bg-white\/10:hover {
   background-color: rgb(255 255 255 / 0.1);
 }
+.hover\:bg-\[\#efc802\]:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(239 200 2 / var(--tw-bg-opacity, 1));
+}
 .hover\:text-\[\#efc802\]:hover {
   --tw-text-opacity: 1;
   color: rgb(239 200 2 / var(--tw-text-opacity, 1));
@@ -2371,6 +2381,10 @@ video {
 .hover\:text-white:hover {
   --tw-text-opacity: 1;
   color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+.hover\:text-black:hover {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
 .hover\:underline:hover {
   text-decoration-line: underline;
