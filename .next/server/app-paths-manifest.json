@@ -2,5 +2,6 @@
   "/page": "app/page.js",
   "/services/page": "app/services/page.js",
   "/ceni/page": "app/ceni/page.js",
-  "/blog/page": "app/blog/page.js"
+  "/blog/page": "app/blog/page.js",
+  "/za-nas/page": "app/za-nas/page.js"
 }

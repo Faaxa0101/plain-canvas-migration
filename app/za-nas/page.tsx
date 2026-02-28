@@ -89,7 +89,11 @@ export default function AboutUs() {
                         </div>
                         <div className="relative">
                             <div className="absolute -inset-4 bg-[#efc802]/20 rounded-[2rem] sm:rounded-[3rem] blur-2xl sm:blur-3xl"></div>
-                            <img src="https://picsum.photos/seed/za-nas-1/800/1000" alt="Екипът на Ирис Билд" className="relative rounded-[2rem] sm:rounded-[3rem] shadow-2xl border-4 sm:border-8 border-white object-cover" />
+                            <img 
+                                src="https://i.ibb.co/PGLB631G/Gemini-Generated-Image-20mlg420mlg420ml.png" 
+                                alt="Екипът на Ирис Билд извършва ремонт на покрив" 
+                                className="relative rounded-[2rem] sm:rounded-[3rem] shadow-2xl border-4 sm:border-8 border-white object-cover aspect-[4/5]" 
+                            />
                             <div className="absolute -bottom-6 -left-6 sm:-bottom-10 sm:-left-10 bg-[#efc802] p-5 sm:p-8 rounded-2xl sm:rounded-3xl shadow-xl animate-fade-in">
                                 <div className="text-2xl sm:text-4xl font-black text-black">15+</div>
                                 <div className="text-[8px] sm:text-[10px] font-black uppercase tracking-widest text-black/70">Години Опит</div>
