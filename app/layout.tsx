@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
@@ -36,7 +35,7 @@ export const metadata: Metadata = {
     publisher: "ИРИС БИЛД ИНЖЕНЕРИНГ",
     openGraph: {
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
-        description: "Качествен ремонт на покриви с гаранция в София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
+        description: "Качествен ремонт на покриви с гаранция in София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
         url: 'https://iris-build.bg',
         siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
         locale: 'bg_BG',
@@ -120,19 +119,20 @@ export default function RootLayout({
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                 />
-                {children}
-                <StickyMobileCTA />
-
-                {/* Google Analytics - Optimized Loading */}
-                <Script src="https://www.googletagmanager.com/gtag/js?id=UA-118774042-1" strategy="afterInteractive" />
+                
+                {/* Google Analytics 4 (G4A) */}
+                <Script src="https://www.googletagmanager.com/gtag/js?id=G-Q2VNEKS65H" strategy="afterInteractive" />
                 <Script id="google-analytics" strategy="afterInteractive">
                     {`
                         window.dataLayer = window.dataLayer || [];
                         function gtag(){dataLayer.push(arguments);}
                         gtag('js', new Date());
-                        gtag('config', 'UA-118774042-1');
+                        gtag('config', 'G-Q2VNEKS65H');
                     `}
                 </Script>
+
+                {children}
+                <StickyMobileCTA />
             </body>
         </html>
     );

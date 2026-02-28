@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
+import StickyMobileCTA from "@/components/StickyMobileCTA";
 import "./globals.css";
 
 const inter = Inter({
     subsets: ["latin", "cyrillic"],
-    variable: "--font-inter"
+    variable: "--font-inter",
+    display: 'swap',
 });
 
 export const metadata: Metadata = {
@@ -13,28 +15,24 @@ export const metadata: Metadata = {
         default: "Ремонт на покриви София, Пловдив, Варна, Бургас - ИРИС БИЛД ИНЖЕНЕРИНГ",
         template: "%s | ИРИС БИЛД ИНЖЕНЕРИНГ"
     },
-    description: "Професионален ремонт на покриви в София, Пловдив, Варна, Бургас, Благоевград, Шумен и Враца. Хидроизолация и изграждане на нови покриви с 15г. гаранция.",
+    description: "Професионален ремонт на покриви в София, Пловдив, Варна, Бургас, Благоевград, Шумен и цяла България. Хидроизолация и изграждане на нови покриви с 15г. гаранция. Топ цени!",
     keywords: [
         "ремонт на покриви", 
         "ремонт на покриви София", 
         "ремонт на покриви Варна", 
         "ремонт на покриви Бургас", 
-        "ремонт на покриви Благоевград", 
-        "ремонт на покриви Пловдив", 
-        "ремонт на покриви Шумен", 
-        "ремонт на покриви Враца", 
-        "хидроизолация", 
-        "изграждане на покрив", 
-        "цени ремонт на покриви"
+        "ремонт на покриви Пловдив",
+        "хидроизолация на покриви", 
+        "изграждане на покрив",
+        "цени ремонт на покриви 2026",
+        "майстори за покриви",
+        "ремонт на покриви Благоевград",
+        "ремонт на покриви Шумен",
+        "ремонт на покриви Враца"
     ],
     authors: [{ name: "ИРИС БИЛД ИНЖЕНЕРИНГ" }],
     creator: "ИРИС БИЛД ИНЖЕНЕРИНГ",
     publisher: "ИРИС БИЛД ИНЖЕНЕРИНГ",
-    formatDetection: {
-        email: false,
-        address: false,
-        telephone: false,
-    },
     openGraph: {
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
         description: "Качествен ремонт на покриви с гаранция в София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
@@ -57,6 +55,7 @@ export default function RootLayout({
         "image": "https://iris-build.bg/images/logo.jpg",
         "url": "https://iris-build.bg",
         "telephone": "+359892041499",
+        "priceRange": "$$",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "София",
@@ -69,87 +68,71 @@ export default function RootLayout({
             "latitude": 42.6977,
             "longitude": 23.3219
         },
-        "servesArea": [
-            { "@type": "City", "name": "София" },
-            { "@type": "City", "name": "Пловдив" },
-            { "@type": "City", "name": "Варна" },
-            { "@type": "City", "name": "Бургас" },
-            { "@type": "City", "name": "Благоевград" },
-            { "@type": "City", "name": "Шумен" },
-            { "@type": "City", "name": "Враца" }
-        ],
         "openingHoursSpecification": {
             "@type": "OpeningHoursSpecification",
             "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday",
-                "Saturday",
-                "Sunday"
+                "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
             ],
             "opens": "00:00",
             "closes": "23:59"
         },
-        "priceRange": "$$"
+        "areaServed": [
+            "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", "Добрич", "Шумен", "Перник", "Хасково", "Ямбол", "Пазарджик", "Благоевград", "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище"
+        ],
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Покривни Услуги",
+            "itemListElement": [
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Ремонт на покриви с керемиди Bramac и Tondach",
+                        "description": "Цялостен ремонт на покриви, пренареждане на керемиди и подмяна на дървена скара."
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Хидроизолация на плоски покриви и тераси",
+                        "description": "Полагане на воалит и течна гума за трайна защита от течове."
+                    }
+                },
+                {
+                    "@type": "Offer",
+                    "itemOffered": {
+                        "@type": "Service",
+                        "name": "Изграждане на нови покривни конструкции",
+                        "description": "Проектиране и изграждане на дървени и метални покриви от нулата."
+                    }
+                }
+            ]
+        }
     };
 
     return (
         <html lang="bg">
-            <head>
-                <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
-                <link rel="icon" href="/favicon.ico" type="image/x-icon" />
-                
-                <link rel="stylesheet" href="/css/flexslider.css" type="text/css" media="all" />
-                <link rel="stylesheet" href="/css/owl.carousel.css" type="text/css" media="all" />
-                <link rel="stylesheet" href="/css/bootstrap.css" />
-                <link rel="stylesheet" href="/css/style.css" type="text/css" media="all" />
-                <link rel="stylesheet" href="/css/fontawesome-all.css" />
-                <link href="//fonts.googleapis.com/css?family=Raleway:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&amp;subset=latin-ext" rel="stylesheet" />
-            </head>
-            <body className={`${inter.variable} font-sans antialiased text-gray-800 bg-slate-50`}>
+            <body className={`${inter.variable} font-sans antialiased text-gray-800 bg-slate-50 pb-20 lg:pb-0`}>
                 <Script
                     id="json-ld"
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                 />
-                {children}
-
-                {/* Scripts */}
-                <Script src="/js/jquery-2.1.4.min.js" strategy="beforeInteractive" />
-                <Script src="/js/bootstrap.js" strategy="afterInteractive" />
-                <Script src="/js/odometer.js" strategy="afterInteractive" />
-                <Script src="/js/SmoothScroll.min.js" strategy="afterInteractive" />
-                <Script src="/js/move-top.js" strategy="afterInteractive" />
-                <Script src="/js/easing.js" strategy="afterInteractive" />
-                <Script src="/js/jquery.flexslider.js" strategy="afterInteractive" />
-                <Script src="/js/jquery.quicksand.js" strategy="afterInteractive" />
-                <Script src="/js/jquery.prettyPhoto.js" strategy="afterInteractive" />
-                <Script src="/js/script.js" strategy="afterInteractive" />
-
-                {/* Google Analytics */}
-                <Script src="https://www.googletagmanager.com/gtag/js?id=UA-118774042-1" strategy="afterInteractive" />
+                
+                {/* Google Analytics 4 (G4A) */}
+                <Script src="https://www.googletagmanager.com/gtag/js?id=G-Q2VNEKS65H" strategy="afterInteractive" />
                 <Script id="google-analytics" strategy="afterInteractive">
                     {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'UA-118774042-1');
-          `}
+                        window.dataLayer = window.dataLayer || [];
+                        function gtag(){dataLayer.push(arguments);}
+                        gtag('js', new Date());
+                        gtag('config', 'G-Q2VNEKS65H');
+                    `}
                 </Script>
 
-                {/* TYXO */}
-                <Script id="tyxo-analytics" strategy="afterInteractive">
-                    {`
-            (function(i,s,o,g,r,a,m){i['TyxoObject']=r;i[r]=i[r]||function(){
-            (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-            m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-            })(window,document,'script','//s.tyxo.com/c.js','tx');
-            tx('create', 'TX-734058204619');
-            tx('pageview');
-          `}
-                </Script>
+                {children}
+                <StickyMobileCTA />
             </body>
         </html>
     );
