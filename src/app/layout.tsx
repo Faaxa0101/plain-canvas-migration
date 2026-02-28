@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     publisher: "ИРИС БИЛД ИНЖЕНЕРИНГ",
     openGraph: {
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
-        description: "Качествен ремонт на покриви с гаранция в София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
+        description: "Качествен ремонт на покриви с гаранция in София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
         url: 'https://iris-build.bg',
         siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
         locale: 'bg_BG',
@@ -77,7 +77,7 @@ export default function RootLayout({
             "closes": "23:59"
         },
         "areaServed": [
-            "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", "Добрич", "Шумен", "Перник", "Хасково", "Ямбол", "Пазарджик", "Благоевград", "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище"
+            "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", "Dobrich", "Шумен", "Перник", "Хасково", "Ямбол", "Пазарджик", "Благоевград", "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище"
         ],
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
@@ -120,7 +120,7 @@ export default function RootLayout({
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                 />
                 
-                {/* Google Analytics 4 (G4A) */}
+                {/* Google Analytics 4 (GA4) with Global Call Tracking */}
                 <Script src="https://www.googletagmanager.com/gtag/js?id=G-Q2VNEKS65H" strategy="afterInteractive" />
                 <Script id="google-analytics" strategy="afterInteractive">
                     {`
@@ -128,6 +128,18 @@ export default function RootLayout({
                         function gtag(){dataLayer.push(arguments);}
                         gtag('js', new Date());
                         gtag('config', 'G-Q2VNEKS65H');
+
+                        // Global Call Conversion Tracker
+                        document.addEventListener('click', function(e) {
+                            var telLink = e.target.closest('a[href^="tel:"]');
+                            if (telLink) {
+                                gtag('event', 'call_conversion', {
+                                    'event_category': 'Lead Generation',
+                                    'event_label': telLink.href,
+                                    'value': 1
+                                });
+                            }
+                        });
                     `}
                 </Script>
 

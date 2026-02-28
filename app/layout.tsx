@@ -120,7 +120,7 @@ export default function RootLayout({
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                 />
                 
-                {/* Google Analytics 4 (G4A) */}
+                {/* Google Analytics 4 (GA4) with Global Call Tracking */}
                 <Script src="https://www.googletagmanager.com/gtag/js?id=G-Q2VNEKS65H" strategy="afterInteractive" />
                 <Script id="google-analytics" strategy="afterInteractive">
                     {`
@@ -128,6 +128,18 @@ export default function RootLayout({
                         function gtag(){dataLayer.push(arguments);}
                         gtag('js', new Date());
                         gtag('config', 'G-Q2VNEKS65H');
+
+                        // Global Call Conversion Tracker
+                        document.addEventListener('click', function(e) {
+                            var telLink = e.target.closest('a[href^="tel:"]');
+                            if (telLink) {
+                                gtag('event', 'call_conversion', {
+                                    'event_category': 'Lead Generation',
+                                    'event_label': telLink.href,
+                                    'value': 1
+                                });
+                            }
+                        });
                     `}
                 </Script>
 
