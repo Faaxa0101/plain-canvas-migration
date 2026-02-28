@@ -27,7 +27,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/ceni',
     '/galeria',
     '/kontakti',
-    '/blog'
+    '/blog',
+    '/gradove'
   ].map(route => ({
     url: `${baseUrl}${route}`,
     lastModified: new Date(),

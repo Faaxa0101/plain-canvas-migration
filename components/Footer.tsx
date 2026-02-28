@@ -51,7 +51,10 @@ export default function Footer() {
                                 <Link className="flex items-center gap-2 text-xs font-black hover:text-[#efc802] transition-colors uppercase tracking-tight" href="/blog">
                                     <ChevronRight className="w-4 h-4 text-[#efc802]" /> БЛОГ
                                 </Link>
-                                <Link className="flex items-center gap-2 text-xs font-black hover:text-[#efc802] transition-colors uppercase tracking-tight col-span-2" href="/kontakti">
+                                <Link className="flex items-center gap-2 text-xs font-black hover:text-[#efc802] transition-colors uppercase tracking-tight" href="/gradove">
+                                    <ChevronRight className="w-4 h-4 text-[#efc802]" /> ГРАДОВЕ
+                                </Link>
+                                <Link className="flex items-center gap-2 text-xs font-black hover:text-[#efc802] transition-colors uppercase tracking-tight" href="/kontakti">
                                     <ChevronRight className="w-4 h-4 text-[#efc802]" /> КОНТАКТИ
                                 </Link>
                             </div>
