@@ -3154,6 +3154,9 @@ video {
 .text-white\/80 {
   color: rgb(255 255 255 / 0.8);
 }
+.text-white\/30 {
+  color: rgb(255 255 255 / 0.3);
+}
 .underline {
   text-decoration-line: underline;
 }
@@ -4737,6 +4740,11 @@ video {
     gap: 2rem;
   }
 
+  .sm\:gap-x-6 {
+    -moz-column-gap: 1.5rem;
+         column-gap: 1.5rem;
+  }
+
   .sm\:space-x-2 > :not([hidden]) ~ :not([hidden]) {
     --tw-space-x-reverse: 0;
     margin-right: calc(0.5rem * var(--tw-space-x-reverse));
@@ -5044,6 +5052,10 @@ video {
 
   .md\:p-24 {
     padding: 6rem;
+  }
+
+  .md\:p-16 {
+    padding: 4rem;
   }
 
   .md\:text-5xl {

@@ -2,7 +2,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
-import { MapPin, Phone, ShieldCheck, Zap, Truck } from 'lucide-react';
+import { MapPin, Phone, ShieldCheck, Zap, Truck, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
@@ -75,14 +75,14 @@ const ADDITIONAL_TOWNS = [
     { name: "Ихтиман", slug: "ihtiman" },
     { name: "Омуртаг", slug: "omurtag" },
     { name: "Симитли", slug: "simitli" },
-    { name: "Septemvri", slug: "septemvri" },
-    { name: "Sopot", slug: "sopot" },
-    { name: "Krichim", slug: "krichim" },
-    { name: "Beloslav", slug: "beloslav" },
-    { name: "Devnya", slug: "devnya" },
-    { name: "Bojurishte", slug: "bojurishte" },
-    { name: "Kostinbrod", slug: "kostinbrod" },
-    { name: "Elin Pelin", slug: "elin-pelin" }
+    { name: "Септември", slug: "septemvri" },
+    { name: "Сопот", slug: "sopot" },
+    { name: "Кричим", slug: "krichim" },
+    { name: "Белослав", slug: "beloslav" },
+    { name: "Девня", slug: "devnya" },
+    { name: "Божурище", slug: "bojurishte" },
+    { name: "Костинброд", slug: "kostinbrod" },
+    { name: "Елин Пелин", slug: "elin-pelin" }
 ];
 
 export default function GradovePage() {
@@ -123,24 +123,27 @@ export default function GradovePage() {
                         </div>
                     </div>
 
-                    <div className="bg-slate-900 rounded-[3rem] p-8 sm:p-16 text-white shadow-2xl relative overflow-hidden">
+                    <div className="bg-slate-900 rounded-[3rem] p-8 sm:p-12 md:p-16 text-white shadow-2xl relative overflow-hidden">
                         <div className="absolute top-0 left-0 w-full h-1 bg-[#efc802]"></div>
                         <h2 className="text-2xl sm:text-4xl font-black uppercase tracking-tighter mb-12 text-center">
                             Изберете град за ремонт на покрив
                         </h2>
                         
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-6 gap-x-12 mb-16">
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-16">
                             {CITIES_MAP.map((city) => (
                                 <Link 
                                     key={city.slug} 
                                     href={`/gradove/${city.slug}`}
-                                    className="group border-b border-white/10 pb-4 hover:border-[#efc802] transition-colors"
+                                    className="group bg-white/5 border border-white/10 p-5 sm:p-6 rounded-2xl hover:bg-[#efc802] hover:border-[#efc802] transition-all duration-300"
                                 >
-                                    <div className="flex items-center gap-3">
-                                        <MapPin className="w-4 h-4 text-[#efc802]" />
-                                        <h4 className="text-sm sm:text-base font-black uppercase tracking-tight text-white group-hover:text-[#efc802] transition-colors whitespace-nowrap">
-                                            Ремонт на покриви {city.name}
-                                        </h4>
+                                    <div className="flex items-center justify-between gap-4">
+                                        <div className="flex items-center gap-3">
+                                            <MapPin className="w-5 h-5 text-[#efc802] group-hover:text-black shrink-0 transition-colors" />
+                                            <h4 className="text-sm sm:text-base font-black uppercase tracking-tight text-white group-hover:text-black leading-tight transition-colors">
+                                                Ремонт на покриви {city.name}
+                                            </h4>
+                                        </div>
+                                        <ArrowRight className="w-4 h-4 text-white/30 group-hover:text-black group-hover:translate-x-1 transition-all" />
                                     </div>
                                 </Link>
                             ))}
@@ -148,12 +151,12 @@ export default function GradovePage() {
 
                         <div className="pt-12 border-t border-white/10">
                             <h3 className="text-xl font-black uppercase tracking-widest mb-8 text-center text-slate-400">Всички останали градове:</h3>
-                            <div className="flex flex-wrap justify-center gap-x-6 gap-y-4">
+                            <div className="flex flex-wrap justify-center gap-x-4 sm:gap-x-6 gap-y-4">
                                 {ADDITIONAL_TOWNS.map((town) => (
                                     <Link 
                                         key={town.slug} 
                                         href={`/gradove/${town.slug}`}
-                                        className="text-[10px] sm:text-xs font-black uppercase tracking-widest text-slate-500 hover:text-[#efc802] transition-colors"
+                                        className="bg-white/5 px-4 py-2 rounded-lg text-[10px] sm:text-xs font-black uppercase tracking-widest text-slate-300 hover:bg-[#efc802] hover:text-black transition-all"
                                     >
                                         {town.name}
                                     </Link>
