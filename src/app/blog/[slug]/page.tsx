@@ -23,7 +23,7 @@ const BLOG_POSTS: Record<string, any> = {
             <p>Много често "евтините" майстори изчезват веднага след първия дъжд. Ние от ИРИС БИЛД гарантираме присъствие на пазара и отговорност към всеки клиент. Вижте актуалните ни <a href="/ceni">цени за ремонт на покриви</a>, за да се убедите в прозрачността на нашето предложение. Един легитимен договор ви дава сигурност, че материалите, за които плащате (например керемиди <strong>Bramac</strong> или <strong>Tondach</strong>), наистина ще бъдат положени.</p>
 
             <h2>3. Прозрачно ценообразуване без скрити такси</h2>
-            <p>Избягвайте "майстори", които дават цена без оглед. Една коректна оферта се изготвя след детайлна инспекция на състоянието на покривната конструкция. В София често се сблъскваме с подпокривни пространства, които са били лошо изолирани, което води до конденз и гниене на гредите.</p>
+            <p>Избягвайте "майстори", които дават цена без оглед. Една коректна оферта се изготвя след детайлна инспекция на състоянието на покривната конструкция. В София често се сблъскме с подпокривни пространства, които са били лошо изолирани, което води до конденз и гниене на гредите.</p>
             <p>Цената трябва да бъде разбита по пера: труд, материали, транспорт и извозване на строителни отпадъци. В Ирис Билд ние предоставяме крайна цена, която не се променя в процеса на работа, освен ако клиентът не пожелае допълнителни услуги.</p>
             
             <h2>4. Материали и технологии за столицата</h2>
@@ -95,14 +95,14 @@ export default async function BlogPost({ params }: { params: any }) {
     }
 
     return (
-        <div className="min-h-screen bg-slate-50">
+        <div className="min-h-screen bg-white">
             <Header />
 
-            <div className="pt-28 pb-16 bg-white">
+            <div className="pt-28 pb-16">
                 <div className="container mx-auto px-4">
                     <Link 
                         href="/blog" 
-                        className="inline-flex items-center gap-2 text-slate-400 font-black text-xs uppercase tracking-widest hover:text-[#efc802] mb-12 transition-colors"
+                        className="inline-flex items-center gap-2 text-slate-400 font-black text-[10px] uppercase tracking-[0.2em] hover:text-[#efc802] mb-12 transition-colors"
                     >
                         <ArrowLeft className="w-4 h-4" /> Назад към блога
                     </Link>
@@ -129,11 +129,13 @@ export default async function BlogPost({ params }: { params: any }) {
                             </div>
 
                             <div 
-                                className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed
-                                    prose-h2:text-3xl prose-h2:font-black prose-h2:text-slate-900 prose-h2:uppercase prose-h2:tracking-tighter prose-h2:mt-12 prose-h2:mb-6 prose-h2:border-l-8 prose-h2:border-[#efc802] prose-h2:pl-6
+                                className="prose prose-slate prose-xl max-w-none text-slate-600 font-medium leading-[1.8]
+                                    prose-h2:text-3xl prose-h2:font-black prose-h2:text-slate-900 prose-h2:uppercase prose-h2:tracking-tighter prose-h2:mt-16 prose-h2:mb-8 prose-h2:border-l-[12px] prose-h2:border-[#efc802] prose-h2:pl-8
+                                    prose-h3:text-2xl prose-h3:font-black prose-h3:text-slate-800 prose-h3:mt-12
                                     prose-strong:text-slate-900 prose-strong:font-black
                                     prose-a:text-[#efc802] prose-a:font-black prose-a:no-underline hover:prose-a:underline
-                                    prose-ul:list-disc prose-ul:pl-6 prose-li:mb-2
+                                    prose-ul:list-none prose-ul:pl-0 prose-li:mb-6 prose-li:relative prose-li:pl-8 prose-li:before:content-['✓'] prose-li:before:absolute prose-li:before:left-0 prose-li:before:text-[#efc802] prose-li:before:font-black
+                                    prose-p:mb-8
                                 "
                                 dangerouslySetInnerHTML={{ __html: post.content }}
                             />
@@ -144,29 +146,29 @@ export default async function BlogPost({ params }: { params: any }) {
                                 <div className="bg-slate-900 rounded-[3rem] p-10 text-white shadow-2xl relative overflow-hidden">
                                     <div className="absolute bottom-0 right-0 w-32 h-32 bg-[#efc802]/10 rounded-full blur-3xl"></div>
                                     <h3 className="text-2xl font-black mb-6 uppercase tracking-tighter">Нуждаете се от оглед?</h3>
-                                    <p className="text-slate-400 text-sm mb-8 font-medium">
-                                        Свържете се с нашите майстори още сега за професионална консултация и безплатен оглед в рамките на 24 часа.
+                                    <p className="text-slate-400 text-sm mb-8 font-medium leading-relaxed">
+                                        Нашите майстори са на разположение 24/7. Свържете се con нас още сега за професионална консултация и безплатен оглед до 24 часа.
                                     </p>
                                     <div className="space-y-4">
                                         <a 
                                             href="tel:+359892041499" 
-                                            className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-5 rounded-2xl font-black text-sm hover:scale-[1.02] transition-all shadow-lg active:scale-95 whitespace-nowrap"
+                                            className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-6 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-lg active:scale-95 whitespace-nowrap"
                                         >
-                                            <Phone className="w-5 h-5" />
+                                            <Phone className="w-6 h-6" />
                                             0892 041 499
                                         </a>
-                                        <div className="flex flex-col gap-3">
-                                            <div className="flex items-center gap-3 text-xs font-black uppercase text-slate-300">
-                                                <ShieldCheck className="w-4 h-4 text-[#efc802]" /> 15г. Гаранция
+                                        <div className="flex flex-col gap-4 mt-8 border-t border-white/10 pt-8">
+                                            <div className="flex items-center gap-3 text-xs font-black uppercase tracking-[0.1em] text-slate-300">
+                                                <ShieldCheck className="w-5 h-5 text-[#efc802]" /> 15г. Пълна Гаранция
                                             </div>
-                                            <div className="flex items-center gap-3 text-xs font-black uppercase text-slate-300">
-                                                <CheckCircle2 className="w-4 h-4 text-[#efc802]" /> 24/7 Реакция
+                                            <div className="flex items-center gap-3 text-xs font-black uppercase tracking-[0.1em] text-slate-300">
+                                                <CheckCircle2 className="w-5 h-5 text-[#efc802]" /> Безплатен оглед до 24ч.
                                             </div>
                                         </div>
                                     </div>
                                 </div>
 
-                                <div className="mt-8 bg-white border border-slate-100 rounded-[3rem] p-10 shadow-xl overflow-hidden relative group hover:scale-[1.02] transition-transform">
+                                <div className="mt-8 bg-slate-50 border border-slate-100 rounded-[3rem] p-10 shadow-xl overflow-hidden relative group hover:scale-[1.02] transition-transform">
                                     <h4 className="text-xl font-black mb-6 uppercase tracking-tighter">Експерти на линия</h4>
                                     <p className="text-slate-500 text-xs mb-8 font-bold leading-relaxed">
                                         Ние обслужваме София, Пловдив, Варна, Бургас и цяла България. Получете оферта докато пиете кафето си.

@@ -1941,6 +1941,9 @@ video {
 .leading-tight {
   line-height: 1.25;
 }
+.leading-\[1\.8\] {
+  line-height: 1.8;
+}
 .tracking-\[0\.15em\] {
   letter-spacing: 0.15em;
 }
