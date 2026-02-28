@@ -2,122 +2,161 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
-import { MapPin, Phone, ShieldCheck, CheckCircle2, Truck, Zap } from 'lucide-react';
+import { MapPin, Phone, ShieldCheck, Zap, Truck } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: "Ремонт на Покриви в Цяла България - София, Пловдив, Варна, Бургас | ИРИС БИЛД",
-    description: "Професионални майстори за ремонт на покриви във всички градове на България. София, Пловдив, Варна, Бургас, Благоевград и страната. 15г. гаранция и безплатен оглед.",
-    keywords: ["ремонт на покриви софия", "ремонт на покриви пловдив", "ремонт на покриви варна", "ремонт на покриви бургас", "ремонт на покриви благоевград", "ремонт на покриви враца", "ремонт на покриви шумен"],
+    title: "Ремонт на Покриви в Цяла България - Списък на Градовете | ИРИС БИЛД",
+    description: "Изберете вашия град за професионален ремонт на покриви. Обслужваме София, Пловдив, Варна, Бургас и всички населени места в България с 15г. гаранция.",
+    keywords: ["ремонт на покриви градове", "майстори за покриви българия", "ремонт на покриви софия", "ремонт на покриви пловдив"],
 };
 
-const MAIN_CITIES = [
-    "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", 
-    "Добрич", "Шумен", "Перник", "Хасково", "Ямбол", "Пазарджик", "Благоевград", 
-    "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", 
-    "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище"
+const CITIES_MAP = [
+    { name: "София", slug: "sofia" },
+    { name: "Пловдив", slug: "plovdiv" },
+    { name: "Варна", slug: "varna" },
+    { name: "Бургас", slug: "burgas" },
+    { name: "Русе", slug: "ruse" },
+    { name: "Стара Загора", slug: "stara-zagora" },
+    { name: "Плевен", slug: "pleven" },
+    { name: "Сливен", slug: "sliven" },
+    { name: "Добрич", slug: "dobrich" },
+    { name: "Шумен", slug: "shumen" },
+    { name: "Перник", slug: "pernik" },
+    { name: "Хасково", slug: "haskovo" },
+    { name: "Ямбол", slug: "yambol" },
+    { name: "Пазарджик", slug: "pazardjik" },
+    { name: "Благоевград", slug: "blagoevgrad" },
+    { name: "Велико Търново", slug: "veliko-turnovo" },
+    { name: "Враца", slug: "vraca" },
+    { name: "Габрово", slug: "gabrovo" },
+    { name: "Видин", slug: "vidin" },
+    { name: "Монтана", slug: "montana" },
+    { name: "Кюстендил", slug: "kyustendil" },
+    { name: "Кърджали", slug: "kurdjali" },
+    { name: "Ловеч", slug: "lovech" },
+    { name: "Силистра", slug: "silistra" },
+    { name: "Разград", slug: "razgrad" },
+    { name: "Смолян", slug: "smolyan" },
+    { name: "Търговище", slug: "turgovishte" }
 ];
 
 const ADDITIONAL_TOWNS = [
-    "Дупница", "Казанлък", "Асеновград", "Димитровград", "Сандански", "Самоков", "Лом", 
-    "Свищов", "Троян", "Велинград", "Ботевград", "Гоце Делчев", "Пещера", "Карлово", 
-    "Свиленград", "Панагюрище", "Чирпан", "Попово", "Раковски", "Радомир", "Първомай", 
-    "Берковица", "Раднево", "Поморие", "Провадия", "Нови Пазар", "Червен бряг", 
-    "Козлодуй", "Севлиево", "Мездра", "Ихтиман", "Омуртаг", "Симитли", "Септември", 
-    "Сопот", "Кричим", "Белослав", "Девня", "Божурище", "Костинброд", "Елин Пелин"
+    { name: "Дупница", slug: "dupnica" },
+    { name: "Казанлък", slug: "kazanluk" },
+    { name: "Асеновград", slug: "asenovgrad" },
+    { name: "Димитровград", slug: "dimitrovgrad" },
+    { name: "Сандански", slug: "sandanski" },
+    { name: "Самоков", slug: "samokov" },
+    { name: "Лом", slug: "lom" },
+    { name: "Свищов", slug: "svishtov" },
+    { name: "Троян", slug: "troyan" },
+    { name: "Велинград", slug: "velingrad" },
+    { name: "Ботевград", slug: "botevgrad" },
+    { name: "Гоце Делчев", slug: "goce-delchev" },
+    { name: "Пещера", slug: "peshtera" },
+    { name: "Карлово", slug: "karlovo" },
+    { name: "Свиленград", slug: "svilengrad" },
+    { name: "Панагюрище", slug: "panagyurishte" },
+    { name: "Чирпан", slug: "chirpan" },
+    { name: "Попово", slug: "popovo" },
+    { name: "Раковски", slug: "rakovski" },
+    { name: "Радомир", slug: "radomir" },
+    { name: "Първомай", slug: "purvomay" },
+    { name: "Берковица", slug: "berkovica" },
+    { name: "Раднево", slug: "radnevo" },
+    { name: "Поморие", slug: "pomorie" },
+    { name: "Провадия", slug: "provadiya" },
+    { name: "Нови Пазар", slug: "novi-pazar" },
+    { name: "Червен бряг", slug: "cherven-bryag" },
+    { name: "Козлодуй", slug: "kozloduy" },
+    { name: "Севлиево", slug: "sevlievo" },
+    { name: "Мездра", slug: "mezdra" },
+    { name: "Ихтиман", slug: "ihtiman" },
+    { name: "Омуртаг", slug: "omurtag" },
+    { name: "Симитли", slug: "simitli" },
+    { name: "Септември", slug: "septemvri" },
+    { name: "Сопот", slug: "sopot" },
+    { name: "Кричим", slug: "krichim" },
+    { name: "Белослав", slug: "beloslav" },
+    { name: "Девня", slug: "devnya" },
+    { name: "Божурище", slug: "bojurishte" },
+    { name: "Костинброд", slug: "kostinbrod" },
+    { name: "Елин Пелин", slug: "elin-pelin" }
 ];
 
 export default function GradovePage() {
-    const jsonLd = {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "serviceType": "Ремонт на покриви",
-        "provider": {
-            "@type": "LocalBusiness",
-            "name": "ИРИС БИЛД ИНЖЕНЕРИНГ",
-            "telephone": "+359892041499",
-            "priceRange": "$$"
-        },
-        "areaServed": [...MAIN_CITIES, ...ADDITIONAL_TOWNS].map(city => ({
-            "@type": "City",
-            "name": city
-        }))
-    };
-
     return (
         <div className="min-h-screen bg-slate-50">
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-            />
             <Header />
 
-            <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden text-white">
-                <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
-                <div className="container mx-auto px-4 relative z-10 text-center">
+            <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden text-white text-center">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/10 rounded-full blur-[80px] translate-x-1/2 -translate-y-1/2"></div>
+                <div className="container mx-auto px-4 relative z-10">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] sm:text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Регионално покритие</span>
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tighter mb-4 leading-tight">
                         Ремонт на Покриви в <span className="text-[#efc802]">Цяла България</span>
                     </h1>
-                    <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-3xl mx-auto">
-                        Ирис Билд Инженеринг обслужва всички 28 областни центъра и по-малките населени места с мобилни екипи и собствен транспорт.
+                    <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed">
+                        Изберете вашия град, за да научите повече за нашите професионални екипи и услуги във вашия регион.
                     </p>
                 </div>
             </div>
 
             <section className="py-12 sm:py-24 bg-white">
                 <div className="container mx-auto px-4">
-                    <div className="max-w-4xl mx-auto text-center mb-16 sm:mb-20">
-                        <h2 className="text-2xl sm:text-4xl font-black text-slate-900 uppercase tracking-tighter mb-6">Вашият Майстор за Покриви е Близо до Вас</h2>
-                        <p className="text-slate-600 text-base sm:text-lg leading-relaxed font-medium">
-                            Независимо дали се намирате в сърцето на <strong>София</strong>, по Черноморието във <strong>Варна</strong> или <strong>Бургас</strong>, или в подножието на Родопите в <strong>Пловдив</strong>, нашият екип пристига до 24 часа за безплатен оглед. Ние разполагаме с камиони, скелета и професионално оборудване, което ни прави независими от местни подизпълнители.
-                        </p>
-                    </div>
-
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
-                        <div className="p-8 rounded-[2.5rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
+                        <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <Truck className="w-12 h-12 text-[#efc802] mb-6" />
-                            <h3 className="text-xl font-black uppercase tracking-tight mb-4 text-slate-900">Собствена Логистика</h3>
-                            <p className="text-slate-500 text-sm font-bold">Доставяме материали (Bramac, Tondach, General Membrane) във всяка точка на страната без допълнително оскъпяване.</p>
+                            <h3 className="text-xl font-black uppercase tracking-tight mb-4">Собствена Логистика</h3>
+                            <p className="text-slate-500 text-sm font-bold">Доставяме материали до всяка точка на страната без оскъпяване.</p>
                         </div>
-                        <div className="p-8 rounded-[2.5rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
+                        <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <Zap className="w-12 h-12 text-[#efc802] mb-6" />
-                            <h3 className="text-xl font-black uppercase tracking-tight mb-4 text-slate-900">Експресна Реакция</h3>
-                            <p className="text-slate-500 text-sm font-bold">Мобилни екипи в Пловдив, Благоевград, Шумен и Враца, готови за авариен ремонт до 24 часа.</p>
+                            <h3 className="text-xl font-black uppercase tracking-tight mb-4">Експресна Реакция</h3>
+                            <p className="text-slate-500 text-sm font-bold">Мобилни екипи, готови за авариен ремонт до 24 часа във вашия град.</p>
                         </div>
-                        <div className="p-8 rounded-[2.5rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
+                        <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <ShieldCheck className="w-12 h-12 text-[#efc802] mb-6" />
-                            <h3 className="text-xl font-black uppercase tracking-tight mb-4 text-slate-900">Национална Гаранция</h3>
-                            <p className="text-slate-500 text-sm font-bold">15 години писмена гаранция за всеки обект в България, валидна пред закона.</p>
+                            <h3 className="text-xl font-black uppercase tracking-tight mb-4">Национална Гаранция</h3>
+                            <p className="text-slate-500 text-sm font-bold">15 години писмена гаранция за всеки обект в България.</p>
                         </div>
                     </div>
 
                     <div className="bg-slate-900 rounded-[3rem] p-8 sm:p-16 text-white shadow-2xl relative overflow-hidden">
                         <div className="absolute top-0 left-0 w-full h-1 bg-[#efc802]"></div>
                         <h2 className="text-2xl sm:text-4xl font-black uppercase tracking-tighter mb-12 text-center">
-                            Ремонт на покриви - Списък на обслужваните градове
+                            Изберете град за ремонт на покрив
                         </h2>
                         
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-y-6 gap-x-12 mb-16">
-                            {MAIN_CITIES.map((city) => (
-                                <div key={city} className="group border-b border-white/10 pb-4 hover:border-[#efc802] transition-colors">
+                            {CITIES_MAP.map((city) => (
+                                <Link 
+                                    key={city.slug} 
+                                    href={`/gradove/${city.slug}`}
+                                    className="group border-b border-white/10 pb-4 hover:border-[#efc802] transition-colors"
+                                >
                                     <div className="flex items-center gap-3">
                                         <MapPin className="w-4 h-4 text-[#efc802]" />
-                                        <h4 className="text-sm sm:text-base font-black uppercase tracking-tight text-white group-hover:text-[#efc802]">
-                                            Ремонт на покриви {city}
+                                        <h4 className="text-sm sm:text-base font-black uppercase tracking-tight text-white group-hover:text-[#efc802] transition-colors">
+                                            Ремонт на покриви {city.name}
                                         </h4>
                                     </div>
-                                </div>
+                                </Link>
                             ))}
                         </div>
 
                         <div className="pt-12 border-t border-white/10">
                             <h3 className="text-xl font-black uppercase tracking-widest mb-8 text-center text-slate-400">Обслужваме и всички останали градове:</h3>
-                            <div className="flex flex-wrap justify-center gap-x-6 gap-y-3">
+                            <div className="flex flex-wrap justify-center gap-x-6 gap-y-4">
                                 {ADDITIONAL_TOWNS.map((town) => (
-                                    <span key={town} className="text-[10px] sm:text-xs font-black uppercase tracking-widest text-slate-500 hover:text-white transition-colors cursor-default">
-                                        {town}
-                                    </span>
+                                    <Link 
+                                        key={town.slug} 
+                                        href={`/gradove/${town.slug}`}
+                                        className="text-[10px] sm:text-xs font-black uppercase tracking-widest text-slate-500 hover:text-[#efc802] transition-colors"
+                                    >
+                                        {town.name}
+                                    </Link>
                                 ))}
                             </div>
                         </div>
@@ -125,62 +164,7 @@ export default function GradovePage() {
                 </div>
             </section>
 
-            <section className="py-24 bg-slate-50">
-                <div className="container mx-auto px-4 max-w-4xl text-center">
-                    <h2 className="text-3xl sm:text-4xl font-black text-slate-900 uppercase tracking-tighter mb-8 leading-none">
-                        Защо сме лидер в <br /> <span className="text-[#efc802]">цяла България?</span>
-                    </h2>
-                    <div className="space-y-6 text-slate-600 font-medium text-lg max-w-2xl mx-auto">
-                        <p><strong>1. Физическо присъствие:</strong> Имаме складови бази и екипи, стратегически разположени в София, Пловдив и Шумен.</p>
-                        <p><strong>2. Прозрачни цени:</strong> Без значение от отдалечеността на обекта, ние предлагаме конкурентни <Link href="/ceni" className="text-[#efc802] font-black underline">цени за ремонт на покриви</Link>.</p>
-                        <p><strong>3. Експертиза:</strong> Познаваме спецификите на старите възрожденски покриви във Велико Търново и новите плоски покриви по Черноморието.</p>
-                    </div>
-                    <div className="mt-12">
-                        <Link href="/kontakti" className="inline-flex items-center gap-3 bg-slate-900 text-white px-10 py-5 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-[#efc802] hover:text-black transition-all shadow-xl">
-                            ЗАЯВИ БЕЗПЛАТЕН ОГЛЕД <ArrowRight className="w-4 h-4 ml-2" />
-                        </Link>
-                    </div>
-                </div>
-            </section>
-
-            <section className="py-24 bg-white">
-                <div className="container mx-auto px-4 text-center">
-                    <div className="max-w-4xl mx-auto bg-[#efc802] rounded-[3rem] p-12 sm:p-20 text-black shadow-2xl relative overflow-hidden group hover:scale-[1.02] transition-transform duration-500">
-                        <div className="absolute top-0 right-0 w-64 h-64 bg-white/20 rounded-full blur-[80px] translate-x-1/2 -translate-y-1/2"></div>
-                        <h3 className="text-3xl sm:text-5xl font-black mb-8 uppercase tracking-tighter leading-tight">
-                            Нуждаете се от майстор <br />
-                            <span className="bg-black text-white px-4 py-1">още днес?</span>
-                        </h3>
-                        <p className="text-black/70 text-base sm:text-xl mb-12 font-bold max-w-xl mx-auto">
-                            Не губете време. Свържете се с нас за експресна оферта за ремонт на покриви във вашия град.
-                        </p>
-                        <a 
-                            href="tel:+359892041499" 
-                            className="inline-flex items-center gap-4 bg-black text-white px-10 py-6 sm:px-16 sm:py-8 rounded-2xl font-black text-xl sm:text-3xl hover:bg-slate-800 transition-all shadow-xl active:scale-95 whitespace-nowrap"
-                        >
-                            <Phone className="w-8 h-8 sm:w-10 sm:h-10" />
-                            0892 041 499
-                        </a>
-                        <p className="mt-8 text-[10px] font-black uppercase tracking-[0.2em] opacity-50">Работим 24/7 в цяла България</p>
-                    </div>
-                </div>
-            </section>
-
             <Footer />
         </div>
-    );
-}
-
-function ArrowRight({ className }: { className?: string }) {
-    return (
-        <svg 
-            className={className} 
-            fill="none" 
-            stroke="currentColor" 
-            viewBox="0 0 24 24" 
-            xmlns="http://www.w3.org/2000/svg"
-        >
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M14 5l7 7m0 0l-7 7m7-7H3" />
-        </svg>
     );
 }

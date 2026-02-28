@@ -1,3 +1,4 @@
+
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -17,6 +18,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
     'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
     'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma'
+  ]
+
+  const cities = [
+    "sofia", "plovdiv", "varna", "burgas", "ruse", "stara-zagora", "pleven", "sliven", 
+    "dobrich", "shumen", "pernik", "haskovo", "yambol", "pazardjik", "blagoevgrad", 
+    "veliko-turnovo", "vraca", "gabrovo", "vidin", "montana", "kyustendil", 
+    "kurdjali", "lovech", "silistra", "razgrad", "smolyan", "turgovishte", "dupnica",
+    "kazanluk", "asenovgrad", "dimitrovgrad", "sandanski", "samokov", "lom", "svishtov",
+    "troyan", "velingrad", "botevgrad", "goce-delchev", "peshtera", "karlovo", 
+    "svilengrad", "panagyurishte", "chirpan", "popovo", "rakovski", "radomir", 
+    "purvomay", "berkovica", "radnevo", "pomorie", "provadiya", "novi-pazar", 
+    "cherven-bryag", "kozloduy", "sevlievo", "mezdra", "ihtiman", "omurtag", 
+    "simitli", "septemvri", "sopot", "krichim", "beloslav", "devnya", "bojurishte", 
+    "kostinbrod", "elin-pelin"
   ]
 
   const staticPages = [
@@ -49,5 +64,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  return [...staticPages, ...servicePages, ...blogPages]
+  const cityPages = cities.map(slug => ({
+    url: `${baseUrl}/gradove/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.5,
+  }))
+
+  return [...staticPages, ...servicePages, ...blogPages, ...cityPages]
 }

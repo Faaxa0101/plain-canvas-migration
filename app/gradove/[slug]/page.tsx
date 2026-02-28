@@ -1,0 +1,164 @@
+
+import Header from '@/components/Header';
+import Footer from '@/components/Footer';
+import Link from 'next/link';
+import { notFound } from 'next/navigation';
+import { Phone, CheckCircle2, ShieldCheck, Zap, ArrowRight, MapPin, Award, Clock } from 'lucide-react';
+import type { Metadata } from 'next';
+
+const CITIES_DATA: Record<string, string> = {
+    "sofia": "София", "plovdiv": "Пловдив", "varna": "Варна", "burgas": "Бургас", "ruse": "Русе",
+    "stara-zagora": "Стара Загора", "pleven": "Плевен", "sliven": "Сливен", "dobrich": "Добрич",
+    "shumen": "Шумен", "pernik": "Перник", "haskovo": "Хасково", "yambol": "Ямбол",
+    "pazardjik": "Пазарджик", "blagoevgrad": "Благоевград", "veliko-turnovo": "Велико Търново",
+    "vraca": "Враца", "gabrovo": "Габрово", "vidin": "Видин", "montana": "Монтана",
+    "kyustendil": "Кюстендил", "kurdjali": "Кърджали", "lovech": "Ловеч", "silistra": "Силистра",
+    "razgrad": "Разград", "smolyan": "Смолян", "turgovishte": "Търговище", "dupnica": "Дупница",
+    "kazanluk": "Казанлък", "asenovgrad": "Асеновград", "dimitrovgrad": "Димитровград",
+    "sandanski": "Сандански", "samokov": "Самоков", "lom": "Лом", "svishtov": "Свищов",
+    "troyan": "Троян", "velingrad": "Велинград", "botevgrad": "Ботевград", "goce-delchev": "Гоце Делчев",
+    "peshtera": "Пещера", "karlovo": "Карлово", "svilengrad": "Свиленград", "panagyurishte": "Панагюрище",
+    "chirpan": "Чирпан", "popovo": "Попово", "rakovski": "Раковски", "radomir": "Радомир",
+    "purvomay": "Първомай", "berkovica": "Берковица", "radnevo": "Раднево", "pomorie": "Поморие",
+    "provadiya": "Провадия", "novi-pazar": "Нови Пазар", "cherven-bryag": "Червен бряг",
+    "kozloduy": "Козлодуй", "sevlievo": "Севлиево", "mezdra": "Мездра", "ihtiman": "Ихтиман",
+    "omurtag": "Омуртаг", "simitli": "Симитли", "septemvri": "Септември", "sopot": "Сопот",
+    "krichim": "Кричим", "beloslav": "Белослав", "devnya": "Девня", "bojurishte": "Божурище",
+    "kostinbrod": "Костинброд", "elin-pelin": "Елин Пелин"
+};
+
+export async function generateMetadata({ params }: { params: any }): Promise<Metadata> {
+    const slug = (await params).slug;
+    const cityName = CITIES_DATA[slug];
+    if (!cityName) return { title: 'Градът не е намерен' };
+
+    return {
+        title: `Ремонт на Покриви ${cityName} - Цени и Качество | ИРИС БИЛД`,
+        description: `Търсите майстор за ремонт на покриви в ${cityName}? ИРИС БИЛД предлага професионална хидроизолация и ремонт в ${cityName} с 15г. гаранция и безплатен оглед.`,
+        keywords: [`ремонт на покриви ${cityName}`, `хидроизолация ${cityName}`, `майстори покриви ${cityName}`, `цени покриви ${cityName}`],
+    };
+}
+
+export default async function CityPage({ params }: { params: any }) {
+    const slug = (await params).slug;
+    const cityName = CITIES_DATA[slug];
+
+    if (!cityName) {
+        notFound();
+    }
+
+    const services = [
+        { title: "Ремонт на Покриви", href: "/services/remont-na-pokrivi" },
+        { title: "Хидроизолация", href: "/services/hidroizolacia" },
+        { title: "Нови Покриви", href: "/services/novi-pokrivi" },
+        { title: "Тенекеджийски услуги", href: "/services/tenekedjiiski-uslugi" }
+    ];
+
+    return (
+        <div className="min-h-screen bg-slate-50">
+            <Header />
+
+            <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden text-center text-white">
+                <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/10 rounded-full blur-[80px] translate-x-1/2 -translate-y-1/2"></div>
+                <div className="container mx-auto px-4 relative z-10">
+                    <span className="inline-flex items-center gap-2 bg-[#efc802] text-black px-4 py-1 rounded-full text-[10px] font-black tracking-widest uppercase mb-6">Локални Услуги</span>
+                    <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tighter mb-4 leading-tight">
+                        Ремонт на покриви <span className="text-[#efc802]">{cityName}</span>
+                    </h1>
+                    <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
+                        Професионално качество, писмена гаранция и директни цени от изпълнител за град {cityName} и региона.
+                    </p>
+                </div>
+            </div>
+
+            <section className="py-12 sm:py-24 bg-white">
+                <div className="container mx-auto px-4">
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
+                        <div className="lg:col-span-8">
+                            <div className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed
+                                prose-h2:text-3xl prose-h2:font-black prose-h2:text-slate-900 prose-h2:uppercase prose-h2:tracking-tighter prose-h2:mt-12 prose-h2:mb-6 prose-h2:border-l-8 prose-h2:border-[#efc802] prose-h2:pl-6
+                                prose-strong:text-slate-900 prose-strong:font-black
+                                prose-a:text-[#efc802] prose-a:font-black prose-a:no-underline hover:prose-a:underline
+                            ">
+                                <h2>Най-добрите Майстори за Покриви в {cityName}</h2>
+                                <p>
+                                    Търсите ли сигурна фирма за <strong>ремонт на покриви в {cityName}</strong>? ИРИС БИЛД ИНЖЕНЕРИНГ разполага с мобилни екипи, които обслужват района на {cityName} и всички околни села. Ние предлагаме безплатен оглед и изготвяне на оферта до 24 часа.
+                                </p>
+                                <p>
+                                    Нашият 15-годишен опит ни позволява да се справяме с всякакви предизвикателства - от стандартно пренареждане на керемиди до сложна <strong>хидроизолация на покриви в {cityName}</strong>. Използваме само сертифицирани материали от лидери като Bramac, Tondach и General Membrane.
+                                </p>
+
+                                <h2>Нашите Услуги в {cityName}</h2>
+                                <p>
+                                    В град {cityName} предлагаме пълен спектър от покривни дейности:
+                                </p>
+                                <ul>
+                                    <li><strong>Основен ремонт на покриви:</strong> Пълно разкриване, подмяна на скара и полагане на дифузно фолио.</li>
+                                    <li><strong>Хидроизолация:</strong> Професионално газопламъчно лепене на воалит и полагане на течна гума.</li>
+                                    <li><strong>Изграждане на нови покриви:</strong> Проектиране и монтаж на дървени и метални конструкции.</li>
+                                    <li><strong>Тенекеджийски услуги:</strong> Обшиване на комини, монтаж на безшевни улуци и водосточни системи.</li>
+                                </ul>
+
+                                <h2>Защо да изберете Ирис Билд за вашия обект в {cityName}?</h2>
+                                <p>
+                                    Ние разбираме, че покривът е най-важната инвестиция за сигурността на вашия дом. Затова за всеки ремонт в <strong>{cityName}</strong> ние предоставяме:
+                                </p>
+                                <ul>
+                                    <li>15 години писмена гаранция.</li>
+                                    <li>Директни цени без прекупвачи.</li>
+                                    <li>Собствен транспорт и скеле.</li>
+                                    <li>Бързо и чисто изпълнение без забавяне.</li>
+                                </ul>
+                                <p>
+                                    Вижте нашите актуални <Link href="/ceni">цени за ремонт на покриви</Link> и се свържете с нас още днес за консултация.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div className="lg:col-span-4 space-y-8">
+                            <div className="sticky top-24">
+                                <div className="bg-slate-900 rounded-[2.5rem] p-10 text-white shadow-2xl relative overflow-hidden">
+                                    <div className="absolute top-0 right-0 w-32 h-32 bg-[#efc802]/10 rounded-full blur-3xl"></div>
+                                    <h3 className="text-xl font-black mb-8 uppercase tracking-tighter">Бързи Връзки</h3>
+                                    <div className="space-y-4">
+                                        {services.map((service) => (
+                                            <Link 
+                                                key={service.href} 
+                                                href={service.href}
+                                                className="flex items-center justify-between p-4 bg-white/5 border border-white/10 rounded-2xl group hover:bg-[#efc802] hover:text-black transition-all"
+                                            >
+                                                <span className="font-black text-xs uppercase tracking-widest">{service.title}</span>
+                                                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                                            </Link>
+                                        ))}
+                                    </div>
+
+                                    <div className="mt-12 pt-8 border-t border-white/10 text-center">
+                                        <p className="text-[10px] font-black uppercase tracking-widest text-[#efc802] mb-4">Обадете се сега</p>
+                                        <a 
+                                            href="tel:+359892041499" 
+                                            className="text-2xl font-black block whitespace-nowrap hover:text-[#efc802] transition-colors"
+                                        >
+                                            0892 041 499
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <div className="mt-8 bg-[#efc802] rounded-[2.5rem] p-10 shadow-xl group hover:scale-[1.02] transition-transform">
+                                    <Zap className="w-10 h-10 text-black mb-6" />
+                                    <h4 className="text-xl font-black uppercase tracking-tighter mb-4 leading-none">Безплатен Оглед в {cityName}</h4>
+                                    <p className="text-black/70 text-xs font-bold uppercase mb-8">Нашите майстори са на разположение 24/7 за вашия регион.</p>
+                                    <Link href="/kontakti" className="inline-flex items-center gap-2 bg-black text-white px-8 py-4 rounded-xl font-black text-[10px] uppercase tracking-widest">
+                                        ЗАЯВИ ОГЛЕД <CheckCircle2 className="w-4 h-4" />
+                                    </Link>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <Footer />
+        </div>
+    );
+}
