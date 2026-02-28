@@ -23,7 +23,7 @@ export default function Home() {
                 <div className="absolute inset-0 z-0">
                     <img 
                         src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
-                        alt="Ремонт на покриви" 
+                        alt="Ремонт на покриви София" 
                         className="w-full h-full object-cover"
                     />
                     <div className="absolute inset-0 bg-black/60 backdrop-blur-[1px]"></div>
