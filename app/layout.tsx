@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
@@ -97,10 +98,6 @@ export default function RootLayout({
 
     return (
         <html lang="bg">
-            <head>
-                <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
-                <link rel="icon" href="/favicon.ico" type="image/x-icon" />
-            </head>
             <body className={`${inter.variable} font-sans antialiased text-gray-800 bg-slate-50`}>
                 <Script
                     id="json-ld"
@@ -108,18 +105,6 @@ export default function RootLayout({
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                 />
                 {children}
-
-                {/* Scripts */}
-                <Script src="/js/jquery-2.1.4.min.js" strategy="beforeInteractive" />
-                <Script src="/js/bootstrap.js" strategy="afterInteractive" />
-                <Script src="/js/odometer.js" strategy="afterInteractive" />
-                <Script src="/js/SmoothScroll.min.js" strategy="afterInteractive" />
-                <Script src="/js/move-top.js" strategy="afterInteractive" />
-                <Script src="/js/easing.js" strategy="afterInteractive" />
-                <Script src="/js/jquery.flexslider.js" strategy="afterInteractive" />
-                <Script src="/js/jquery.quicksand.js" strategy="afterInteractive" />
-                <Script src="/js/jquery.prettyPhoto.js" strategy="afterInteractive" />
-                <Script src="/js/script.js" strategy="afterInteractive" />
 
                 {/* Google Analytics */}
                 <Script src="https://www.googletagmanager.com/gtag/js?id=UA-118774042-1" strategy="afterInteractive" />

@@ -1,3 +1,4 @@
+
 {
   "name": "pokrivni-remonti",
   "version": "0.1.0",
@@ -47,7 +48,8 @@
     "zod": "^3.24.1",
     "autoprefixer": "^10.4.20",
     "genkit": "^1.0.4",
-    "@genkit-ai/google-genai": "^1.0.4"
+    "@genkit-ai/google-genai": "^1.0.4",
+    "sharp": "^0.33.5"
   },
   "devDependencies": {
     "typescript": "^5",

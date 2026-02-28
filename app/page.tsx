@@ -1,8 +1,8 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { 
     ShieldCheck, 
-    Zap, 
     Award, 
     Clock, 
     Hammer, 
@@ -18,8 +18,8 @@ export default function Home() {
         <div className="min-h-screen bg-white">
             <Header />
 
-            {/* HIGH-CONVERSION MOBILE HERO - Matches reference exactly */}
-            <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-20 overflow-hidden">
+            {/* HIGH-CONVERSION MOBILE HERO - Optimized for mobile clarity */}
+            <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-24 overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img 
                         src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
@@ -58,50 +58,62 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* DESKTOP HERO CAROUSEL */}
-            <div className="hidden lg:block banner pt-20">
-                <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
-                    <div className="carousel-inner" role="listbox">
-                        <div className="carousel-item active">
-                            <div className="carousel-caption">
-                                <h3 className="text-6xl uppercase font-black tracking-tighter leading-tight">Качествен Ремонт <br /> <span>на Покриви</span></h3>
-                                <p className="text-capitalize mt-3 mb-8 text-base font-bold uppercase tracking-widest">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-base px-10 py-4 bg-[#efc802] text-black font-black rounded-xl hover:bg-white transition-colors uppercase tracking-widest shadow-lg">ОБАДИ СЕ СЕГА ></a>
-                            </div>
-                        </div>
+            {/* DESKTOP HERO */}
+            <section className="hidden lg:flex relative h-[90vh] min-h-[700px] pt-20 items-center overflow-hidden bg-slate-900">
+                <div className="absolute inset-0 z-0 opacity-50">
+                    <img 
+                        src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
+                        alt="Професионален ремонт на покриви" 
+                        className="w-full h-full object-cover"
+                    />
+                </div>
+                <div className="container mx-auto px-4 relative z-10">
+                    <div className="max-w-3xl">
+                        <h3 className="text-7xl uppercase font-black tracking-tighter leading-tight text-white mb-6">
+                            Качествен Ремонт <br /> <span className="text-[#efc802]">на Покриви</span>
+                        </h3>
+                        <p className="mt-3 mb-12 text-lg font-bold uppercase tracking-widest text-slate-300">
+                            IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ
+                        </p>
+                        <a 
+                            href="tel:+359892041499" 
+                            className="inline-flex items-center gap-4 text-xl px-12 py-6 bg-[#efc802] text-black font-black rounded-2xl hover:bg-white transition-all uppercase tracking-widest shadow-2xl hover:scale-105 active:scale-95"
+                        >
+                            ОБАДИ СЕ СЕГА <ArrowRight className="w-6 h-6" />
+                        </a>
                     </div>
                 </div>
-            </div>
+            </section>
 
             {/* Trust Bar */}
-            <div className="bg-slate-50 py-8 sm:py-12 border-b border-slate-100">
+            <div className="bg-slate-50 py-12 border-b border-slate-100">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8">
-                        <div className="flex items-center gap-4 p-4 bg-white sm:bg-transparent rounded-2xl sm:rounded-none shadow-sm sm:shadow-none">
-                            <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-[#efc802] text-black flex items-center justify-center shadow-lg shrink-0">
-                                <ShieldCheck className="w-6 h-6 sm:w-8 sm:h-8" />
+                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                        <div className="flex items-center gap-4 p-6 bg-white rounded-3xl shadow-sm">
+                            <div className="w-16 h-16 rounded-2xl bg-[#efc802] text-black flex items-center justify-center shadow-lg shrink-0">
+                                <ShieldCheck className="w-8 h-8" />
                             </div>
                             <div>
-                                <h4 className="font-black text-slate-900 text-base sm:text-lg uppercase tracking-tight">100% Гаранция</h4>
-                                <p className="text-slate-500 text-xs sm:text-sm font-medium">До 15 години пълна сигурност.</p>
+                                <h4 className="font-black text-slate-900 text-lg uppercase tracking-tight">100% Гаранция</h4>
+                                <p className="text-slate-500 text-sm font-medium">До 15 години пълна сигурност.</p>
                             </div>
                         </div>
-                        <div className="flex items-center gap-4 p-4 bg-white sm:bg-transparent rounded-2xl sm:rounded-none shadow-sm sm:shadow-none">
-                            <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-[#efc802] text-black flex items-center justify-center shadow-lg shrink-0">
-                                <Clock className="w-6 h-6 sm:w-8 sm:h-8" />
+                        <div className="flex items-center gap-4 p-6 bg-white rounded-3xl shadow-sm">
+                            <div className="w-16 h-16 rounded-2xl bg-[#efc802] text-black flex items-center justify-center shadow-lg shrink-0">
+                                <Clock className="w-8 h-8" />
                             </div>
                             <div>
-                                <h4 className="font-black text-slate-900 text-base sm:text-lg uppercase tracking-tight">Експресен Оглед</h4>
-                                <p className="text-slate-500 text-xs sm:text-sm font-medium">Реакция до 24ч. в цялата страна.</p>
+                                <h4 className="font-black text-slate-900 text-lg uppercase tracking-tight">Експресен Оглед</h4>
+                                <p className="text-slate-500 text-sm font-medium">Реакция до 24ч. в цялата страна.</p>
                             </div>
                         </div>
-                        <div className="flex items-center gap-4 p-4 bg-white sm:bg-transparent rounded-2xl sm:rounded-none shadow-sm sm:shadow-none sm:col-span-2 md:col-span-1 justify-center sm:justify-start">
-                            <div className="w-12 h-12 sm:w-16 sm:h-16 rounded-xl sm:rounded-2xl bg-[#efc802] text-black flex items-center justify-center shadow-lg shrink-0">
-                                <Award className="w-6 h-6 sm:w-8 sm:h-8" />
+                        <div className="flex items-center gap-4 p-6 bg-white rounded-3xl shadow-sm sm:col-span-2 md:col-span-1">
+                            <div className="w-16 h-16 rounded-2xl bg-[#efc802] text-black flex items-center justify-center shadow-lg shrink-0">
+                                <Award className="w-8 h-8" />
                             </div>
                             <div>
-                                <h4 className="font-black text-slate-900 text-base sm:text-lg uppercase tracking-tight">Най-добра Цена</h4>
-                                <p className="text-slate-500 text-xs sm:text-sm font-medium">Директни цени от изпълнител.</p>
+                                <h4 className="font-black text-slate-900 text-lg uppercase tracking-tight">Най-добра Цена</h4>
+                                <p className="text-slate-500 text-sm font-medium">Директни цени от изпълнител.</p>
                             </div>
                         </div>
                     </div>
@@ -109,72 +121,72 @@ export default function Home() {
             </div>
 
             {/* Services Section */}
-            <section className="py-16 sm:py-24 md:py-32 bg-white">
+            <section className="py-24 bg-white">
                 <div className="container mx-auto px-4">
-                    <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-20">
-                        <span className="text-[#efc802] font-black tracking-[0.2em] text-[10px] sm:text-xs uppercase mb-4 block">Нашите Услуги</span>
-                        <h2 className="text-3xl sm:text-5xl md:text-6xl font-black text-slate-900 mb-6 leading-tight tracking-tighter uppercase">Професионални решения</h2>
+                    <div className="text-center max-w-3xl mx-auto mb-20">
+                        <span className="text-[#efc802] font-black tracking-[0.2em] text-xs uppercase mb-4 block">Нашите Услуги</span>
+                        <h2 className="text-4xl sm:text-6xl font-black text-slate-900 mb-6 leading-tight tracking-tighter uppercase">Професионални решения</h2>
                         <div className="w-16 h-1.5 bg-[#efc802] mx-auto rounded-full"></div>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-                        <div className="group bg-slate-50 rounded-[2rem] sm:rounded-[2.5rem] p-8 sm:p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
-                            <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#efc802] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 shadow-sm group-hover:bg-[#efc802] group-hover:text-black transition-all">
-                                <Hammer className="w-8 h-8 sm:w-10 sm:h-10" />
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <div className="group bg-slate-50 rounded-[2.5rem] p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
+                            <div className="w-20 h-20 bg-white text-[#efc802] rounded-3xl flex items-center justify-center mb-10 shadow-sm group-hover:bg-[#efc802] group-hover:text-black transition-all">
+                                <Hammer className="w-10 h-10" />
                             </div>
-                            <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Ремонт на Покриви</h3>
-                            <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-10 flex-grow">
-                                <li className="flex items-start gap-3 text-slate-700 text-sm sm:text-base font-bold">
+                            <h3 className="text-2xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Ремонт на Покриви</h3>
+                            <ul className="space-y-4 mb-10 flex-grow">
+                                <li className="flex items-start gap-3 text-slate-700 text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
                                     <span>Пренареждане на керемиди</span>
                                 </li>
-                                <li className="flex items-start gap-3 text-slate-700 text-sm sm:text-base font-bold">
+                                <li className="flex items-start gap-3 text-slate-700 text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
                                     <span>Смяна на греди и ламперия</span>
                                 </li>
                             </ul>
-                            <a href="/services/remont-na-pokrivi" className="inline-flex items-center text-base sm:text-lg font-black text-[#efc802] group-hover:translate-x-2 transition-transform uppercase tracking-widest">
-                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 h-6" />
+                            <a href="/services/remont-na-pokrivi" className="inline-flex items-center text-lg font-black text-[#efc802] group-hover:translate-x-2 transition-transform uppercase tracking-widest">
+                                Виж Детайли <ArrowRight className="ml-3 w-6 h-6" />
                             </a>
                         </div>
 
-                        <div className="group bg-slate-900 rounded-[2rem] sm:rounded-[2.5rem] p-8 sm:p-10 transition-all duration-500 hover:shadow-2xl flex flex-col relative overflow-hidden scale-100 md:scale-105 z-10 shadow-xl">
-                            <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white/10 text-[#efc802] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 backdrop-blur-md group-hover:bg-[#efc802] group-hover:text-black transition-all">
-                                <Droplets className="w-8 h-8 sm:w-10 sm:h-10" />
+                        <div className="group bg-slate-900 rounded-[2.5rem] p-10 transition-all duration-500 hover:shadow-2xl flex flex-col relative overflow-hidden scale-100 md:scale-105 z-10 shadow-xl">
+                            <div className="w-20 h-20 bg-white/10 text-[#efc802] rounded-3xl flex items-center justify-center mb-10 backdrop-blur-md group-hover:bg-[#efc802] group-hover:text-black transition-all">
+                                <Droplets className="w-10 h-10" />
                             </div>
-                            <h3 className="text-xl sm:text-2xl font-black text-white mb-4 uppercase tracking-tighter">Хидроизолация</h3>
-                            <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-10 flex-grow">
-                                <li className="flex items-start gap-3 text-slate-300 text-sm sm:text-base font-bold">
+                            <h3 className="text-2xl font-black text-white mb-4 uppercase tracking-tighter">Хидроизолация</h3>
+                            <ul className="space-y-4 mb-10 flex-grow">
+                                <li className="flex items-start gap-3 text-slate-300 text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
                                     <span>Газопламъчно лепене</span>
                                 </li>
-                                <li className="flex items-start gap-3 text-slate-300 text-sm sm:text-base font-bold">
+                                <li className="flex items-start gap-3 text-slate-300 text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
                                     <span>Работа с течна гума</span>
                                 </li>
                             </ul>
-                            <a href="/services/hidroizolacia" className="inline-flex items-center text-base sm:text-lg font-black text-white hover:text-[#efc802] transition-colors uppercase tracking-widest">
-                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 h-6" />
+                            <a href="/services/hidroizolacia" className="inline-flex items-center text-lg font-black text-white hover:text-[#efc802] transition-colors uppercase tracking-widest">
+                                Виж Детайли <ArrowRight className="ml-3 w-6 h-6" />
                             </a>
                         </div>
 
-                        <div className="group bg-slate-50 rounded-[2rem] sm:rounded-[2.5rem] p-8 sm:p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
-                            <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#efc802] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 shadow-sm group-hover:bg-[#efc802] group-hover:text-black transition-all">
-                                <Construction className="w-8 h-8 sm:w-10 sm:h-10" />
+                        <div className="group bg-slate-50 rounded-[2.5rem] p-10 transition-all duration-500 hover:bg-white hover:shadow-2xl border border-transparent hover:border-slate-100 flex flex-col">
+                            <div className="w-20 h-20 bg-white text-[#efc802] rounded-3xl flex items-center justify-center mb-10 shadow-sm group-hover:bg-[#efc802] group-hover:text-black transition-all">
+                                <Construction className="w-10 h-10" />
                             </div>
-                            <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Нови Покриви</h3>
-                            <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-10 flex-grow">
-                                <li className="flex items-start gap-3 text-slate-700 text-sm sm:text-base font-bold">
+                            <h3 className="text-2xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Нови Покриви</h3>
+                            <ul className="space-y-4 mb-10 flex-grow">
+                                <li className="flex items-start gap-3 text-slate-700 text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
                                     <span>Цялостни конструкции</span>
                                 </li>
-                                <li className="flex items-start gap-3 text-slate-700 text-sm sm:text-base font-bold">
+                                <li className="flex items-start gap-3 text-slate-700 text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
                                     <span>Монтаж на метални керемиди</span>
                                 </li>
                             </ul>
-                            <a href="/services/novi-pokrivi" className="inline-flex items-center text-base sm:text-lg font-black text-[#efc802] group-hover:translate-x-2 transition-transform uppercase tracking-widest">
-                                Виж Детайли <ArrowRight className="ml-3 w-5 h-5 sm:w-6 h-6" />
+                            <a href="/services/novi-pokrivi" className="inline-flex items-center text-lg font-black text-[#efc802] group-hover:translate-x-2 transition-transform uppercase tracking-widest">
+                                Виж Детайли <ArrowRight className="ml-3 w-6 h-6" />
                             </a>
                         </div>
                     </div>
