@@ -24,7 +24,6 @@ export default function Header() {
         { name: 'ЗА НАС', href: '/za-nas' },
         { name: 'ЦЕНИ', href: '/ceni' },
         { name: 'ГАЛЕРИЯ', href: '/galeria' },
-        { name: 'БЛОГ', href: '/blog' },
         { name: 'КОНТАКТИ', href: '/kontakti' },
     ];
 
@@ -40,7 +39,7 @@ export default function Header() {
                                 className="h-7 sm:h-10 md:h-12 w-auto object-contain"
                             />
                         </div>
-                        <div className="hidden min-[450px]:block leading-none">
+                        <div className="hidden min-[450px]:block leading-none text-left">
                             <span className="block text-[10px] sm:text-xs font-black text-slate-900 uppercase tracking-tight">ИРИС БИЛД</span>
                             <span className="block text-[8px] sm:text-[9px] font-black text-[#efc802] tracking-[0.1em] sm:tracking-[0.2em] uppercase">ИНЖЕНЕРИНГ</span>
                         </div>
@@ -83,7 +82,7 @@ export default function Header() {
             {/* Mobile Menu */}
             {isMobileMenuOpen && (
                 <div className="lg:hidden fixed inset-0 top-14 sm:top-16 bg-white z-[90] overflow-y-auto animate-in fade-in slide-in-from-right duration-300 h-screen">
-                    <div className="container mx-auto px-6 py-8 flex flex-col gap-8 pb-32">
+                    <div className="container mx-auto px-6 py-8 flex flex-col gap-8 pb-32 text-left">
                         <ul className="flex flex-col gap-6">
                             {navLinks.map((link) => (
                                 <li key={link.href} className="border-b border-slate-50 pb-4">
