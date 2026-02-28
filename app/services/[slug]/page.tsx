@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Phone, CheckCircle2, ShieldCheck, ArrowLeft, ArrowRight, Clock, Award, Hammer, Droplets, Construction, Wind, Home, Zap } from 'lucide-react';
@@ -11,7 +10,7 @@ const SERVICE_DATA: Record<string, any> = {
         title: 'Ремонт на Покриви София, Пловдив, Варна, Бургас - Пълен Наръчник',
         icon: Hammer,
         category: 'Ремонт на Покриви',
-        image: 'https://picsum.photos/seed/repair-1/1200/600',
+        image: 'https://i.ibb.co/gFP32yXN/Gemini-Generated-Image-i1yem2i1yem2i1ye.png',
         description: 'Професионален ремонт на покриви с 15 години гаранция. Обслужваме София и цялата страна с експресна реакция.',
         keywords: 'ремонт на покриви, ремонт на покриви софия, ремонт на покриви пловдив, ремонт на покриви варна, ремонт на покриви бургас, цени ремонт на покриви',
         content: `
@@ -48,7 +47,7 @@ const SERVICE_DATA: Record<string, any> = {
         title: 'Хидроизолация на Покриви и Тераси - Професионални Решения',
         icon: Droplets,
         category: 'Хидроизолация',
-        image: 'https://picsum.photos/seed/hydro-1/1200/600',
+        image: 'https://i.ibb.co/Y4VpWJMY/Gemini-Generated-Image-v693hlv693hlv693.png',
         description: 'Качествена хидроизолация за плоски и скатни покриви. Спрете течовете завинаги с Ирис Билд.',
         keywords: 'хидроизолация, хидроизолация на покриви, хидроизолация софия, течна гума, газопламъчно лепене, хидроизолация цени',
         content: `
@@ -73,7 +72,7 @@ const SERVICE_DATA: Record<string, any> = {
         title: 'Изграждане на Нови Покриви - Дървени и Метални Конструкции',
         icon: Construction,
         category: 'Нови Покриви',
-        image: 'https://picsum.photos/seed/new-1/1200/600',
+        image: 'https://i.ibb.co/35XdVJFX/Gemini-Generated-Image-k8g4yjk8g4yjk8g4.png',
         description: 'Професионално изграждане на нови покриви от А до Я. Модерни конструкции с доживотна здравина.',
         keywords: 'нови покриви, изграждане на покрив, изграждане на покрив софия, нови покриви пловдив, метални керемиди, дървени покриви',
         content: `
@@ -95,14 +94,14 @@ const SERVICE_DATA: Record<string, any> = {
         title: 'Тенекеджийски Услуги - Обшиване на Комини и Монтаж на Улуци',
         icon: Wind,
         category: 'Тенекеджийски Услуги',
-        image: 'https://picsum.photos/seed/metal-1/1200/600',
+        image: 'https://i.ibb.co/ksTQ26zq/image.png',
         description: 'Професионални тенекеджийски услуги. Обшиване на комини, бордове и монтаж на водосточни системи.',
         keywords: 'тенекеджийски услуги, обшиване на комини, монтаж на улуци, водосточни тръби, тенекеджия софия, безшевни улуци',
         content: `
             <p>Металните обшивки са най-важната защита на покрива от течове. Нашите <strong>тенекеджийски услуги в София</strong> осигуряват перфектно отвеждане на водата. Вижте актуалните ни <a href="/ceni">цени за тенекеджийски услуги</a>.</p>
 
             <h2>Какво включват нашите услуги?</h2>
-            <p>Тенекеджийството е неразделна част от всеки <a href="/services/remont-na-pokrivi">ремонт на покрив</a>.</p>
+            <p>Тенекеджийството е неразделна часть от всеки <a href="/services/remont-na-pokrivi">ремонт на покрив</a>.</p>
             <ul>
                 <li><strong>Обшиване на комини:</strong> Критична точка за течове.</li>
                 <li><strong>Монтаж на улуци:</strong> Вижте и нашите решения за <a href="/services/hidroizolacia">хидроизолация</a> на бордове.</li>
@@ -114,7 +113,7 @@ const SERVICE_DATA: Record<string, any> = {
         title: 'Надстройка на Тавани - Увеличете Жилищната си Площ',
         icon: Home,
         category: 'Надстройка на Тавани',
-        image: 'https://picsum.photos/seed/attic-1/1200/600',
+        image: 'https://i.ibb.co/XxDmhzrB/Gemini-Generated-Image-9gh9989gh9989gh9.png',
         description: 'Превърнете тъмния таван в модерна мансарда. Професионално повдигане и надстройка на тавани.',
         keywords: 'надстройка на тавани, повдигане на покрив, тавански помещения, мансарда изграждане, ремонт на таван',
         content: `
@@ -126,7 +125,7 @@ const SERVICE_DATA: Record<string, any> = {
         title: 'Аварийни Ремонти на Покриви - Спешна Помощ при Течове',
         icon: ShieldCheck,
         category: 'Аварийни Ремонти',
-        image: 'https://picsum.photos/seed/emergency-1/1200/600',
+        image: 'https://i.ibb.co/VphR6hPd/Gemini-Generated-Image-hhvprehhvprehhvp.png',
         description: 'Спешен ремонт на покриви в София. Бърза реакция при бури и големи течове 24/7.',
         keywords: 'авариен ремонт на покрив, спешен ремонт покрив софия, теч от покрива помощ, поправка на покрив веднага',
         content: `
@@ -155,8 +154,6 @@ export default async function ServicePage({ params }: { params: any }) {
     if (!service) {
         notFound();
     }
-
-    const Icon = service.icon;
 
     return (
         <div className="min-h-screen bg-slate-50">
@@ -262,14 +259,6 @@ export default async function ServicePage({ params }: { params: any }) {
                                         <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-4">Експерт на линия</p>
                                         <a href="tel:+359892041499" className="text-2xl font-black text-slate-900 block hover:text-[#efc802]">0892 041 499</a>
                                     </div>
-                                </div>
-
-                                <div className="mt-8 bg-[#efc802] p-8 rounded-[3rem] text-center shadow-lg group hover:scale-[1.02] transition-all">
-                                    <h4 className="text-lg font-black uppercase mb-2">Безплатен Оглед</h4>
-                                    <p className="text-xs font-bold opacity-80 mb-6 uppercase tracking-tighter">За София и цяла България</p>
-                                    <Link href="/kontakti" className="inline-flex items-center gap-2 bg-black text-white px-6 py-3 rounded-xl font-black text-xs uppercase tracking-widest">
-                                        Заяви Оглед <ArrowRight className="w-4 h-4" />
-                                    </Link>
                                 </div>
                             </div>
                         </div>

@@ -27,7 +27,7 @@ const SERVICES = [
         icon: Hammer,
         description: "Цялостен ремонт на стари покриви, пренареждане на керемиди, подмяна на греди и почистване на улуци.",
         features: ["Пренареждане на керемиди", "Смяна на скара", "Почистване на кал", "Подмяна на греди"],
-        image: "https://picsum.photos/seed/repair-1/600/400"
+        image: "https://i.ibb.co/gFP32yXN/Gemini-Generated-Image-i1yem2i1yem2i1ye.png"
     },
     {
         slug: "hidroizolacia",
@@ -35,7 +35,7 @@ const SERVICES = [
         icon: Droplets,
         description: "Висококачествена хидроизолация за плоски и скатни покриви с италиански и чешки воалит.",
         features: ["Газопламъчно лепене", "Течна гума", "Изолация на бордове", "Ремонт на тераси"],
-        image: "https://picsum.photos/seed/hydro-1/600/400"
+        image: "https://i.ibb.co/Y4VpWJMY/Gemini-Generated-Image-v693hlv693hlv693.png"
     },
     {
         slug: "novi-pokrivi",
@@ -43,7 +43,7 @@ const SERVICES = [
         icon: Construction,
         description: "Изграждане на изцяло нови покривни конструкции от дърво или метал с най-съвременни материали.",
         features: ["Дървени конструкции", "Метални керемиди", "Дифузно фолио", "Битумни шиндли"],
-        image: "https://picsum.photos/seed/new-1/600/400"
+        image: "https://i.ibb.co/35XdVJFX/Gemini-Generated-Image-k8g4yjk8g4yjk8g4.png"
     },
     {
         slug: "tenekedjiiski-uslugi",
@@ -51,7 +51,7 @@ const SERVICES = [
         icon: Wind,
         description: "Професионално обшиване на комини, капандури, улуци и водосточни тръби.",
         features: ["Обшиване на комини", "Монтаж на улуци", "Надулучни поли", "Казанчета"],
-        image: "https://picsum.photos/seed/metal-1/600/400"
+        image: "https://i.ibb.co/ksTQ26zq/image.png"
     },
     {
         slug: "nadstroika-na-tavani",
@@ -59,7 +59,7 @@ const SERVICES = [
         icon: Home,
         description: "Увеличаване на жилищното пространство чрез повдигане на нива и изграждане на тавански стаи.",
         features: ["Повдигане на покрива", "Топлоизолация", "Гипсокартон", "Покривни прозорци"],
-        image: "https://picsum.photos/seed/attic-1/600/400"
+        image: "https://i.ibb.co/XxDmhzrB/Gemini-Generated-Image-9gh9989gh9989gh9.png"
     },
     {
         slug: "avariini-remonti",
@@ -67,7 +67,7 @@ const SERVICES = [
         icon: ShieldCheck,
         description: "Бърза реакция при течове и бури. Отстраняваме проблема до 24 часа.",
         features: ["Спиране на течове", "Спешна инспекция", "Временни покрития", "Експресна оферта"],
-        image: "https://picsum.photos/seed/emergency-1/600/400"
+        image: "https://i.ibb.co/VphR6hPd/Gemini-Generated-Image-hhvprehhvprehhvp.png"
     }
 ];
 
@@ -76,7 +76,6 @@ export default function ServicesPage() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            {/* Page Header - Increased top padding for mobile to clear header */}
             <div className="pt-28 sm:pt-32 pb-16 sm:pb-24 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
@@ -85,7 +84,7 @@ export default function ServicesPage() {
                         Пълен Спектър Покривни Услуги
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
-                        Професионални решения за вашия дом или бизнес в София, Пловдив, Варна, Бургас и цялата страна.
+                        Професионални решения за вашия дом или бизнес в София, Пловдив, Варна, Бургас и страната.
                     </p>
                 </div>
             </div>
@@ -132,28 +131,6 @@ export default function ServicesPage() {
                                 </div>
                             </div>
                         ))}
-                    </div>
-                </div>
-            </section>
-
-            <section className="pb-16 sm:pb-24">
-                <div className="container mx-auto px-4 text-center">
-                    <div className="max-w-5xl mx-auto bg-slate-900 rounded-[2rem] sm:rounded-[3rem] p-8 sm:p-16 md:p-20 text-white shadow-2xl relative overflow-hidden">
-                        <div className="absolute bottom-0 right-0 w-64 sm:w-80 h-64 sm:h-80 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/4 translate-y-1/4"></div>
-                        <h3 className="text-2xl sm:text-4xl md:text-5xl font-black mb-6 sm:mb-8 uppercase tracking-tighter leading-tight">
-                            Нуждаете се от <br className="hidden sm:block" />
-                            <span className="text-[#efc802]">безплатен оглед?</span>
-                        </h3>
-                        <p className="text-slate-400 text-sm sm:text-lg mb-8 sm:mb-12 font-medium max-w-xl mx-auto">
-                            Свържете се с нас днес за професионална консултация и оферта в София, Пловдив, Варна и цяла България.
-                        </p>
-                        <a 
-                            href="tel:+359892041499" 
-                            className="inline-flex items-center justify-center gap-3 bg-[#efc802] text-black px-8 py-4 sm:px-12 sm:py-6 rounded-2xl font-black text-lg sm:text-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
-                        >
-                            <Phone className="w-6 h-6 sm:w-8 h-8" />
-                            0892 041 499
-                        </a>
                     </div>
                 </div>
             </section>
