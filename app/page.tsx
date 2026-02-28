@@ -24,6 +24,13 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselNext,
+  CarouselPrevious,
+} from "@/components/ui/carousel"
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -43,6 +50,34 @@ const SERVICES_SEO = [
     { title: "Хидроизолация на плоски покриви", desc: "Полагане на воалит и течна гума за блокове, тераси и гаражи." },
     { title: "Изграждане на нови покривни конструкции", desc: "Проектиране и монтаж на дървени и метални конструкции от нулата." },
     { title: "Тенекеджийски услуги и улуци", desc: "Монтаж на безшевни улуци и обшиване на комини с ламарина." }
+];
+
+const TESTIMONIALS = [
+    {
+        name: "Иван Иванов",
+        location: "гр. София",
+        quote: "Изключително професионално отношение. Ремонтираха покрива на къщата ми в Лозенец за 4 дни. Препоръчвам Ирис Билд за всеки, който търси качество.",
+    },
+    {
+        name: "Мария Колева",
+        location: "гр. Пловдив",
+        quote: "Имахме спешен теч в блока. Екипът дойде на следващия ден, направи оглед и веднага започна работа по хидроизолацията. Много коректни!",
+    },
+    {
+        name: "Георги Димитров",
+        location: "гр. Варна",
+        quote: "Положиха хидроизолация на терасата ни. Вече втора година нямаме никакви грижи. Цените са отлични за нивото на обслужване.",
+    },
+    {
+        name: "Петър Петров",
+        location: "гр. Бургас",
+        quote: "Изградиха чисто нов покрив от нулата. Работят чисто, спазват сроковете и договорът беше спазен до стотинка. Професионалисти.",
+    },
+    {
+        name: "Елена Стоянова",
+        location: "гр. Благоевград",
+        quote: "Търсих майстор за ремонт на покриви дълго време. Ирис Билд предложиха най-добро съотношение цена-качество и писмена гаранция.",
+    }
 ];
 
 export default function Home() {
@@ -78,7 +113,7 @@ export default function Home() {
                         href="tel:+359892041499" 
                         className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all whitespace-nowrap"
                     >
-                        <span>ОБАДИ СЕ СЕГА</span>
+                        <span className="whitespace-nowrap">0892 041 499</span>
                         <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center ml-6 shadow-inner">
                             <ChevronDown className="w-6 h-6 text-[#efc802]" />
                         </div>
@@ -163,7 +198,7 @@ export default function Home() {
                             <h2 className="text-4xl md:text-6xl font-black text-slate-900 mb-8 leading-[1.1] tracking-tighter uppercase">
                                 Вашият доверен партньор за <span className="text-[#efc802]">Ремонт на Покриви</span> в България
                             </h2>
-                            <div className="prose prose-slate prose-lg text-slate-600 font-medium leading-relaxed mb-10">
+                            <div className="prose prose-slate prose-lg text-slate-600 font-medium leading-relaxed mb-10 text-left">
                                 <p>
                                     Търсите ли сигурна фирма за <strong>ремонт на покриви в София</strong>, <strong>Пловдив</strong>, <strong>Варна</strong> или <strong>Бургас</strong>? ИРИС БИЛД ИНЖЕНЕРИНГ е лидер в сектора с над 15 години опит. Ние не просто поправяме покриви – ние изграждаме дълготрайна защита за Вашия дом.
                                 </p>
@@ -224,7 +259,7 @@ export default function Home() {
                             <div className="space-y-6">
                                 {SERVICES_SEO.map((s, i) => (
                                     <div key={i} className="flex gap-4 border-l-2 border-[#efc802]/30 pl-6 hover:border-[#efc802] transition-colors group">
-                                        <div>
+                                        <div className="text-left">
                                             <h4 className="font-black uppercase tracking-tight group-hover:text-[#efc802] transition-colors">{s.title}</h4>
                                             <p className="text-xs text-slate-500">{s.desc}</p>
                                         </div>
@@ -233,12 +268,12 @@ export default function Home() {
                             </div>
                         </div>
                         <div className="lg:col-span-8 bg-white/5 backdrop-blur-sm rounded-[3rem] p-8 sm:p-16 border border-white/10">
-                            <div className="prose prose-invert max-w-none">
+                            <div className="prose prose-invert max-w-none text-left">
                                 <h3 className="text-2xl font-black text-[#efc802] uppercase tracking-widest mb-6">Защо сме лидери в ремонта на покриви в София?</h3>
-                                <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
+                                <p className="text-slate-300 leading-relaxed text-sm sm:text-base mb-8">
                                     Ремонтът на покриви в София изисква познаване на специфичната архитектура - от старите сгради в Центъра и Лозенец до новите кооперации в Манастирски ливади и Кръстова вада. Ние използваме само сертифицирани материали от световни лидери като <strong>Bramac</strong>, <strong>Tondach</strong> и <strong>General Membrane</strong>. Нашите майстори са специализирани в:
                                 </p>
-                                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm font-bold uppercase text-[#efc802] list-none p-0">
+                                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm font-bold uppercase text-[#efc802] list-none p-0 mb-12">
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Почистване на кал и стара скара</li>
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Полагане на паропропусклива мембрана</li>
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Наковаване на двойна летвена скара</li>
@@ -265,7 +300,7 @@ export default function Home() {
             <section className="py-24 bg-white border-t border-slate-100">
                 <div className="container mx-auto px-4">
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
-                        <div className="lg:col-span-5">
+                        <div className="lg:col-span-5 text-left">
                             <span className="text-[#efc802] font-black tracking-widest text-xs uppercase mb-4 block">Нашите Обекти</span>
                             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-6 uppercase tracking-tighter leading-tight">
                                 Обслужваме <span className="text-[#efc802]">Цяла България</span>
@@ -305,6 +340,54 @@ export default function Home() {
                 </div>
             </section>
 
+            {/* TESTIMONIALS SECTION */}
+            <section className="py-24 bg-white">
+                <div className="container mx-auto px-4">
+                    <div className="text-center mb-16">
+                        <span className="text-[#efc802] font-black tracking-widest text-xs uppercase mb-4 block">Доволни Клиенти</span>
+                        <h2 className="text-4xl md:text-5xl font-black text-slate-900 uppercase tracking-tighter">Какво казват за нас</h2>
+                    </div>
+
+                    <div className="max-w-6xl mx-auto px-12">
+                        <Carousel
+                            opts={{
+                                align: "start",
+                                loop: true,
+                            }}
+                            className="w-full"
+                        >
+                            <CarouselContent>
+                                {TESTIMONIALS.map((t, i) => (
+                                    <CarouselItem key={i} className="md:basis-1/2 lg:basis-1/3 pl-4">
+                                        <div className="h-full p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col hover:border-[#efc802]/50 transition-colors duration-300">
+                                            <div className="flex gap-1 mb-6">
+                                                {[...Array(5)].map((_, starI) => (
+                                                    <Star key={starI} className="w-4 h-4 fill-[#efc802] text-[#efc802]" />
+                                                ))}
+                                            </div>
+                                            <p className="text-slate-600 font-medium italic mb-8 flex-grow text-sm leading-relaxed text-left">
+                                                "{t.quote}"
+                                            </p>
+                                            <div className="flex items-center gap-4 border-t border-slate-200 pt-6">
+                                                <div className="w-10 h-10 bg-slate-900 rounded-full flex items-center justify-center font-black text-[#efc802] text-sm shrink-0">
+                                                    {t.name.charAt(0)}
+                                                </div>
+                                                <div className="text-left">
+                                                    <h4 className="font-black text-slate-900 text-xs uppercase tracking-tight">{t.name}</h4>
+                                                    <p className="text-slate-400 text-[9px] font-bold uppercase tracking-widest">{t.location}</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </CarouselItem>
+                                ))}
+                            </CarouselContent>
+                            <CarouselPrevious className="-left-4 sm:-left-12 border-slate-200 text-slate-400 hover:bg-[#efc802] hover:text-black hover:border-[#efc802] transition-colors" />
+                            <CarouselNext className="-right-4 sm:-right-12 border-slate-200 text-slate-400 hover:bg-[#efc802] hover:text-black hover:border-[#efc802] transition-colors" />
+                        </Carousel>
+                    </div>
+                </div>
+            </section>
+
             {/* FAQ SECTION - SEO BENEFIT */}
             <section className="py-24 bg-slate-50">
                 <div className="container mx-auto px-4 max-w-4xl">
@@ -318,7 +401,7 @@ export default function Home() {
                             <AccordionTrigger className="text-left font-black text-slate-900 uppercase tracking-tight hover:no-underline">
                                 Колко струва ремонт на покрив през 2026?
                             </AccordionTrigger>
-                            <AccordionContent className="text-slate-600 font-medium leading-relaxed">
+                            <AccordionContent className="text-slate-600 font-medium leading-relaxed text-left">
                                 Цената за ремонт на покрив зависи от сложността, площта и използваните материали. Ние предлагаме варианти започващи от икономични пакети до премиум изпълнение с 15 години гаранция. За точна цена предлагаме безплатен оглед и детайлна оферта.
                             </AccordionContent>
                         </AccordionItem>
@@ -326,7 +409,7 @@ export default function Home() {
                             <AccordionTrigger className="text-left font-black text-slate-900 uppercase tracking-tight hover:no-underline">
                                 Предлагате ли гаранция за извършените ремонти?
                             </AccordionTrigger>
-                            <AccordionContent className="text-slate-600 font-medium leading-relaxed">
+                            <AccordionContent className="text-slate-600 font-medium leading-relaxed text-left">
                                 Да, за всеки наш обект издаваме писмена гаранция от 10 до 15 години в зависимост от вида на ремонта и вложените материали. Ние сме легитимна фирма с дългогодишна история.
                             </AccordionContent>
                         </AccordionItem>
@@ -334,7 +417,7 @@ export default function Home() {
                             <AccordionTrigger className="text-left font-black text-slate-900 uppercase tracking-tight hover:no-underline">
                                 Колко време отнема един ремонт на покрив?
                             </AccordionTrigger>
-                            <AccordionContent className="text-slate-600 font-medium leading-relaxed">
+                            <AccordionContent className="text-slate-600 font-medium leading-relaxed text-left">
                                 Стандартен ремонт на къща (около 100-150 кв.м.) обикновено отнема между 3 и 7 работни дни, в зависимост от метеорологичните условия и сложността на конструкцията.
                             </AccordionContent>
                         </AccordionItem>
@@ -342,7 +425,7 @@ export default function Home() {
                             <AccordionTrigger className="text-left font-black text-slate-900 uppercase tracking-tight hover:no-underline">
                                 Работите ли в малки села и отдалечени райони?
                             </AccordionTrigger>
-                            <AccordionContent className="text-slate-600 font-medium leading-relaxed">
+                            <AccordionContent className="text-slate-600 font-medium leading-relaxed text-left">
                                 Да, ИРИС БИЛД обслужва цяла България. Имаме мобилни екипи, които разполагат със собствен транспорт и техника, което ни позволява да поемем обекти във всяко населено място.
                             </AccordionContent>
                         </AccordionItem>
@@ -371,7 +454,7 @@ export default function Home() {
                                 className="w-full sm:w-auto flex items-center justify-center gap-4 bg-[#efc802] text-black px-12 py-7 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95 whitespace-nowrap"
                             >
                                 <Zap className="w-8 h-8 fill-current" />
-                                0892 041 499
+                                <span className="whitespace-nowrap">0892 041 499</span>
                             </a>
                         </div>
                     </div>
