@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
@@ -31,11 +30,6 @@ export const metadata: Metadata = {
     authors: [{ name: "ИРИС БИЛД ИНЖЕНЕРИНГ" }],
     creator: "ИРИС БИЛД ИНЖЕНЕРИНГ",
     publisher: "ИРИС БИЛД ИНЖЕНЕРИНГ",
-    formatDetection: {
-        email: false,
-        address: false,
-        telephone: false,
-    },
     openGraph: {
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
         description: "Качествен ремонт на покриви с гаранция в София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",

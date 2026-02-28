@@ -1,11 +1,23 @@
 'use client';
 
 import Link from 'next/link';
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { Phone, Menu, X } from 'lucide-react';
 
 export default function Header() {
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+    // Lock body scroll when mobile menu is open
+    useEffect(() => {
+        if (isMobileMenuOpen) {
+            document.body.style.overflow = 'hidden';
+        } else {
+            document.body.style.overflow = 'unset';
+        }
+        return () => {
+            document.body.style.overflow = 'unset';
+        };
+    }, [isMobileMenuOpen]);
 
     const navLinks = [
         { name: 'УСЛУГИ', href: '/services' },
@@ -20,7 +32,7 @@ export default function Header() {
         <header className="fixed top-0 left-0 right-0 z-[100] bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
             <div className="container mx-auto px-4 sm:px-6">
                 <nav className="flex items-center justify-between h-14 sm:h-16 md:h-20 gap-2">
-                    <Link href="/" className="flex items-center gap-2 sm:gap-3 group shrink-0">
+                    <Link href="/" className="flex items-center gap-2 sm:gap-3 group shrink-0" onClick={() => setIsMobileMenuOpen(false)}>
                         <div className="bg-white p-0.5 sm:p-1 rounded-lg sm:rounded-xl shadow-sm border border-slate-100 group-hover:scale-105 transition-transform duration-300 overflow-hidden shrink-0">
                             <img 
                                 src="/images/logo.jpg" 
@@ -58,11 +70,11 @@ export default function Header() {
                         </a>
 
                         <button 
-                            className="lg:hidden p-1.5 text-slate-900 hover:bg-slate-50 rounded-xl transition-colors shrink-0"
+                            className="lg:hidden p-2 text-slate-900 hover:bg-slate-50 rounded-xl transition-colors shrink-0 z-[110]"
                             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                             aria-label="Toggle menu"
                         >
-                            {isMobileMenuOpen ? <X className="w-5 h-5 text-[#efc802]" /> : <Menu className="w-5 h-5 text-[#efc802]" />}
+                            {isMobileMenuOpen ? <X className="w-6 h-6 text-[#efc802]" /> : <Menu className="w-6 h-6 text-[#efc802]" />}
                         </button>
                     </div>
                 </nav>
@@ -70,8 +82,8 @@ export default function Header() {
 
             {/* Mobile Menu */}
             {isMobileMenuOpen && (
-                <div className="lg:hidden fixed inset-0 top-14 sm:top-16 bg-white z-[90] overflow-y-auto animate-in fade-in slide-in-from-right duration-300">
-                    <div className="container mx-auto px-6 py-8 flex flex-col gap-8">
+                <div className="lg:hidden fixed inset-0 top-14 sm:top-16 bg-white z-[90] overflow-y-auto animate-in fade-in slide-in-from-right duration-300 h-screen">
+                    <div className="container mx-auto px-6 py-8 flex flex-col gap-8 pb-32">
                         <ul className="flex flex-col gap-6">
                             {navLinks.map((link) => (
                                 <li key={link.href} className="border-b border-slate-50 pb-4">
