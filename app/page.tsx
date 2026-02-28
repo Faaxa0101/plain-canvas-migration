@@ -76,7 +76,7 @@ export default function Home() {
 
                     <a 
                         href="tel:+359892041499" 
-                        className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all"
+                        className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all whitespace-nowrap"
                     >
                         <span>ОБАДИ СЕ СЕГА</span>
                         <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center ml-6 shadow-inner">
@@ -109,7 +109,7 @@ export default function Home() {
                         <div className="flex items-center gap-6">
                             <a 
                                 href="tel:+359892041499" 
-                                className="inline-flex items-center gap-4 text-xl px-12 py-6 bg-[#efc802] text-black font-black rounded-2xl hover:bg-white transition-all uppercase tracking-widest shadow-2xl hover:scale-105 active:scale-95"
+                                className="inline-flex items-center gap-4 text-xl px-12 py-6 bg-[#efc802] text-black font-black rounded-2xl hover:bg-white transition-all uppercase tracking-widest shadow-2xl hover:scale-105 active:scale-95 whitespace-nowrap"
                             >
                                 БЕЗПЛАТЕН ОГЛЕД <ArrowRight className="w-6 h-6" />
                             </a>
@@ -368,7 +368,7 @@ export default function Home() {
                         <div className="flex flex-col sm:flex-row items-center justify-center gap-8">
                             <a 
                                 href="tel:+359892041499" 
-                                className="w-full sm:w-auto flex items-center justify-center gap-4 bg-[#efc802] text-black px-12 py-7 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
+                                className="w-full sm:w-auto flex items-center justify-center gap-4 bg-[#efc802] text-black px-12 py-7 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95 whitespace-nowrap"
                             >
                                 <Zap className="w-8 h-8 fill-current" />
                                 0892 041 499

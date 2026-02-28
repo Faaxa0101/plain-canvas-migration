@@ -145,7 +145,7 @@ export default function Ceni() {
                         <div className="mt-auto">
                             <a 
                                 href="tel:+359892041499" 
-                                className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-5 rounded-2xl font-black text-sm hover:scale-[1.02] transition-all shadow-lg active:scale-95 uppercase tracking-widest"
+                                className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-5 rounded-2xl font-black text-sm hover:scale-[1.02] transition-all shadow-lg active:scale-95 uppercase tracking-widest whitespace-nowrap"
                             >
                                 <Phone className="w-5 h-5" />
                                 ОБАДИ СЕ СЕГА

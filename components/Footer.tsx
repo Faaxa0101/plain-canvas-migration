@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { Phone, Mail, MapPin, ChevronRight } from 'lucide-react';
 
@@ -15,7 +16,7 @@ export default function Footer() {
                                     <Phone className="w-5 h-5 text-[#efc802] shrink-0 mt-1" />
                                     <div className="text-left">
                                         <p className="text-[10px] font-black uppercase tracking-widest mb-1 opacity-60">Обадете ни се</p>
-                                        <a href="tel:+359892041499" className="text-lg font-black hover:text-[#efc802] transition-colors">0892 041 499</a>
+                                        <a href="tel:+359892041499" className="text-lg font-black hover:text-[#efc802] transition-colors whitespace-nowrap">0892 041 499</a>
                                     </div>
                                 </div>
                                 <div className="flex items-start gap-4">
@@ -87,7 +88,7 @@ export default function Footer() {
                 </div>
             </footer>
             <div className="bg-black py-6 sm:py-8 border-t border-white/5">
-                <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-white text-[9px] sm:text-[11px] font-black uppercase tracking-widest">
+                <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between architecture items-center gap-4 text-white text-[9px] sm:text-[11px] font-black uppercase tracking-widest">
                     <p className="text-center sm:text-left">© 2026 ИРИС БИЛД ИНЖЕНЕРИНГ. ВСИЧКИ ПРАВА ЗАПАЗЕНИ.</p>
                     <p className="opacity-50 text-center sm:text-right">made by <a href="https://maistor.faaxa.com" className="hover:text-[#efc802] transition-colors underline">maistor.faaxa.com</a></p>
                 </div>

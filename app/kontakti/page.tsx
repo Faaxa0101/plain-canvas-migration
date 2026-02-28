@@ -47,7 +47,7 @@ export default function Contacts() {
                                         </div>
                                         <div>
                                             <p className="text-[10px] font-black uppercase tracking-widest text-slate-400 mb-1">Телефон за връзка</p>
-                                            <a href="tel:+359892041499" className="text-2xl font-black text-slate-900 hover:text-[#efc802] transition-colors">0892 041 499</a>
+                                            <a href="tel:+359892041499" className="text-2xl font-black text-slate-900 hover:text-[#efc802] transition-colors whitespace-nowrap">0892 041 499</a>
                                             <p className="text-sm text-slate-500 font-medium mt-1">Обадете ни се за експресна оферта</p>
                                         </div>
                                     </div>

@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -157,7 +158,7 @@ export default function Remont() {
                         </p>
                         <a 
                             href="tel:+359892041499" 
-                            className="inline-flex items-center gap-4 bg-[#ecc805] text-black px-12 py-6 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
+                            className="inline-flex items-center gap-4 bg-[#ecc805] text-black px-12 py-6 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95 whitespace-nowrap"
                         >
                             <Phone className="w-8 h-8" />
                             ОБАДЕТЕТЕ НИ СЕ СЕГА!

@@ -251,14 +251,14 @@ export default async function ServicePage({ params }: { params: any }) {
                                         <p className="text-center text-[10px] font-black uppercase tracking-[0.2em] text-[#efc802]">Експерт на линия 24/7</p>
                                         <a 
                                             href="tel:+359892041499" 
-                                            className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-6 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-xl active:scale-95"
+                                            className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-6 rounded-2xl font-black text-xl hover:scale-[1.02] transition-all shadow-xl active:scale-95 whitespace-nowrap"
                                         >
                                             <Phone className="w-6 h-6" />
                                             0892 041 499
                                         </a>
                                         <Link 
                                             href="/kontakti" 
-                                            className="flex items-center justify-center gap-2 bg-white/5 border border-white/10 text-white w-full py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-white/10 transition-all"
+                                            className="flex items-center justify-center gap-2 bg-white/5 border border-white/10 text-white w-full py-4 rounded-2xl font-black text-xs uppercase tracking-widest hover:bg-white/10 transition-all whitespace-nowrap"
                                         >
                                             Заяви безплатен оглед <ArrowRight className="w-4 h-4" />
                                         </Link>
