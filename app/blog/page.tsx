@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
@@ -5,8 +6,8 @@ import { Calendar, User, ArrowRight } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Блог за ремонт на покриви - Съвети, цени и новини | ИРИС БИЛД",
-    description: "Професионални съвети за ремонт на покриви в София, Пловдив, Варна и страната. Научете всичко за цените, материалите и хидроизолацията от експертите на Ирис Билд.",
+    title: "Блог за Ремонт на Покриви - Съвети, Цени и Новини | ИРИС БИЛД",
+    description: "Професионални съвети за ремонт на покриви в София, Пловдив, Варна и страната. Научете всичко за цените, материалите и хидроизолацията от експертите.",
     keywords: ["блог ремонт на покриви", "съвети за покрив", "ремонт на покриви софия блог", "цени покриви 2026", "хидроизолация съвети"],
 };
 
@@ -38,27 +39,6 @@ const POSTS = [
         excerpt: 'Предотвратете течовете и влагата навреме с качествена хидроизолация. Всичко за материалите и методите.',
         date: '21 Февруари, 2026',
         category: 'Хидроизолация',
-    },
-    {
-        slug: 'remont-na-pokrivi-plovdiv-specifiki-i-saveti',
-        title: 'Ремонт на покриви в Пловдив: Специфики и професионални съвети',
-        excerpt: 'Какви са предизвикателствата при покривните ремонти в региона на Пловдив и как да ги преодолеем.',
-        date: '19 Февруари, 2026',
-        category: 'Ремонт на покриви',
-    },
-    {
-        slug: 'kak-da-podgotvim-pokriva-za-zimata-narachnik',
-        title: 'Как да подготвим покрива си за зимата: Пълен наръчник',
-        excerpt: 'Не чакайте първия сняг. Прочетете как да инспектирате и подготвите покривната конструкция за студените месеци.',
-        date: '16 Февруари, 2026',
-        category: 'Ремонт на покриви',
-    },
-    {
-        slug: 'izgrajdane-na-pokriv-varna-burgas-predizvikatelstva',
-        title: 'Изграждане на покрив във Варна и Бургас: Морски предизвикателства',
-        excerpt: 'Как влагата и соленият въздух влияят на покрива и какви материали да изберем по Черноморието.',
-        date: '14 Февруари, 2026',
-        category: 'Нови покриви',
     }
 ];
 
@@ -82,7 +62,7 @@ export default function BlogPage() {
 
             <section className="py-12 sm:py-24">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-10">
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
                         {POSTS.map((post) => (
                             <article key={post.slug} className="bg-white rounded-[2rem] sm:rounded-[2.5rem] overflow-hidden shadow-xl border border-slate-100 group flex flex-col h-full hover:shadow-2xl transition-all duration-500">
                                 <div className="p-8 sm:p-10 flex flex-col flex-grow">

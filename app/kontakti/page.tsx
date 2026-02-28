@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -6,6 +7,7 @@ import { Phone, Mail, MapPin, Clock, ShieldCheck } from 'lucide-react';
 export const metadata: Metadata = {
     title: "Контакти - ИРИС БИЛД ИНЖЕНЕРИНГ | Безплатен Оглед",
     description: "Свържете се с нас за безплатен оглед и оферта за ремонт на покрив. Обслужваме София и цялата страна 24/7. Професионално качество с гаранция.",
+    keywords: ["ремонт на покриви контакти", "безплатен оглед покрив", "майстор покриви телефон", "ремонт на покриви софия контакти"],
 };
 
 export default function Contacts() {
@@ -102,34 +104,6 @@ export default function Contacts() {
                                     className="grayscale group-hover:grayscale-0 transition-all duration-700"
                                 ></iframe>
                             </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            {/* High-Conversion Monster CTA */}
-            <section className="pb-24">
-                <div className="container mx-auto px-4 text-center">
-                    <div className="max-w-5xl mx-auto bg-slate-900 rounded-[3rem] p-12 md:p-20 text-white shadow-2xl relative overflow-hidden">
-                        <div className="absolute bottom-0 right-0 w-80 h-80 bg-[#efc802]/10 rounded-full blur-[100px] translate-x-1/4 translate-y-1/4"></div>
-                        
-                        <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-8">Спешна нуждa?</span>
-                        <h3 className="text-3xl md:text-5xl font-black mb-8 uppercase tracking-tighter leading-tight">
-                            Потърсете ни за <br />
-                            <span className="text-[#efc802]">експресна оферта</span>
-                        </h3>
-                        <p className="text-slate-400 text-lg mb-12 font-medium max-w-xl mx-auto leading-relaxed">
-                            Не губете време в чакане. Обадете се директно на нашите майстори и получете цена веднага по телефона.
-                        </p>
-                        
-                        <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-                            <a 
-                                href="tel:+359892041499" 
-                                className="w-full sm:w-auto flex items-center justify-center gap-4 bg-[#efc802] text-black px-12 py-6 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
-                            >
-                                <Phone className="w-8 h-8" />
-                                0892 041 499
-                            </a>
                         </div>
                     </div>
                 </div>

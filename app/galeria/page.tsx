@@ -1,61 +1,22 @@
+
 'use client';
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { useState } from 'react';
-import { Phone, ArrowRight, Camera } from 'lucide-react';
+import { Camera } from 'lucide-react';
 
 const IMAGES = [
-    // Ремонти през 2021
     { id: '2021-1', src: 'https://i.ibb.co/yBkyM6p8/2021-1.jpg', alt: 'Ремонт на покрив 2021', type: 'repair', tag: '2021' },
     { id: '2021-2', src: 'https://i.ibb.co/KcYxCzr0/2021-2.jpg', alt: 'Ремонт на покрив 2021', type: 'repair', tag: '2021' },
     { id: '2021-3', src: 'https://i.ibb.co/Q72784KJ/2021-3.jpg', alt: 'Ремонт на покрив 2021', type: 'repair', tag: '2021' },
     { id: '2021-4', src: 'https://i.ibb.co/60YQQyQQ/2021-4.jpg', alt: 'Ремонт на покрив 2021', type: 'repair', tag: '2021' },
     { id: '2021-5', src: 'https://i.ibb.co/Q7wJqpDv/2021-5.jpg', alt: 'Ремонт на покрив 2021', type: 'repair', tag: '2021' },
-
-    // Ремонт на покриви
     { id: '2020-4', src: 'https://i.ibb.co/HDR4pdgT/2020-4.jpg', alt: 'Ремонт на покрив София', type: 'repair' },
     { id: '2020-5', src: 'https://i.ibb.co/KzLfcJFg/2020-5.jpg', alt: 'Ремонт на покрив Пловдив', type: 'repair' },
-    { id: '2020-6', src: 'https://i.ibb.co/KcdPkqVt/2020-6.jpg', alt: 'Ремонт на покрив Варна', type: 'repair' },
-    { id: '2020-7', src: 'https://i.ibb.co/0yjq5Qp5/2020-7.jpg', alt: 'Ремонт на покрив Бургас', type: 'repair' },
-    { id: '2020-8', src: 'https://i.ibb.co/RGH5vmRp/2020-8.jpg', alt: 'Ремонт на покрив Благоевград', type: 'repair' },
-    { id: '2020-9', src: 'https://i.ibb.co/pvhgSZX4/2020-9.jpg', alt: 'Ремонт на покрив Шумен', type: 'repair' },
-    { id: '2020-10', src: 'https://i.ibb.co/235K0jY0/2020-10.jpg', alt: 'Ремонт на покрив Враца', type: 'repair' },
-    { id: '2020-11', src: 'https://i.ibb.co/qQ8k9ZY/2020-11.jpg', alt: 'Ремонт на покрив Перник', type: 'repair' },
-    { id: '2020-12', src: 'https://i.ibb.co/sL7Jnz5/2020-12.jpg', alt: 'Ремонт на покрив Русе', type: 'repair' },
-    { id: '2020-13', src: 'https://i.ibb.co/WWBRfCx7/2020-13.jpg', alt: 'Ремонт на покрив Хасково', type: 'repair' },
-    { id: 'rp-a1', src: 'https://i.ibb.co/mrRJFsrx/remont-pokrivi-a1.jpg', alt: 'Майстор за покриви', type: 'repair' },
-    { id: 'rp-a2', src: 'https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg', alt: 'Ремонт на покриви София цени', type: 'repair' },
-    { id: 'rp-a3', src: 'https://i.ibb.co/xSCJf1pR/remont-pokrivi-a3.jpg', alt: 'Изграждане на покрив', type: 'repair' },
-    { id: 'rp-a4', src: 'https://i.ibb.co/cSxCkxjV/remont-pokrivi-a4.jpg', alt: 'Цялостен ремонт на покрив', type: 'repair' },
-    { id: 'rp-a5', src: 'https://i.ibb.co/MkknKJqz/remont-pokrivi-a5.jpg', alt: 'Ремонт на покриви с керемиди', type: 'repair' },
-    { id: 'rp-a6', src: 'https://i.ibb.co/GvPvzHRJ/remont-pokrivi-a6.jpg', alt: 'Майстори за ремонт на покриви', type: 'repair' },
-    { id: 'rp-a7', src: 'https://i.ibb.co/230vq8Fc/remont-pokrivi-a7.jpg', alt: 'Ремонт на покриви в страната', type: 'repair' },
-    { id: 'rp-a8', src: 'https://i.ibb.co/k2XCtCcY/remont-pokrivi-a8.jpg', alt: 'Професионален ремонт на покрив', type: 'repair' },
-    { id: 'rp-a9', src: 'https://i.ibb.co/DgDGp2ZJ/remont-pokrivi-a9.jpg', alt: 'Покривни услуги', type: 'repair' },
-    { id: 'rp-a10', src: 'https://i.ibb.co/JWkB5kCP/remont-pokrivi-a10.jpg', alt: 'Качествен ремонт на покриви', type: 'repair' },
-    { id: 'rp-a11', src: 'https://i.ibb.co/JF701RpJ/remont-pokrivi-a11.jpg', alt: 'Ремонт на стари покриви', type: 'repair' },
-    { id: 'rp-a12', src: 'https://i.ibb.co/DThRzYY/remont-pokrivi-a12.jpg', alt: 'Майстори за покриви Пловдив', type: 'repair' },
-    { id: 'rp-a13', src: 'https://i.ibb.co/NgFJCr8p/remont-pokrivi-a13.jpg', alt: 'Ремонт на покриви Варна цени', type: 'repair' },
-    { id: 'rp-a14', src: 'https://i.ibb.co/0yCb5vKM/remont-pokrivi-a14.jpg', alt: 'Ремонт на покриви Бургас фирма', type: 'repair' },
-    { id: 'rp-a15', src: 'https://i.ibb.co/GfC3qZsg/remont-pokrivi-a15.jpg', alt: 'Ремонт на покриви с гаранция', type: 'repair' },
-    { id: 'rp-a16', src: 'https://i.ibb.co/h1sHYPxh/remont-pokrivi-a16.jpg', alt: 'Покривни ремонти София', type: 'repair' },
-    { id: 'rp-a17', src: 'https://i.ibb.co/S4NMCtYK/remont-pokrivi-a17.jpg', alt: 'Фирма за ремонт на покриви', type: 'repair' },
-    { id: 'rp-a18', src: 'https://i.ibb.co/XZN4rJ2L/remont-pokrivi-a18.jpg', alt: 'Ремонт на покрив цени 2026', type: 'repair' },
-
-    // Хидроизолация на покриви
-    { id: 'hydro-a8', src: 'https://i.ibb.co/k2XCtCcY/remont-pokrivi-a8.jpg', alt: 'Хидроизолация на покрив', type: 'hydro' },
-    { id: 'hydro-a10', src: 'https://i.ibb.co/JWkB5kCP/remont-pokrivi-a10.jpg', alt: 'Хидроизолация на покриви цени', type: 'hydro' },
-    { id: 'hydro-a12', src: 'https://i.ibb.co/DThRzYY/remont-pokrivi-a12.jpg', alt: 'Хидроизолация на плосък покрив', type: 'hydro' },
-    { id: 'hydro-a14', src: 'https://i.ibb.co/0yCb5vKM/remont-pokrivi-a14.jpg', alt: 'Полагане на хидроизолация', type: 'hydro' },
-    { id: 'hydro-a21', src: 'https://i.ibb.co/HDnbktB7/remont-pokrivi-a21.jpg', alt: 'Хидроизолация с воалит', type: 'hydro' },
-    { id: 'hydro-a22', src: 'https://i.ibb.co/6RHzczVT/remont-pokrivi-a22.jpg', alt: 'Хидроизолация на тераси', type: 'hydro' },
-    { id: 'hydro-a23', src: 'https://i.ibb.co/pvXVDNL2/remont-pokrivi-a23.jpg', alt: 'Течна гума за покриви', type: 'hydro' },
-    { id: 'hydro-a24', src: 'https://i.ibb.co/bMss6DBY/remont-pokrivi-a24.jpg', alt: 'Хидроизолация София', type: 'hydro' },
-    { id: 'hydro-a25', src: 'https://i.ibb.co/PZkCstJ2/remont-pokrivi-a25.jpg', alt: 'Хидроизолация Пловдив', type: 'hydro' },
-    { id: 'hydro-a26', src: 'https://i.ibb.co/d0nRpRVK/remont-pokrivi-a26.jpg', alt: 'Хидроизолация Варна', type: 'hydro' },
-    { id: 'hydro-a27', src: 'https://i.ibb.co/hJWTpyLb/remont-pokrivi-a27.jpg', alt: 'Хидроизолация Бургас', type: 'hydro' },
-    { id: 'hydro-a28', src: 'https://i.ibb.co/G35Q4Qhw/remont-pokrivi-a28.jpg', alt: 'Хидроизолация на блок', type: 'hydro' },
+    { id: 'hydro-1', src: 'https://i.ibb.co/HDnbktB7/remont-pokrivi-a21.jpg', alt: 'Хидроизолация с воалит', type: 'hydro' },
+    { id: 'hydro-2', src: 'https://i.ibb.co/6RHzczVT/remont-pokrivi-a22.jpg', alt: 'Хидроизолация на тераси', type: 'hydro' },
+    { id: 'hydro-3', src: 'https://i.ibb.co/pvXVDNL2/remont-pokrivi-a23.jpg', alt: 'Течна гума за покриви', type: 'hydro' }
 ];
 
 const CATEGORIES = [
@@ -133,15 +94,6 @@ export default function Gallery() {
                             </div>
                         ))}
                     </div>
-                    {filteredImages.length === 0 && (
-                        <div className="text-center py-20">
-                            <div className="w-16 h-16 sm:w-20 sm:h-20 bg-slate-100 rounded-full flex items-center justify-center mx-auto mb-6">
-                                <Camera className="w-8 h-8 sm:w-10 sm:h-10 text-slate-300" />
-                            </div>
-                            <p className="text-slate-400 font-black uppercase tracking-widest text-xs sm:text-sm">Галерията се обновява...</p>
-                            <p className="text-slate-400 font-medium mt-2 text-sm">Очаквайте скоро новите ни проекти.</p>
-                        </div>
-                    )}
                 </div>
             </section>
 

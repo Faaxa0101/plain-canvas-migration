@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Phone, CheckCircle2, ShieldCheck, ArrowLeft, ArrowRight, Clock, Award, Hammer, Droplets, Construction, Wind, Home, Zap } from 'lucide-react';
@@ -11,7 +12,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: Hammer,
         category: 'Ремонт на Покриви',
         image: 'https://i.ibb.co/gFP32yXN/Gemini-Generated-Image-i1yem2i1yem2i1ye.png',
-        description: 'Цялостен ремонт на покриви с 15 години гаранция. Експертно пренареждане на керемиди и ремонт на конструкции.',
+        description: 'Цялостен ремонт на покриви с 15 години гаранция. Експертно пренареждане на керемиди и ремонт на конструкции в София, Варна, Бургас и страната.',
         content: `
             <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Ремонтът на покрива е критична инвестиция за сигурността на Вашия дом. В ИРИС БИЛД ИНЖЕНЕРИНГ съчетаваме 15-годишен опит с най-модерните технологии за <strong>ремонт на покриви в София</strong>, Пловдив и страната.</p>
             
@@ -36,7 +37,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: Droplets,
         category: 'Хидроизолация',
         image: 'https://i.ibb.co/Y4VpWJMY/Gemini-Generated-Image-v693hlv693hlv693.png',
-        description: 'Качествена хидроизолация за плоски и скатни покриви. Газопламъчно лепене и течна гума.',
+        description: 'Качествена хидроизолация за плоски и скатни покриви. Газопламъчно лепене и течна гума с 15 години гаранция.',
         content: `
             <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Влагата е най-големият враг на сградата. Нашата <strong>хидроизолация на покриви в София</strong> и страната гарантира 100% херметичност и дълготрайна защита.</p>
             
@@ -57,7 +58,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: Construction,
         category: 'Нови Покриви',
         image: 'https://i.ibb.co/35XdVJFX/Gemini-Generated-Image-k8g4yjk8g4yjk8g4.png',
-        description: 'Проектиране и изграждане на изцяло нови покривни конструкции с доживотна здравина.',
+        description: 'Проектиране и изграждане на изцяло нови покривни конструкции с доживотна здравина в цяла България.',
         content: `
             <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Изграждането на нов покрив изисква прецизност и инженерна мисъл. ИРИС БИЛД ИНЖЕНЕРИНГ е лидер в <strong>изграждането на покриви в София</strong> и цяла България.</p>
             
@@ -78,7 +79,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: Wind,
         category: 'Тенекеджийски Услуги',
         image: 'https://i.ibb.co/ksTQ26zq/image.png',
-        description: 'Професионално обшиване на комини, бордове и монтаж на безшевни улуци.',
+        description: 'Професионално обшиване на комини, бордове и монтаж на безшевни улуци. 24/7 Реакция.',
         content: `
             <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Правилното отводняване е ключът към сухия дом. Нашите <strong>тенекеджийски услуги в София</strong> обхващат всичко от улука до обшивката на комина.</p>
             
@@ -98,7 +99,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: Home,
         category: 'Надстройка на Тавани',
         image: 'https://i.ibb.co/XxDmhzrB/Gemini-Generated-Image-9gh9989gh9989gh9.png',
-        description: 'Превърнете стария таван в модерно жилищно пространство чрез повдигане и надстройка.',
+        description: 'Превърнете стария таван в модерно жилищно пространство чрез повдигане и надстройка в цяла България.',
         content: `
             <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Имате нужда от повече пространство? Изберете <strong>надстройка на таван</strong>. Ние трансформираме неизползваеми тавански помещения в светли и уютни мансарди.</p>
             
@@ -118,7 +119,7 @@ const SERVICE_DATA: Record<string, any> = {
         icon: ShieldCheck,
         category: 'Аварийни Ремонти',
         image: 'https://i.ibb.co/VphR6hPd/Gemini-Generated-Image-hhvprehhvprehhvp.png',
-        description: 'Спешна помощ при течове и бури. Отстраняване на проблема в рамките на 24 часа.',
+        description: 'Спешна помощ при течове и бури. Отстраняване на проблема в рамките на 24 часа в София и страната.',
         content: `
             <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">При внезапен теч всяка минута е важна. ИРИС БИЛД ИНЖЕНЕРИНГ предлага <strong>аварийни ремонти на покриви в София</strong> с експресна мобилизация.</p>
             
@@ -168,7 +169,6 @@ export default async function ServicePage({ params }: { params: any }) {
                     </Link>
 
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-16">
-                        {/* MAIN CONTENT COLUMN */}
                         <div className="lg:col-span-8">
                             <span className="bg-[#efc802]/10 text-[#efc802] px-6 py-2 rounded-full text-[10px] font-black uppercase tracking-widest mb-8 inline-block">
                                 {service.category}
@@ -207,20 +207,8 @@ export default async function ServicePage({ params }: { params: any }) {
                                 "
                                 dangerouslySetInnerHTML={{ __html: service.content }}
                             />
-
-                            {/* MOBILE ONLY CTA */}
-                            <div className="mt-16 p-8 bg-[#efc802] rounded-[2.5rem] lg:hidden">
-                                <h3 className="text-xl font-black mb-4 uppercase tracking-tight text-black">Нуждаете се от цена веднага?</h3>
-                                <a 
-                                    href="tel:+359892041499" 
-                                    className="flex items-center justify-center gap-3 bg-black text-white w-full py-5 rounded-2xl font-black text-sm active:scale-95 transition-transform"
-                                >
-                                    <Phone className="w-5 h-5" /> 0892 041 499
-                                </a>
-                            </div>
                         </div>
 
-                        {/* SIDEBAR COLUMN */}
                         <div className="lg:col-span-4 space-y-8">
                             <div className="sticky top-24">
                                 <div className="bg-slate-900 rounded-[3rem] p-10 text-white shadow-2xl relative overflow-hidden">
@@ -279,33 +267,6 @@ export default async function ServicePage({ params }: { params: any }) {
                     </div>
                 </div>
             </div>
-
-            {/* FINAL CTA SECTION */}
-            <section className="py-24 bg-slate-50 border-t border-slate-100">
-                <div className="container mx-auto px-4 text-center">
-                    <div className="max-w-5xl mx-auto bg-white rounded-[3rem] p-12 md:p-24 shadow-xl border border-slate-100 relative overflow-hidden">
-                        <div className="absolute top-0 right-0 w-96 h-96 bg-[#efc802]/5 rounded-full blur-[120px] translate-x-1/2 -translate-y-1/2"></div>
-                        
-                        <span className="inline-flex items-center gap-2 bg-slate-100 px-6 py-2 rounded-full text-xs font-black tracking-widest uppercase text-slate-500 mb-10">Готови ли сте да започнем?</span>
-                        <h2 className="text-4xl md:text-7xl font-black text-slate-900 mb-10 uppercase tracking-tighter leading-[0.9]">
-                            Не позволявайте на <br /> теча да <span className="text-[#efc802]">разруши дома Ви</span>
-                        </h2>
-                        <p className="text-slate-500 text-lg sm:text-xl mb-14 font-medium max-w-2xl mx-auto leading-relaxed">
-                            Обадете се още днес за професионална консултация. Ние гарантираме коректност, бързина и най-добро съотношение цена-качество в България.
-                        </p>
-                        
-                        <div className="flex flex-col sm:flex-row items-center justify-center gap-8">
-                            <a 
-                                href="tel:+359892041499" 
-                                className="w-full sm:w-auto flex items-center justify-center gap-4 bg-slate-900 text-white px-12 py-7 rounded-2xl font-black text-2xl hover:scale-105 transition-all shadow-xl active:scale-95"
-                            >
-                                <Zap className="w-8 h-8 text-[#efc802] fill-current" />
-                                0892 041 499
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </section>
 
             <Footer />
         </div>

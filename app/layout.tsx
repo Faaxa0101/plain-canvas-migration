@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
@@ -54,6 +55,7 @@ export default function RootLayout({
         "image": "https://iris-build.bg/images/logo.jpg",
         "url": "https://iris-build.bg",
         "telephone": "+359892041499",
+        "priceRange": "$$",
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "София",
@@ -61,7 +63,19 @@ export default function RootLayout({
             "postalCode": "1000",
             "addressCountry": "BG"
         },
-        "priceRange": "$$",
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 42.6977,
+            "longitude": 23.3219
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
         "areaServed": [
             "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", "Добрич", "Шумен", "Перник", "Хасково", "Ямбол", "Пазарджик", "Благоевград", "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище"
         ],
@@ -73,21 +87,24 @@ export default function RootLayout({
                     "@type": "Offer",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "Ремонт на покриви"
+                        "name": "Ремонт на покриви с керемиди Bramac и Tondach",
+                        "description": "Цялостен ремонт на покриви, пренареждане на керемиди и подмяна на дървена скара."
                     }
                 },
                 {
                     "@type": "Offer",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "Хидроизолация"
+                        "name": "Хидроизолация на плоски покриви и тераси",
+                        "description": "Полагане на воалит и течна гума за трайна защита от течове."
                     }
                 },
                 {
                     "@type": "Offer",
                     "itemOffered": {
                         "@type": "Service",
-                        "name": "Изграждане на нови покриви"
+                        "name": "Изграждане на нови покривни конструкции",
+                        "description": "Проектиране и изграждане на дървени и метални покриви от нулата."
                     }
                 }
             ]

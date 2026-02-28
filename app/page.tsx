@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { 
@@ -22,6 +23,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+    title: "Ремонт на покриви София, Пловдив, Варна, Бургас - ИРИС БИЛД",
+    description: "Професионални майстори за ремонт на покриви в София и цяла България. 15г. гаранция, безплатен оглед и експресни цени за хидроизолация и нови покриви.",
+};
 
 const BULGARIAN_CITIES = [
     "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", 
