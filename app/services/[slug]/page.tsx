@@ -1,6 +1,7 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 import { Phone, CheckCircle2, ShieldCheck, ArrowLeft, ArrowRight, Clock, Award, Hammer, Droplets, Construction, Wind, Home, Zap } from 'lucide-react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
@@ -44,7 +45,7 @@ const SERVICE_DATA: Record<string, any> = {
             <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Видове хидроизолационни системи</h2>
             <p class="mb-6">Изборът на материал зависи от типа на покрива. Ние работим с водещи марки като General Membrane и чешки воалит.</p>
             <ul class="space-y-4 mb-8">
-                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black">✓</span> <strong>Битумна хидроизолация:</strong> Класическо газопламъчно лепене на воалит с посипка за UV защита.</li>
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black">✓</span> <strong>Битумна хидроизолация:</strong> Класическо газопламъчно лепене на воалит con посипка за UV защита.</li>
                 <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black">✓</span> <strong>Течна гума:</strong> Иновативно безшевно покритие, идеално за тераси и сложни геометрии.</li>
                 <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black">✓</span> <strong>Мембрани за плоски покриви:</strong> Специализирани решения за жилищни блокове и индустриални халета.</li>
             </ul>
@@ -192,11 +193,12 @@ export default async function ServicePage({ params }: { params: any }) {
                                 </div>
                             </div>
 
-                            <div className="rounded-[3rem] overflow-hidden mb-12 shadow-2xl border-8 border-slate-50 group">
-                                <img 
+                            <div className="rounded-[3rem] overflow-hidden mb-12 shadow-2xl border-8 border-slate-50 group relative aspect-video">
+                                <Image 
                                     src={service.image} 
                                     alt={service.title} 
-                                    className="w-full object-cover aspect-video group-hover:scale-105 transition-transform duration-700" 
+                                    fill
+                                    className="object-cover group-hover:scale-105 transition-transform duration-700" 
                                 />
                             </div>
 

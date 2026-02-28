@@ -1,6 +1,7 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 import { 
     ShieldCheck, 
     Zap, 
@@ -52,10 +53,12 @@ export default function Home() {
             {/* MOBILE HERO */}
             <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-24 overflow-hidden">
                 <div className="absolute inset-0 z-0">
-                    <img 
+                    <Image 
                         src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
                         alt="Ремонт на покриви София" 
-                        className="w-full h-full object-cover"
+                        fill
+                        className="object-cover"
+                        priority
                     />
                     <div className="absolute inset-0 bg-black/60 backdrop-blur-[1px]"></div>
                 </div>
@@ -86,10 +89,12 @@ export default function Home() {
             {/* DESKTOP HERO */}
             <section className="hidden lg:flex relative h-[90vh] min-h-[700px] pt-20 items-center overflow-hidden bg-slate-900">
                 <div className="absolute inset-0 z-0 opacity-50">
-                    <img 
+                    <Image 
                         src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
                         alt="Професионален ремонт на покриви" 
-                        className="w-full h-full object-cover"
+                        fill
+                        className="object-cover"
+                        priority
                     />
                 </div>
                 <div className="container mx-auto px-4 relative z-10">
@@ -187,11 +192,14 @@ export default function Home() {
                         </div>
                         <div className="relative">
                             <div className="absolute -inset-4 bg-[#efc802]/10 rounded-[3rem] blur-3xl scale-110"></div>
-                            <img 
-                                src="https://i.ibb.co/PGLB631G/Gemini-Generated-Image-20mlg420mlg420ml.png" 
-                                alt="Майстори на Ирис Билд извършват ремонт на покрив" 
-                                className="relative rounded-[3rem] shadow-2xl border-8 border-white object-cover aspect-[4/5]"
-                            />
+                            <div className="relative rounded-[3rem] shadow-2xl border-8 border-white overflow-hidden aspect-[4/5]">
+                                <Image 
+                                    src="https://i.ibb.co/PGLB631G/Gemini-Generated-Image-20mlg420mlg420ml.png" 
+                                    alt="Майстори на Ирис Билд извършват ремонт на покрив" 
+                                    fill
+                                    className="object-cover"
+                                />
+                            </div>
                             <div className="absolute -bottom-10 -left-10 bg-slate-900 text-white p-10 rounded-[2.5rem] shadow-2xl hidden md:block">
                                 <div className="text-5xl font-black text-[#efc802] mb-2">15г.</div>
                                 <div className="text-[10px] font-black uppercase tracking-widest opacity-60">Пълна Гаранция</div>

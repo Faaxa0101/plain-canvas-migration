@@ -7,7 +7,8 @@ import "./globals.css";
 
 const inter = Inter({
     subsets: ["latin", "cyrillic"],
-    variable: "--font-inter"
+    variable: "--font-inter",
+    display: 'swap',
 });
 
 export const metadata: Metadata = {
@@ -122,7 +123,7 @@ export default function RootLayout({
                 {children}
                 <StickyMobileCTA />
 
-                {/* Google Analytics */}
+                {/* Google Analytics - Optimized Loading */}
                 <Script src="https://www.googletagmanager.com/gtag/js?id=UA-118774042-1" strategy="afterInteractive" />
                 <Script id="google-analytics" strategy="afterInteractive">
                     {`
