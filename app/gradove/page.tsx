@@ -6,9 +6,9 @@ import { MapPin, Phone, ShieldCheck, Zap, Truck } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: "Ремонт на Покриви в Цяла България - Списък на Градовете | ИРИС БИЛД",
-    description: "Изберете вашия град за професионален ремонт на покриви. Обслужваме София, Пловдив, Варна, Бургас и всички населени места в България с 15г. гаранция.",
-    keywords: ["ремонт на покриви градове", "майстори за покриви българия", "ремонт на покриви софия", "ремонт на покриви пловдив"],
+    title: "Ремонт на Покриви в Цяла България - Изберете Вашия Град | pokrivniteremonti.com",
+    description: "Професионален ремонт на покриви, хидроизолация и тенекеджийски услуги във всички области на България. Изберете вашия град за безплатен оглед и 15г. гаранция.",
+    keywords: ["ремонт на покриви градове", "майстори за покриви българия", "ремонт на покриви софия", "ремонт на покриви пловдив", "ремонт на покриви варна"],
 };
 
 const CITIES_MAP = [
@@ -75,14 +75,14 @@ const ADDITIONAL_TOWNS = [
     { name: "Ихтиман", slug: "ihtiman" },
     { name: "Омуртаг", slug: "omurtag" },
     { name: "Симитли", slug: "simitli" },
-    { name: "Септември", slug: "septemvri" },
-    { name: "Сопот", slug: "sopot" },
-    { name: "Кричим", slug: "krichim" },
-    { name: "Белослав", slug: "beloslav" },
-    { name: "Девня", slug: "devnya" },
-    { name: "Божурище", slug: "bojurishte" },
-    { name: "Костинброд", slug: "kostinbrod" },
-    { name: "Елин Пелин", slug: "elin-pelin" }
+    { name: "Septemvri", slug: "septemvri" },
+    { name: "Sopot", slug: "sopot" },
+    { name: "Krichim", slug: "krichim" },
+    { name: "Beloslav", slug: "beloslav" },
+    { name: "Devnya", slug: "devnya" },
+    { name: "Bojurishte", slug: "bojurishte" },
+    { name: "Kostinbrod", slug: "kostinbrod" },
+    { name: "Elin Pelin", slug: "elin-pelin" }
 ];
 
 export default function GradovePage() {
@@ -98,7 +98,7 @@ export default function GradovePage() {
                         Ремонт на Покриви в <span className="text-[#efc802]">Цяла България</span>
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed">
-                        Изберете вашия град, за да научите повече за нашите професионални екипи и услуги във вашия регион.
+                        Изберете вашия град, за да получите индивидуална оферта от нашите локални екипи. ИРИС БИЛД обслужва всяко населено място с гарантирано качество.
                     </p>
                 </div>
             </div>
@@ -108,18 +108,18 @@ export default function GradovePage() {
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
                         <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <Truck className="w-12 h-12 text-[#efc802] mb-6" />
-                            <h3 className="text-xl font-black uppercase tracking-tight mb-4">Собствена Логистика</h3>
-                            <p className="text-slate-500 text-sm font-bold">Доставяме материали до всяка точка на страната без оскъпяване.</p>
+                            <h3 className="text-xl font-black uppercase tracking-tight mb-4">Собствен Транспорт</h3>
+                            <p className="text-slate-500 text-sm font-bold leading-relaxed">Доставяме материали (Bramac, Tondach) до всяка точка на страната без оскъпяване.</p>
                         </div>
                         <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <Zap className="w-12 h-12 text-[#efc802] mb-6" />
-                            <h3 className="text-xl font-black uppercase tracking-tight mb-4">Експресна Реакция</h3>
-                            <p className="text-slate-500 text-sm font-bold">Мобилни екипи, готови за авариен ремонт до 24 часа във вашия град.</p>
+                            <h3 className="text-xl font-black uppercase tracking-tight mb-4">Експресен Оглед</h3>
+                            <p className="text-slate-500 text-sm font-bold leading-relaxed">Мобилни екипи във Вашия регион, готови за инспекция до 24 часа след обаждане.</p>
                         </div>
                         <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <ShieldCheck className="w-12 h-12 text-[#efc802] mb-6" />
                             <h3 className="text-xl font-black uppercase tracking-tight mb-4">Национална Гаранция</h3>
-                            <p className="text-slate-500 text-sm font-bold">15 години писмена гаранция за всеки обект в България.</p>
+                            <p className="text-slate-500 text-sm font-bold leading-relaxed">15 години писмена гаранция за всеки обект, независимо от местоположението му.</p>
                         </div>
                     </div>
 
@@ -138,7 +138,7 @@ export default function GradovePage() {
                                 >
                                     <div className="flex items-center gap-3">
                                         <MapPin className="w-4 h-4 text-[#efc802]" />
-                                        <h4 className="text-sm sm:text-base font-black uppercase tracking-tight text-white group-hover:text-[#efc802] transition-colors">
+                                        <h4 className="text-sm sm:text-base font-black uppercase tracking-tight text-white group-hover:text-[#efc802] transition-colors whitespace-nowrap">
                                             Ремонт на покриви {city.name}
                                         </h4>
                                     </div>
@@ -147,7 +147,7 @@ export default function GradovePage() {
                         </div>
 
                         <div className="pt-12 border-t border-white/10">
-                            <h3 className="text-xl font-black uppercase tracking-widest mb-8 text-center text-slate-400">Обслужваме и всички останали градове:</h3>
+                            <h3 className="text-xl font-black uppercase tracking-widest mb-8 text-center text-slate-400">Всички останали градове:</h3>
                             <div className="flex flex-wrap justify-center gap-x-6 gap-y-4">
                                 {ADDITIONAL_TOWNS.map((town) => (
                                     <Link 
