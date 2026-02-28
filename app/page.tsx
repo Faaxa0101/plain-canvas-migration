@@ -18,7 +18,7 @@ export default function Home() {
         <div className="min-h-screen bg-white">
             <Header />
 
-            {/* Mobile Hero - Optimized for conversion based on reference */}
+            {/* High-Conversion Mobile Hero - Optimized from reference */}
             <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-20 overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img 

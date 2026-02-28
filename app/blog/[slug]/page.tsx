@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Phone, Calendar, User, ArrowLeft, Clock, ShieldCheck, CheckCircle2 } from 'lucide-react';
@@ -108,60 +107,6 @@ const BLOG_POSTS: Record<string, any> = {
             <h2>Технология на полагане</h2>
             <p>Полагането на хидроизолация изисква перфектно почистена и грундирана основа. Ние използваме само италиански битумни мембрани, които запазват еластичността си десетилетия наред. Ако имате спешен проблем, използвайте нашите <a href="/services/avariini-remonti">аварийни ремонти</a>.</p>
         `
-    },
-    'remont-na-pokrivi-plovdiv-specifiki-i-saveti': {
-        title: 'Ремонт на покриви в Пловдив: Специфики и съвети',
-        category: 'Ремонт на покриви',
-        date: '01 Май, 2026',
-        image: 'https://picsum.photos/seed/blog5/1200/600',
-        content: `
-            <p>Пловдив е град с богата история и специфична архитектура. <strong>Ремонтът на покриви в Пловдив</strong> често изисква специално внимание към детайлите, особено в райони като Стария град и центъра.</p>
-            
-            <h2>Архитектурни особености в Пловдив</h2>
-            <p>Много от старите сгради в Пловдив имат сложни покривни форми, които изискват майсторски умения за <a href="/services/tenekedjiiski-uslugi">тенекеджийските услуги</a> и обшиването на комини. Често се налага работа с автентични материали, за да се запази обликът на сградата.</p>
-
-            <h2>Климатични предизвикателства на Юга</h2>
-            <p>Пловдив е известен с горещите си лета. Силното слънце бързо изсушава и напуква некачествените керемиди и изолации. Затова ние препоръчваме материали с UV защита. Разгледайте нашия списък с <a href="/services">услуги</a>, адаптирани за южна България.</p>
-
-            <h2>Избор на фирма в региона</h2>
-            <p>Ние разполагаме с постоянен екип в Пловдив, което ни позволява бърза реакция при аварийни ситуации. Преди да започнете проект, вижте нашите <a href="/ceni">цени за Пловдив</a> или разгледайте опциите за <a href="/services/remont-na-pokrivi">цялостен ремонт</a>.</p>
-        `
-    },
-    'kak-da-podgotvim-pokriva-za-zimata-narachnik': {
-        title: 'Как да подготвим покрива си за зимата: Пълен наръчник',
-        category: 'Ремонт на покриви',
-        date: '25 Април, 2026',
-        image: 'https://picsum.photos/seed/blog6/1200/600',
-        content: `
-            <p>Зимата е най-тежкият сезон за вашия покрив. Ето как да го подготвите, за да избегнете <a href="/services/avariini-remonti">аварийни ремонти</a> посред зима.</p>
-            
-            <h2>Почистване на улуци</h2>
-            <p>Запушените улуци са основна причина за течове през зимата. Натрупаният лед и сняг могат да ги деформират и да доведат до проникване на вода в подпокривното пространство. Това е част от нашите стандартни <a href="/services/remont-na-pokrivi">ремонтни услуги</a>.</p>
-            
-            <h2>Инспекция на керемидите</h2>
-            <p>Сменете напуканите керемиди веднага, за да не се превърнат в сериозен проблем при първото топене на снега. Дори малка цепнатина може да доведе до големи щети от замръзване. Ако конструкцията е стара, помислете за <a href="/services/novi-pokrivi">нов покрив</a>.</p>
-
-            <h2>Проверка на обшивките</h2>
-            <p>Комините и бордовете са слабите места на всеки покрив. Нашите <a href="/services/tenekedjiiski-uslugi">тенекеджийски специалисти</a> съветват да проверявате силикона и крепежните елементи всяка есен. Вижте цените за профилактика на нашата страница <a href="/ceni">цени</a>.</p>
-        `
-    },
-    'izgrajdane-na-pokriv-varna-burgas-predizvikatelstva': {
-        title: 'Изграждане на покрив във Варна и Бургас: Морски предизвикателства',
-        category: 'Нови покриви',
-        date: '20 Април, 2026',
-        image: 'https://picsum.photos/seed/blog7/1200/600',
-        content: `
-            <p><strong>Ремонтът на покриви във Варна и Бургас</strong> изисква материали с висока устойчивост на корозия заради соления морски въздух и специфичните метеорологични условия по Черноморието.</p>
-            
-            <h2>Морският климат и неговото влияние</h2>
-            <p>Влагата по Черноморието е много по-висока, което изисква перфектно изпълнена <a href="/services/hidroizolacia">хидроизолация</a> и дишащи мембрани. Солта във въздуха разяжда обикновената ламарина за дни, затова ние използваме само материали с полиестерно покритие. Вижте нашите <a href="/ceni">специални оферти за морето</a>.</p>
-
-            <h2>Вятър и натоварване</h2>
-            <p>Силните морски ветрове често разместват лошо закрепени керемиди. Затова при <a href="/services/novi-pokrivi">изграждане на нови покриви</a> по морето, ние използваме двойно закрепване на всеки детайл. Нашите <a href="/services/tenekedjiiski-uslugi">тенекеджийски услуги</a> също са съобразени с тези условия.</p>
-
-            <h2>Защо да изберете ИРИС БИЛД за морските региони?</h2>
-            <p>Ние познаваме спецификата на Варна, Бургас и прилежащите курортни комплекси. Нашите екипи са обучени да работят с материали, които устояват на суровия морски климат.</p>
-        `
     }
 };
 
@@ -188,7 +133,7 @@ export default async function BlogPost({ params }: { params: any }) {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-32 pb-16 bg-white">
+            <div className="pt-24 pb-16 bg-white">
                 <div className="container mx-auto px-4">
                     <Link 
                         href="/blog" 
@@ -206,7 +151,7 @@ export default async function BlogPost({ params }: { params: any }) {
                                 {post.title}
                             </h1>
 
-                            <div className="flex items-center gap-8 text-slate-400 text-xs font-black uppercase tracking-widest mb-12 border-b border-slate-100 pb-8">
+                            <div className="flex flex-wrap items-center gap-8 text-slate-400 text-xs font-black uppercase tracking-widest mb-12 border-b border-slate-100 pb-8">
                                 <div className="flex items-center gap-2">
                                     <Calendar className="w-5 h-5 text-[#efc802]" /> {post.date}
                                 </div>
@@ -233,7 +178,7 @@ export default async function BlogPost({ params }: { params: any }) {
                         </div>
 
                         <div className="lg:col-span-4 space-y-8">
-                            <div className="sticky top-32">
+                            <div className="sticky top-24">
                                 <div className="bg-slate-900 rounded-[3rem] p-10 text-white shadow-2xl relative overflow-hidden">
                                     <div className="absolute bottom-0 right-0 w-32 h-32 bg-[#efc802]/10 rounded-full blur-3xl"></div>
                                     <h3 className="text-2xl font-black mb-6 uppercase tracking-tighter">Нуждаете се от оглед?</h3>
@@ -243,7 +188,7 @@ export default async function BlogPost({ params }: { params: any }) {
                                     <div className="space-y-4">
                                         <a 
                                             href="tel:+359892041499" 
-                                            className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-5 rounded-2xl font-black text-sm hover:scale-[1.02] transition-all shadow-lg"
+                                            className="flex items-center justify-center gap-3 bg-[#efc802] text-black w-full py-5 rounded-2xl font-black text-sm hover:scale-[1.02] transition-all shadow-lg active:scale-95"
                                         >
                                             <Phone className="w-5 h-5" />
                                             0892 041 499

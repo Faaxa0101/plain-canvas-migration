@@ -28,7 +28,7 @@ export default function Footer() {
                             </div>
                         </div>
 
-                        {/* Quick Links Column */}
+                        {/* Quick Links Column - Optimized for mobile grid */}
                         <div className="text-center sm:text-left">
                             <h3 className="text-xl font-black mb-6 sm:mb-8 uppercase tracking-tighter border-b sm:border-none border-white/10 pb-4 sm:pb-0">БЪРЗИ ВРЪЗКИ</h3>
                             <div className="grid grid-cols-2 gap-x-4 gap-y-4 text-left">
