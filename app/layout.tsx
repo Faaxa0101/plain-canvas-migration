@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import Script from "next/script";
+import StickyMobileCTA from "@/components/StickyMobileCTA";
 import "./globals.css";
 
 const inter = Inter({
@@ -19,12 +20,7 @@ export const metadata: Metadata = {
         "ремонт на покриви София", 
         "ремонт на покриви Варна", 
         "ремонт на покриви Бургас", 
-        "ремонт на покриви Благоевград", 
-        "ремонт на покриви Пловдив", 
-        "ремонт на покриви Шумен", 
-        "ремонт на покриви Враца", 
         "хидроизолация", 
-        "изграждане на покрив", 
         "цени ремонт на покриви"
     ],
     authors: [{ name: "ИРИС БИЛД ИНЖЕНЕРИНГ" }],
@@ -58,57 +54,29 @@ export default function RootLayout({
             "addressLocality": "София",
             "postalCode": "1000",
             "addressCountry": "BG"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": 42.6977,
-            "longitude": 23.3219
-        },
-        "servesArea": [
-            { "@type": "City", "name": "София" },
-            { "@type": "City", "name": "Пловдив" },
-            { "@type": "City", "name": "Варна" },
-            { "@type": "City", "name": "Бургас" },
-            { "@type": "City", "name": "Благоевград" },
-            { "@type": "City", "name": "Шумен" },
-            { "@type": "City", "name": "Враца" }
-        ],
-        "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": [
-                "Monday",
-                "Tuesday",
-                "Wednesday",
-                "Thursday",
-                "Friday",
-                "Saturday",
-                "Sunday"
-            ],
-            "opens": "00:00",
-            "closes": "23:59"
-        },
-        "priceRange": "$$"
+        }
     };
 
     return (
         <html lang="bg">
-            <body className={`${inter.variable} font-sans antialiased text-gray-800 bg-slate-50`}>
+            <body className={`${inter.variable} font-sans antialiased text-gray-800 bg-slate-50 pb-20 lg:pb-0`}>
                 <Script
                     id="json-ld"
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
                 />
                 {children}
+                <StickyMobileCTA />
 
                 {/* Google Analytics */}
                 <Script src="https://www.googletagmanager.com/gtag/js?id=UA-118774042-1" strategy="afterInteractive" />
                 <Script id="google-analytics" strategy="afterInteractive">
                     {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'UA-118774042-1');
-          `}
+                        window.dataLayer = window.dataLayer || [];
+                        function gtag(){dataLayer.push(arguments);}
+                        gtag('js', new Date());
+                        gtag('config', 'UA-118774042-1');
+                    `}
                 </Script>
             </body>
         </html>
