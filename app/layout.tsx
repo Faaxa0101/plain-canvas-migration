@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     openGraph: {
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
         description: "Качествен ремонт на покриви с гаранция in София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
-        url: 'https://iris-build.bg',
+        url: 'https://pokrivniteremonti.com',
         siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
         locale: 'bg_BG',
         type: 'website',
@@ -52,8 +52,8 @@ export default function RootLayout({
         "@context": "https://schema.org",
         "@type": "RoofingContractor",
         "name": "ИРИС БИЛД ИНЖЕНЕРИНГ",
-        "image": "https://iris-build.bg/images/logo.jpg",
-        "url": "https://iris-build.bg",
+        "image": "https://pokrivniteremonti.com/images/logo.jpg",
+        "url": "https://pokrivniteremonti.com",
         "telephone": "+359892041499",
         "priceRange": "$$",
         "address": {

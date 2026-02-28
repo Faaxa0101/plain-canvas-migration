@@ -1,4 +1,4 @@
-# robots.txt for https://www.yourwebsite.com/
+# robots.txt for https://pokrivniteremonti.com/
 
 User-agent: *
 Disallow: /private/
@@ -8,5 +8,5 @@ Disallow: /backup/
 # Allow everything else
 Allow: /
 
-# Sitemap location (replace with your actual sitemap URL)
-Sitemap: https://www.yourwebsite.com/sitemap.xml
+# Sitemap location
+Sitemap: https://pokrivniteremonti.com/sitemap.xml

@@ -1,8 +1,7 @@
-
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://iris-build.bg'
+  const baseUrl = 'https://pokrivniteremonti.com'
   
   const services = [
     'remont-na-pokrivi',
