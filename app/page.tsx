@@ -18,7 +18,7 @@ export default function Home() {
         <div className="min-h-screen bg-white">
             <Header />
 
-            {/* High-Conversion Mobile Hero - Optimized from reference */}
+            {/* HIGH-CONVERSION MOBILE HERO - Matches reference exactly */}
             <section className="block lg:hidden relative h-[85vh] min-h-[550px] pt-20 overflow-hidden">
                 <div className="absolute inset-0 z-0">
                     <img 
@@ -30,19 +30,19 @@ export default function Home() {
                 </div>
 
                 <div className="container mx-auto px-6 relative z-10 h-full flex flex-col justify-center items-start">
-                    <h1 className="text-[3.2rem] font-black text-white uppercase tracking-tighter leading-[0.9] mb-6 drop-shadow-2xl">
+                    <h1 className="text-[3.2rem] font-black text-white uppercase tracking-tighter leading-[0.9] mb-6 drop-shadow-2xl animate-in fade-in slide-in-from-left duration-700">
                         КАЧЕСТВЕН <br />
                         РЕМОНТ <br />
                         <span className="text-white">НА ПОКРИВИ</span>
                     </h1>
                     
-                    <p className="text-white font-bold text-[10px] sm:text-xs uppercase tracking-[0.15em] mb-10 opacity-90">
+                    <p className="text-white font-bold text-[10px] sm:text-xs uppercase tracking-[0.15em] mb-10 opacity-90 animate-in fade-in slide-in-from-left duration-700 delay-100">
                         IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ
                     </p>
 
                     <a 
                         href="tel:+359892041499" 
-                        className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all"
+                        className="group flex items-center justify-between bg-[#efc802] text-black pl-8 pr-2 py-2 rounded-full font-black text-sm uppercase tracking-widest shadow-2xl active:scale-95 transition-all animate-in zoom-in duration-500 delay-300"
                     >
                         <span>ОБАДИ СЕ СЕГА</span>
                         <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center ml-6 shadow-inner">
@@ -58,7 +58,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* Desktop Hero Carousel */}
+            {/* DESKTOP HERO CAROUSEL */}
             <div className="hidden lg:block banner pt-20">
                 <div id="carouselExampleIndicators" className="carousel slide" data-ride="carousel">
                     <div className="carousel-inner" role="listbox">
@@ -66,7 +66,7 @@ export default function Home() {
                             <div className="carousel-caption">
                                 <h3 className="text-6xl uppercase font-black tracking-tighter leading-tight">Качествен Ремонт <br /> <span>на Покриви</span></h3>
                                 <p className="text-capitalize mt-3 mb-8 text-base font-bold uppercase tracking-widest">IRIS BUILD ENGINEERING - КАЧЕСТВО | ГАРАНЦИЯ</p>
-                                <a href="tel:+359892041499" className="text-base px-10 py-4 bg-[#efc802] text-black font-black rounded-xl hover:bg-white transition-colors uppercase tracking-widest">ОБАДИ СЕ СЕГА ></a>
+                                <a href="tel:+359892041499" className="text-base px-10 py-4 bg-[#efc802] text-black font-black rounded-xl hover:bg-white transition-colors uppercase tracking-widest shadow-lg">ОБАДИ СЕ СЕГА ></a>
                             </div>
                         </div>
                     </div>
@@ -122,7 +122,7 @@ export default function Home() {
                             <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#efc802] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 shadow-sm group-hover:bg-[#efc802] group-hover:text-black transition-all">
                                 <Hammer className="w-8 h-8 sm:w-10 sm:h-10" />
                             </div>
-                            <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-6 uppercase tracking-tighter">Ремонт на Покриви</h3>
+                            <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Ремонт на Покриви</h3>
                             <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-10 flex-grow">
                                 <li className="flex items-start gap-3 text-slate-700 text-sm sm:text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
@@ -142,7 +142,7 @@ export default function Home() {
                             <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white/10 text-[#efc802] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 backdrop-blur-md group-hover:bg-[#efc802] group-hover:text-black transition-all">
                                 <Droplets className="w-8 h-8 sm:w-10 sm:h-10" />
                             </div>
-                            <h3 className="text-xl sm:text-2xl font-black text-white mb-6 uppercase tracking-tighter">Хидроизолация</h3>
+                            <h3 className="text-xl sm:text-2xl font-black text-white mb-4 uppercase tracking-tighter">Хидроизолация</h3>
                             <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-10 flex-grow">
                                 <li className="flex items-start gap-3 text-slate-300 text-sm sm:text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
@@ -162,7 +162,7 @@ export default function Home() {
                             <div className="w-16 h-16 sm:w-20 sm:h-20 bg-white text-[#efc802] rounded-2xl sm:rounded-3xl flex items-center justify-center mb-8 sm:mb-10 shadow-sm group-hover:bg-[#efc802] group-hover:text-black transition-all">
                                 <Construction className="w-8 h-8 sm:w-10 sm:h-10" />
                             </div>
-                            <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-6 uppercase tracking-tighter">Нови Покриви</h3>
+                            <h3 className="text-xl sm:text-2xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Нови Покриви</h3>
                             <ul className="space-y-3 sm:space-y-4 mb-8 sm:mb-10 flex-grow">
                                 <li className="flex items-start gap-3 text-slate-700 text-sm sm:text-base font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" /> 
