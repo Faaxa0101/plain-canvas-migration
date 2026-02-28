@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { CheckCircle2, Phone } from 'lucide-react';
@@ -13,7 +12,6 @@ export default function Ceni() {
     const roofRepairServices = [
         {
             title: "РЕМОНТ С КЕРЕМИДИ. ВАРИАНТ I",
-            image: "https://picsum.photos/seed/price-1/600/400",
             features: [
                 "Разкриване на покрива",
                 "Почистване на кал",
@@ -26,7 +24,6 @@ export default function Ceni() {
         },
         {
             title: "РЕМОНТ С КЕРЕМИДИ. ВАРИАНТ II",
-            image: "https://picsum.photos/seed/price-2/600/400",
             highlight: true,
             features: [
                 "Разкриване на покрива",
@@ -40,7 +37,6 @@ export default function Ceni() {
         },
         {
             title: "РЕМОНТ С КЕРЕМИДИ. ВАРИАНТ III",
-            image: "https://picsum.photos/seed/price-3/600/400",
             features: [
                 "Разкриване на покрива",
                 "Почистване на кал",
@@ -56,7 +52,6 @@ export default function Ceni() {
     const hydroServices = [
         {
             title: "ХИДРОИЗОЛАЦИЯ. ВАРИАНТ I",
-            image: "https://picsum.photos/seed/price-7/600/400",
             features: [
                 "Почистване на основата",
                 "Изкърпване на отлепени парчета",
@@ -67,7 +62,6 @@ export default function Ceni() {
         },
         {
             title: "ХИДРОИЗОЛАЦИЯ. ВАРИАНТ II",
-            image: "https://picsum.photos/seed/price-8/600/400",
             highlight: true,
             features: [
                 "Почистване на основата",
@@ -89,18 +83,19 @@ export default function Ceni() {
                         : 'bg-white border-slate-100 text-slate-900'
                     }`}
                 >
-                    <div className="aspect-video overflow-hidden">
-                        <img 
-                            src={service.image} 
-                            alt={`${service.title} - Ремонт на покриви цени`} 
-                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                        />
-                    </div>
-                    <div className="p-8 flex flex-col flex-grow">
-                        <h4 className="text-xl font-black mb-6 uppercase tracking-tighter leading-tight">
-                            {service.title}
-                        </h4>
-                        <ul className="space-y-3 mb-8 flex-grow">
+                    <div className="p-10 flex flex-col flex-grow">
+                        <div className="mb-6">
+                             {service.highlight && (
+                                <span className="bg-[#efc802] text-black px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest mb-4 inline-block">
+                                    Препоръчано
+                                </span>
+                             )}
+                            <h4 className="text-2xl font-black uppercase tracking-tighter leading-tight">
+                                {service.title}
+                            </h4>
+                        </div>
+                        <div className={`w-12 h-1 bg-[#efc802] mb-8 rounded-full ${service.highlight ? 'opacity-100' : 'opacity-30'}`}></div>
+                        <ul className="space-y-4 mb-10 flex-grow">
                             {service.features.map((feature: string, fIdx: number) => (
                                 <li key={fIdx} className="flex items-start gap-3 text-sm font-bold">
                                     <CheckCircle2 className="w-5 h-5 text-[#efc802] shrink-0 mt-0.5" />
