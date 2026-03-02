@@ -1,3 +1,4 @@
+
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -13,6 +14,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
+    'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
+    'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
     'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
     'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
     'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
