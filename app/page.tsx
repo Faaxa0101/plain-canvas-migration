@@ -46,7 +46,7 @@ const BULGARIAN_CITIES = [
 ];
 
 const SERVICES_SEO = [
-    { title: "Ремонт на покриви с керемиди", desc: "Професионално пренареждане на керемиди Bramac, Tondach и Kebe с нова скара." },
+    { title: "Ремонт на покриви с керемиди", desc: "Професионално пренареждане на керемиди Bramac, Tondach and Kebe с нова скара." },
     { title: "Хидроизолация на плоски покриви", desc: "Полагане на воалит и течна гума за блокове, тераси и гаражи." },
     { title: "Изграждане на нови покривни конструкции", desc: "Проектиране и монтаж на дървени и метални конструкции от нулата." },
     { title: "Тенекеджийски услуги и улуци", desc: "Монтаж на безшевни улуци и обшиване на комини с ламарина." }
@@ -217,7 +217,7 @@ export default function Home() {
                                 </div>
                                 <div className="space-y-3">
                                     <div className="flex items-center gap-3 text-sm font-black text-slate-900 uppercase tracking-tight">
-                                        <CheckCircle2 className="w-5 h-5 text-[#efc802]" /> Собствено Скеле
+                                        <CheckCircle2 className="w-5 h-5 text-[#efc802]" /> Професионализъм
                                     </div>
                                     <div className="flex items-center gap-3 text-sm font-black text-slate-900 uppercase tracking-tight">
                                         <CheckCircle2 className="w-5 h-5 text-[#efc802]" /> Извозване на отпадъци
