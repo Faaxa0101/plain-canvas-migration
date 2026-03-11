@@ -24,7 +24,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'kak-letnite-jegi-vliiat-na-pokriva',
     'zashtita-na-pokriva-ot-silni-vetrove-i-buri',
     'pochistvane-na-ulutzi-esen-vajnost',
-    'proletna-inspektziia-na-pokriva-spisuk'
+    'proletna-inspektziia-na-pokriva-spisuk',
+    'bitumni-shindli-vs-metalni-keremidi-sravnenie',
+    'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki'
   ]
 
   const cities = [
