@@ -19,7 +19,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
     'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
     'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
-    'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma'
+    'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma',
+    'poddrujka-na-pokriva-prez-zimata-ledeni-visulki',
+    'kak-letnite-jegi-vliiat-na-pokriva',
+    'zashtita-na-pokriva-ot-silni-vetrove-i-buri',
+    'pochistvane-na-ulutzi-esen-vajnost',
+    'proletna-inspektziia-na-pokriva-spisuk'
   ]
 
   const cities = [
