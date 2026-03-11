@@ -1,0 +1,77 @@
+import { MetadataRoute } from 'next'
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const baseUrl = 'https://pokrivniteremonti.com'
+  
+  const services = [
+    'remont-na-pokrivi',
+    'hidroizolacia',
+    'novi-pokrivi',
+    'tenekedjiiski-uslugi',
+    'nadstroika-na-tavani',
+    'avariini-remonti'
+  ]
+
+  const blogPosts = [
+    'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
+    'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
+    'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
+    'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
+    'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
+    'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
+    'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma'
+  ]
+
+  const cities = [
+    "софия", "пловдив", "варна", "бургас", "русе", "стара-загора", "плевен", "сливен", 
+    "добрич", "шумен", "перник", "хасково", "ямбол", "пазарджик", "благоевград", 
+    "велико-търново", "враца", "габрово", "видин", "монтана", "кюстендил", 
+    "кърджали", "ловеч", "силистра", "разград", "смолян", "търговище", "дупница",
+    "казанлък", "асеновград", "димитровград", "сандански", "самоков", "лом", "свищов",
+    "троян", "велинград", "ботевград", "гоце-делчев", "пещера", "карлово", 
+    "свиленград", "панагюрище", "чирпан", "попово", "раковски", "радомир", 
+    "първомай", "берковица", "раднево", "поморие", "провадия", "нови-пазар", 
+    "червен-бряг", "козлодуй", "севлиево", "мездра", "ихтиман", "омуртаг", 
+    "симитли", "септември", "сопот", "кричим", "белослав", "девня", "божурище", 
+    "костинброд", "елин-пелин"
+  ]
+
+  const staticPages = [
+    '',
+    '/services',
+    '/za-nas',
+    '/ceni',
+    '/galeria',
+    '/kontakti',
+    '/blog',
+    '/gradove'
+  ].map(route => ({
+    url: `${baseUrl}${route}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: route === '' ? 1 : 0.8,
+  }))
+
+  const servicePages = services.map(slug => ({
+    url: `${baseUrl}/services/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
+  const blogPages = blogPosts.map(slug => ({
+    url: `${baseUrl}/blog/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
+  const cityPages = cities.map(city => ({
+    url: `${baseUrl}/gradove/ремонт-на-покриви-${encodeURIComponent(city)}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.5,
+  }))
+
+  return [...staticPages, ...servicePages, ...blogPages, ...cityPages]
+}

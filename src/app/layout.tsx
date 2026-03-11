@@ -11,6 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+    metadataBase: new URL('https://pokrivniteremonti.com'),
     title: {
         default: "Ремонт на покриви София, Пловдив, Варна, Бургас - ИРИС БИЛД ИНЖЕНЕРИНГ",
         template: "%s | ИРИС БИЛД ИНЖЕНЕРИНГ"
@@ -30,6 +31,9 @@ export const metadata: Metadata = {
         "ремонт на покриви Шумен",
         "ремонт на покриви Враца"
     ],
+    alternates: {
+        canonical: '/',
+    },
     authors: [{ name: "ИРИС БИЛД ИНЖЕНЕРИНГ" }],
     creator: "ИРИС БИЛД ИНЖЕНЕРИНГ",
     publisher: "ИРИС БИЛД ИНЖЕНЕРИНГ",
