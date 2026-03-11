@@ -6,34 +6,43 @@ import { notFound } from 'next/navigation';
 import { Phone, CheckCircle2, ShieldCheck, Zap, ArrowRight, MapPin, Award, Clock } from 'lucide-react';
 import type { Metadata } from 'next';
 
+const PREFIX = "ремонт-на-покриви-";
+
 const CITIES_DATA: Record<string, string> = {
-    "sofia": "София", "plovdiv": "Пловдив", "varna": "Варна", "burgas": "Бургас", "ruse": "Русе",
-    "stara-zagora": "Стара Загора", "pleven": "Плевен", "sliven": "Сливен", "dobrich": "Добрич",
-    "shumen": "Шумен", "pernik": "Перник", "haskovo": "Хасково", "yambol": "Ямбол",
-    "pazardjik": "Пазарджик", "blagoevgrad": "Благоевград", "veliko-turnovo": "Велико Търново",
-    "vraca": "Враца", "gabrovo": "Габрово", "vidin": "Видин", "montana": "Монтана",
-    "kyustendil": "Кюстендил", "kurdjali": "Кърджали", "lovech": "Ловеч", "silistra": "Силистра",
-    "razgrad": "Разград", "smolyan": "Смолян", "turgovishte": "Търговище", "dupnica": "Дупница",
-    "kazanluk": "Казанлък", "asenovgrad": "Асеновград", "dimitrovgrad": "Димитровград",
-    "sandanski": "Сандански", "samokov": "Самоков", "lom": "Лом", "svishtov": "Свищов",
-    "troyan": "Троян", "velingrad": "Велинград", "botevgrad": "Ботевград", "goce-delchev": "Гоце Делчев",
-    "peshtera": "Пещера", "karlovo": "Карлово", "svilengrad": "Свиленград", "panagyurishte": "Панагюрище",
-    "chirpan": "Чирпан", "popovo": "Попово", "rakovski": "Раковски", "radomir": "Радомир",
-    "purvomay": "Първомай", "berkovica": "Берковица", "radnevo": "Раднево", "pomorie": "Поморие",
-    "provadiya": "Провадия", "novi-pazar": "Нови Пазар", "cherven-bryag": "Червен бряг",
-    "kozloduy": "Козлодуй", "sevlievo": "Севлиево", "mezdra": "Мездра", "ihtiman": "Ихтиман",
-    "omurtag": "Омуртаг", "simitli": "Симитли", "septemvri": "Септември", "sopot": "Сопот",
-    "krichim": "Кричим", "beloslav": "Белослав", "devnya": "Девня", "bojurishte": "Божурище",
-    "kostinbrod": "Костинброд", "elin-pelin": "Елин Пелин"
+    "софия": "София", "пловдив": "Пловдив", "варна": "Варна", "бургас": "Бургас", "русе": "Русе",
+    "стара-загора": "Стара Загора", "плевен": "Плевен", "сливен": "Сливен", "добрич": "Добрич",
+    "шумен": "Шумен", "перник": "Перник", "хасково": "Хасково", "ямбол": "Ямбол",
+    "пазарджик": "Пазарджик", "благоевград": "Благоевград", "велико-търново": "Велико Търново",
+    "враца": "Враца", "габрово": "Габрово", "видин": "Видин", "монтана": "Монтана",
+    "кюстендил": "Кюстендил", "кърджали": "Кърджали", "ловеч": "Ловеч", "силистра": "Силистра",
+    "разград": "Разград", "смолян": "Смолян", "търговище": "Търговище", "дупница": "Дупница",
+    "казанлък": "Казанлък", "асеновград": "Асеновград", "димитровград": "Димитровград",
+    "сандански": "Сандански", "самоков": "Самоков", "лом": "Лом", "свищов": "Свищов",
+    "троян": "Троян", "велинград": "Велинград", "ботевград": "Ботевград", "гоце-делчев": "Гоце Делчев",
+    "пещера": "Пещера", "карлово": "Карлово", "свиленград": "Свиленград", "панагюрище": "Панагюрище",
+    "чирпан": "Чирпан", "попово": "Попово", "раковски": "Раковски", "радомир": "Радомир",
+    "първомай": "Първомай", "берковица": "Берковица", "раднево": "Раднево", "поморие": "Поморие",
+    "провадия": "Провадия", "нови-пазар": "Нови Пазар", "червен-бряг": "Червен бряг",
+    "козлодуй": "Козлодуй", "севлиево": "Севлиево", "мездра": "Мездра", "ихтиман": "Ихтиман",
+    "омуртаг": "Омуртаг", "симитли": "Симитли", "септември": "Септември", "сопот": "Сопот",
+    "кричим": "Кричим", "белослав": "Белослав", "девня": "Девня", "божурище": "Божурище",
+    "костинброд": "Костинброд", "елин-пелин": "Елин Пелин"
 };
+
+function getCityFromSlug(slug: string): string | null {
+    const decodedSlug = decodeURIComponent(slug).toLowerCase();
+    if (!decodedSlug.startsWith(PREFIX)) return null;
+    const cityPart = decodedSlug.replace(PREFIX, "");
+    return CITIES_DATA[cityPart] || null;
+}
 
 export async function generateMetadata({ params }: { params: any }): Promise<Metadata> {
     const slug = (await params).slug;
-    const cityName = CITIES_DATA[slug];
+    const cityName = getCityFromSlug(slug);
     if (!cityName) return { title: 'Градът не е намерен' };
 
     return {
-        title: `Ремонт на Покриви ${cityName} - Цени и Качество | ИРИС БИЛД`,
+        title: `Ремонт на Покриви ${cityName} - Цени и Качество | pokrivniteremonti.com`,
         description: `Търсите майстор за ремонт на покриви в ${cityName}? ИРИС БИЛД предлага професионална хидроизолация и ремонт в ${cityName} с 15г. гаранция и безплатен оглед.`,
         keywords: [`ремонт на покриви ${cityName}`, `хидроизолация ${cityName}`, `майстори покриви ${cityName}`, `цени покриви ${cityName}`],
     };
@@ -41,7 +50,7 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
 
 export default async function CityPage({ params }: { params: any }) {
     const slug = (await params).slug;
-    const cityName = CITIES_DATA[slug];
+    const cityName = getCityFromSlug(slug);
 
     if (!cityName) {
         notFound();

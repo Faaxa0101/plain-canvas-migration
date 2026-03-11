@@ -12,77 +12,77 @@ export const metadata: Metadata = {
 };
 
 const CITIES_MAP = [
-    { name: "София", slug: "sofia" },
-    { name: "Пловдив", slug: "plovdiv" },
-    { name: "Варна", slug: "varna" },
-    { name: "Бургас", slug: "burgas" },
-    { name: "Русе", slug: "ruse" },
-    { name: "Стара Загора", slug: "stara-zagora" },
-    { name: "Плевен", slug: "pleven" },
-    { name: "Сливен", slug: "sliven" },
-    { name: "Добрич", slug: "dobrich" },
-    { name: "Шумен", slug: "shumen" },
-    { name: "Перник", slug: "pernik" },
-    { name: "Хасково", slug: "haskovo" },
-    { name: "Ямбол", slug: "yambol" },
-    { name: "Пазарджик", slug: "pazardjik" },
-    { name: "Благоевград", slug: "blagoevgrad" },
-    { name: "Велико Търново", slug: "veliko-turnovo" },
-    { name: "Враца", slug: "vraca" },
-    { name: "Габрово", slug: "gabrovo" },
-    { name: "Видин", slug: "vidin" },
-    { name: "Монтана", slug: "montana" },
-    { name: "Кюстендил", slug: "kyustendil" },
-    { name: "Кърджали", slug: "kurdjali" },
-    { name: "Ловеч", slug: "lovech" },
-    { name: "Силистра", slug: "silistra" },
-    { name: "Разград", slug: "razgrad" },
-    { name: "Смолян", slug: "smolyan" },
-    { name: "Търговище", slug: "turgovishte" }
+    { name: "София" },
+    { name: "Пловдив" },
+    { name: "Варна" },
+    { name: "Бургас" },
+    { name: "Русе" },
+    { name: "Стара Загора" },
+    { name: "Плевен" },
+    { name: "Сливен" },
+    { name: "Добрич" },
+    { name: "Шумен" },
+    { name: "Перник" },
+    { name: "Хасково" },
+    { name: "Ямбол" },
+    { name: "Пазарджик" },
+    { name: "Благоевград" },
+    { name: "Велико Търново" },
+    { name: "Враца" },
+    { name: "Габрово" },
+    { name: "Видин" },
+    { name: "Монтана" },
+    { name: "Кюстендил" },
+    { name: "Кърджали" },
+    { name: "Ловеч" },
+    { name: "Силистра" },
+    { name: "Разград" },
+    { name: "Смолян" },
+    { name: "Търговище" }
 ];
 
 const ADDITIONAL_TOWNS = [
-    { name: "Дупница", slug: "dupnica" },
-    { name: "Казанлък", slug: "kazanluk" },
-    { name: "Асеновград", slug: "asenovgrad" },
-    { name: "Димитровград", slug: "dimitrovgrad" },
-    { name: "Сандански", slug: "sandanski" },
-    { name: "Самоков", slug: "samokov" },
-    { name: "Лом", slug: "lom" },
-    { name: "Свищов", slug: "svishtov" },
-    { name: "Троян", slug: "troyan" },
-    { name: "Велинград", slug: "velingrad" },
-    { name: "Ботевград", slug: "botevgrad" },
-    { name: "Гоце Делчев", slug: "goce-delchev" },
-    { name: "Пещера", slug: "peshtera" },
-    { name: "Карлово", slug: "karlovo" },
-    { name: "Свиленград", slug: "svilengrad" },
-    { name: "Панагюрище", slug: "panagyurishte" },
-    { name: "Чирпан", slug: "chirpan" },
-    { name: "Попово", slug: "popovo" },
-    { name: "Раковски", slug: "rakovski" },
-    { name: "Радомир", slug: "radomir" },
-    { name: "Първомай", slug: "purvomay" },
-    { name: "Берковица", slug: "berkovica" },
-    { name: "Раднево", slug: "radnevo" },
-    { name: "Поморие", slug: "pomorie" },
-    { name: "Провадия", slug: "provadiya" },
-    { name: "Нови Пазар", slug: "novi-pazar" },
-    { name: "Червен бряг", slug: "cherven-bryag" },
-    { name: "Козлодуй", slug: "kozloduy" },
-    { name: "Севлиево", slug: "sevlievo" },
-    { name: "Мездра", slug: "mezdra" },
-    { name: "Ихтиман", slug: "ihtiman" },
-    { name: "Омуртаг", slug: "omurtag" },
-    { name: "Симитли", slug: "simitli" },
-    { name: "Септември", slug: "septemvri" },
-    { name: "Сопот", slug: "sopot" },
-    { name: "Кричим", slug: "krichim" },
-    { name: "Белослав", slug: "beloslav" },
-    { name: "Девня", slug: "devnya" },
-    { name: "Божурище", slug: "bojurishte" },
-    { name: "Костинброд", slug: "kostinbrod" },
-    { name: "Елин Пелин", slug: "elin-pelin" }
+    { name: "Дупница" },
+    { name: "Казанлък" },
+    { name: "Асеновград" },
+    { name: "Димитровград" },
+    { name: "Сандански" },
+    { name: "Самоков" },
+    { name: "Лом" },
+    { name: "Свищов" },
+    { name: "Троян" },
+    { name: "Велинград" },
+    { name: "Ботевград" },
+    { name: "Гоце Делчев" },
+    { name: "Пещера" },
+    { name: "Карлово" },
+    { name: "Свиленград" },
+    { name: "Панагюрище" },
+    { name: "Чирпан" },
+    { name: "Попово" },
+    { name: "Раковски" },
+    { name: "Радомир" },
+    { name: "Първомай" },
+    { name: "Берковица" },
+    { name: "Раднево" },
+    { name: "Поморие" },
+    { name: "Провадия" },
+    { name: "Нови Пазар" },
+    { name: "Червен бряг" },
+    { name: "Козлодуй" },
+    { name: "Севлиево" },
+    { name: "Мездра" },
+    { name: "Ихтиман" },
+    { name: "Омуртаг" },
+    { name: "Симитли" },
+    { name: "Септември" },
+    { name: "Сопот" },
+    { name: "Кричим" },
+    { name: "Белослав" },
+    { name: "Девня" },
+    { name: "Божурище" },
+    { name: "Костинброд" },
+    { name: "Елин Пелин" }
 ];
 
 export default function GradovePage() {
@@ -132,8 +132,8 @@ export default function GradovePage() {
                         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-16">
                             {CITIES_MAP.map((city) => (
                                 <Link 
-                                    key={city.slug} 
-                                    href={`/gradove/${city.slug}`}
+                                    key={city.name} 
+                                    href={`/gradove/ремонт-на-покриви-${city.name.toLowerCase().replace(/ /g, '-')}`}
                                     className="group bg-white/5 border border-white/10 p-5 sm:p-6 rounded-2xl hover:bg-[#efc802] hover:border-[#efc802] transition-all duration-300"
                                 >
                                     <div className="flex items-center justify-between gap-4">
@@ -154,8 +154,8 @@ export default function GradovePage() {
                             <div className="flex flex-wrap justify-center gap-x-4 sm:gap-x-6 gap-y-4">
                                 {ADDITIONAL_TOWNS.map((town) => (
                                     <Link 
-                                        key={town.slug} 
-                                        href={`/gradove/${town.slug}`}
+                                        key={town.name} 
+                                        href={`/gradove/ремонт-на-покриви-${town.name.toLowerCase().replace(/ /g, '-')}`}
                                         className="bg-white/5 px-4 py-2 rounded-lg text-[10px] sm:text-xs font-black uppercase tracking-widest text-slate-300 hover:bg-[#efc802] hover:text-black transition-all"
                                     >
                                         {town.name}

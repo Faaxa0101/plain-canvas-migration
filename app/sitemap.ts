@@ -24,17 +24,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const cities = [
-    "sofia", "plovdiv", "varna", "burgas", "ruse", "stara-zagora", "pleven", "sliven", 
-    "dobrich", "shumen", "pernik", "haskovo", "yambol", "pazardjik", "blagoevgrad", 
-    "veliko-turnovo", "vraca", "gabrovo", "vidin", "montana", "kyustendil", 
-    "kurdjali", "lovech", "silistra", "razgrad", "smolyan", "turgovishte", "dupnica",
-    "kazanluk", "asenovgrad", "dimitrovgrad", "sandanski", "samokov", "lom", "svishtov",
-    "troyan", "velingrad", "botevgrad", "goce-delchev", "peshtera", "karlovo", 
-    "svilengrad", "panagyurishte", "chirpan", "popovo", "rakovski", "radomir", 
-    "purvomay", "berkovica", "radnevo", "pomorie", "provadiya", "novi-pazar", 
-    "cherven-bryag", "kozloduy", "sevlievo", "mezdra", "ihtiman", "omurtag", 
-    "simitli", "septemvri", "sopot", "krichim", "beloslav", "devnya", "bojurishte", 
-    "kostinbrod", "elin-pelin"
+    "софия", "пловдив", "варна", "бургас", "русе", "стара-загора", "плевен", "сливен", 
+    "добрич", "шумен", "перник", "хасково", "ямбол", "пазарджик", "благоевград", 
+    "велико-търново", "враца", "габрово", "видин", "монтана", "кюстендил", 
+    "кърджали", "ловеч", "силистра", "разград", "смолян", "търговище", "дупница",
+    "казанлък", "асеновград", "димитровград", "сандански", "самоков", "лом", "свищов",
+    "троян", "велинград", "ботевград", "гоце-делчев", "пещера", "карлово", 
+    "свиленград", "панагюрище", "чирпан", "попово", "раковски", "радомир", 
+    "първомай", "берковица", "раднево", "поморие", "провадия", "нови-пазар", 
+    "червен-бряг", "козлодуй", "севлиево", "мездра", "ихтиман", "омуртаг", 
+    "симитли", "септември", "сопот", "кричим", "белослав", "девня", "божурище", 
+    "костинброд", "елин-пелин"
   ]
 
   const staticPages = [
@@ -67,8 +67,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  const cityPages = cities.map(slug => ({
-    url: `${baseUrl}/gradove/${slug}`,
+  const cityPages = cities.map(city => ({
+    url: `${baseUrl}/gradove/ремонт-на-покриви-${city}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.5,
