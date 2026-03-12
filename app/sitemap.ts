@@ -20,7 +20,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
     'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
     'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
-    'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma'
+    'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma',
+    'poddrujka-na-pokriva-prez-zimata-ledeni-visulki',
+    'kak-letnite-jegi-vliiat-na-pokriva',
+    'zashtita-na-pokriva-ot-silni-vetrove-i-buri',
+    'pochistvane-na-ulutzi-esen-vajnost',
+    'proletna-inspektziia-na-pokriva-spisuk',
+    'bitumni-shindli-vs-metalni-keremidi-sravnenie',
+    'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki'
   ]
 
   const cities = [
@@ -68,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const cityPages = cities.map(city => ({
-    url: `${baseUrl}/gradove/ремонт-на-покриви-${city}`,
+    url: `${baseUrl}/gradove/ремонт-на-покриви-${encodeURIComponent(city)}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.5,
