@@ -1,3 +1,4 @@
+
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -13,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
+    'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
     'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
     'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
     'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
