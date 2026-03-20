@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'remont-na-pokrivi-sofia-expert-guide-2026',
+    'remont-na-pokrivi-plovdiv-expert-guide-2026',
     'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
     'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
     'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
