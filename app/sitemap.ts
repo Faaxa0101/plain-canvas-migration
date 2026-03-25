@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'remont-na-pokrivi-pernik-expert-guide-2026',
+    'pernik-pokrivi-hidroizolacia-technical-analysis',
     'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt',
     'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane',
     'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia',
