@@ -14,6 +14,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt',
+    'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane',
+    'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia',
+    'remont-na-pokrivi-sofia-expert-guide-2026',
+    'remont-na-pokrivi-plovdiv-expert-guide-2026',
+    'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
+    'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
     'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
     'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
     'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
