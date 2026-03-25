@@ -2,6 +2,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Image from 'next/image';
+import Link from 'next/link';
 import { 
     ShieldCheck, 
     Zap, 
@@ -49,7 +50,7 @@ const SERVICES_SEO = [
     { title: "Ремонт на покриви с керемиди", desc: "Професионално пренареждане на керемиди Bramac, Tondach and Kebe с нова скара." },
     { title: "Хидроизолация на плоски покриви", desc: "Полагане на воалит и течна гума за блокове, тераси и гаражи." },
     { title: "Изграждане на нови покривни конструкции", desc: "Проектиране и монтаж на дървени и метални конструкции от нулата." },
-    { title: "Тенекеджийски услуги и улуци", desc: "Монтаж на безшевни улуци и обшиване на комини с ламарина." }
+    { title: "Тенекеджийски услуги и улуци", desc: "Монтаж на безшевни улуци и обшиване на комини con ламарина." }
 ];
 
 const TESTIMONIALS = [
@@ -278,7 +279,7 @@ export default function Home() {
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Полагане на паропропусклива мембрана</li>
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Наковаване на двойна летвена скара</li>
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Сух монтаж на билни капаци</li>
-                                    <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Обшивка на комини с пластифицирана ламарина</li>
+                                    <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Обшивка на комини con пластифицирана ламарина</li>
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Хидроизолация на бордове и тераси</li>
                                 </ul>
                                 <div className="mt-12 p-8 bg-[#efc802] rounded-3xl text-black">
@@ -326,9 +327,13 @@ export default function Home() {
                                 <h3 className="text-xl font-black text-slate-900 mb-8 uppercase tracking-widest text-center">Пълен Списък на Градовете</h3>
                                 <div className="grid grid-cols-2 sm:grid-cols-3 gap-y-4 gap-x-6">
                                     {BULGARIAN_CITIES.map((city) => (
-                                        <div key={city} className="flex items-center gap-2 text-[11px] sm:text-xs font-black text-slate-600 uppercase tracking-tight hover:text-[#efc802] transition-colors cursor-default">
+                                        <Link 
+                                            key={city} 
+                                            href={`/gradove/ремонт-на-покриви-${city.toLowerCase().replace(/ /g, '-')}`}
+                                            className="flex items-center gap-2 text-[11px] sm:text-xs font-black text-slate-600 uppercase tracking-tight hover:text-[#efc802] transition-colors"
+                                        >
                                             <div className="w-1.5 h-1.5 bg-[#efc802] rounded-full"></div> {city}
-                                        </div>
+                                        </Link>
                                     ))}
                                 </div>
                                 <div className="mt-12 pt-8 border-t border-slate-200 text-center">
@@ -402,7 +407,7 @@ export default function Home() {
                                 Колко струва ремонт на покрив през 2026?
                             </AccordionTrigger>
                             <AccordionContent className="text-slate-600 font-medium leading-relaxed text-left">
-                                Цената за ремонт на покрив зависи от сложността, площта и използваните материали. Ние предлагаме варианти започващи от икономични пакети до премиум изпълнение с 15 години гаранция. За точна цена предлагаме безплатен оглед и детайлна оферта.
+                                Цената за ремонт на покрив зависи от сложността, площта и използваните материали. Ние предлагаме варианти започващи от икономични пакети до премиум изпълнение con 15 години гаранция. За точна цена предлагаме безплатен оглед и детайлна оферта.
                             </AccordionContent>
                         </AccordionItem>
                         <AccordionItem value="item-2" className="bg-white border border-slate-200 rounded-3xl px-8 py-2 overflow-hidden shadow-sm">
@@ -410,7 +415,7 @@ export default function Home() {
                                 Предлагате ли гаранция за извършените ремонти?
                             </AccordionTrigger>
                             <AccordionContent className="text-slate-600 font-medium leading-relaxed text-left">
-                                Да, за всеки наш обект издаваме писмена гаранция от 10 до 15 години в зависимост от вида на ремонта и вложените материали. Ние сме легитимна фирма с дългогодишна история.
+                                Да, за всеки наш обект издаваме писмена гаранция от 10 до 15 години в зависимост от вида на ремонта и вложените материали. Ние сме легитимна фирма con дългогодишна история.
                             </AccordionContent>
                         </AccordionItem>
                         <AccordionItem value="item-3" className="bg-white border border-slate-200 rounded-3xl px-8 py-2 overflow-hidden shadow-sm">
@@ -440,7 +445,7 @@ export default function Home() {
                         <div className="absolute top-0 right-0 w-96 h-96 bg-[#efc802]/10 rounded-full blur-[120px] translate-x-1/2 -translate-y-1/2"></div>
                         <div className="absolute bottom-0 left-0 w-64 h-64 bg-[#efc802]/5 rounded-full blur-[100px] -translate-x-1/4 translate-y-1/4"></div>
                         
-                        <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-6 py-2 rounded-full text-xs font-black tracking-widest uppercase text-[#efc802] mb-10">Спешна нужда от майстор?</span>
+                        <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-6 py-2 rounded-full text-xs font-black tracking-widest uppercase text-[#efc802] mb-10">Спешна нуждa от майстор?</span>
                         <h2 className="text-4xl md:text-7xl font-black mb-10 uppercase tracking-tighter leading-[0.9]">
                             Не чакайте теча <br /> да се <span className="text-[#efc802]">влоши!</span>
                         </h2>
