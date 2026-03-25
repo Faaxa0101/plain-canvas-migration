@@ -1550,6 +1550,9 @@ video {
 .top-\[50\%\] {
   top: 50%;
 }
+.left-6 {
+  left: 1.5rem;
+}
 .z-0 {
   z-index: 0;
 }
@@ -2493,6 +2496,9 @@ video {
 .bg-white\/95 {
   background-color: rgb(255 255 255 / 0.95);
 }
+.bg-black\/5 {
+  background-color: rgb(0 0 0 / 0.05);
+}
 .fill-\[\#efc802\] {
   fill: #efc802;
 }
@@ -2712,6 +2718,9 @@ video {
 }
 .pt-8 {
   padding-top: 2rem;
+}
+.pl-16 {
+  padding-left: 4rem;
 }
 .text-left {
   text-align: left;
@@ -3798,6 +3807,9 @@ video {
   --tw-grayscale: grayscale(0);
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
+.focus\:border-transparent:focus {
+  border-color: transparent;
+}
 .focus\:bg-accent:focus {
   background-color: hsl(var(--accent));
 }
@@ -3824,6 +3836,10 @@ video {
 }
 .focus\:ring-ring:focus {
   --tw-ring-color: hsl(var(--ring));
+}
+.focus\:ring-\[\#efc802\]:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(239 200 2 / var(--tw-ring-opacity, 1));
 }
 .focus\:ring-offset-2:focus {
   --tw-ring-offset-width: 2px;
