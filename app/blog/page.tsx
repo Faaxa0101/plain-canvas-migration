@@ -2,7 +2,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
-import { Calendar, User, ArrowRight, Clock } from 'lucide-react';
+import { Calendar, User, ArrowRight, Clock, Search } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
@@ -102,6 +102,70 @@ const POSTS = [
         date: '12 Март, 2026',
         category: 'Нови покриви',
         readTime: '22 мин'
+    },
+    {
+        slug: 'proletna-inspektziia-na-pokriva-spisuk',
+        title: 'Пролетна инспекция на покрива: Пълен списък за 2026',
+        excerpt: 'След зимата покривът има нужда от преглед. Вижте нашия списък за проверка в София и Враца, за да хванете проблемите рано.',
+        date: '11 Март, 2026',
+        category: 'Съвети',
+        readTime: '20 мин'
+    },
+    {
+        slug: 'pochistvane-na-ulutzi-esen-vajnost',
+        title: 'Защо почистването на улуците е критично за покрива ви',
+        excerpt: 'Запушените улуци са основна причина за течове през зимата. Не чакайте първия сняг в София или Пловдив.',
+        date: '10 Март, 2026',
+        category: 'Тенекеджийски услуги',
+        readTime: '18 мин'
+    },
+    {
+        slug: 'zashtita-na-pokriva-ot-silni-vetrove-i-buri',
+        title: 'Защита на покрива от силни ветрове и бури: Технически решения',
+        excerpt: 'Силните пориви на вятъра могат буквално да "отлепят" покрива. Научете как да го закрепите здраво в Сливен и Добрич.',
+        date: '08 Март, 2026',
+        category: 'Ремонт на покриви',
+        readTime: '20 мин'
+    },
+    {
+        slug: 'kak-letnite-jegi-vliiat-na-pokriva',
+        title: 'Как летните жеги влияят на вашия покрив (2026)',
+        excerpt: 'Високите температури в Пловдив и Сандански могат да "изпекат" вашата хидроизолация. Вижте как да удължите живота на покрива si.',
+        date: '06 Март, 2026',
+        category: 'Хидроизолация',
+        readTime: '22 мин'
+    },
+    {
+        slug: 'poddrujka-na-pokriva-prez-zimata-ledeni-visulki',
+        title: 'Поддръжка на покрива през зимата: Превенция на ледени язовири',
+        excerpt: 'Зимата в София и Перник е истинско изпитание за покрива. Научете как да предотвратите образуването на ледени язовири.',
+        date: '04 Март, 2026',
+        category: 'Съвети',
+        readTime: '25 мин'
+    },
+    {
+        slug: 'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
+        title: 'Ремонт на покриви после градушка: Пълен наръчник (2026)',
+        excerpt: 'Градушката може да нанесе невидими щети по вашия покрив. Научете как да инспектирате конструкцията в Пловдив и Враца.',
+        date: '02 Март, 2026',
+        category: 'Ремонт на покриви',
+        readTime: '25 мин'
+    },
+    {
+        slug: 'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
+        title: 'Как да спрем теч от покрива: Временни и трайни решения',
+        excerpt: 'При внезапен теч всяка минута е ценна. Вижте как да реагирате веднага и защо професионалната хидроизолация в София е решението.',
+        date: '02 Март, 2026',
+        category: 'Хидроизолация',
+        readTime: '22 мин'
+    },
+    {
+        slug: 'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
+        title: 'Брамак, Тондах или Кебе: Кои са най-добрите керемиди за България?',
+        excerpt: 'Подробно сравнение на водещите марки керемиди на пазара. Предимства и недостатъци за вашия нов покрив в София или Пловдив.',
+        date: '02 Март, 2026',
+        category: 'Нови покриви',
+        readTime: '20 мин'
     }
 ];
 
@@ -125,7 +189,7 @@ export default function BlogPage() {
 
             <section className="py-12 sm:py-24">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-8 sm:gap-12">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 sm:gap-12">
                         {POSTS.map((post) => (
                             <article key={post.slug} className="bg-white rounded-[2.5rem] sm:rounded-[3rem] overflow-hidden shadow-xl border border-slate-100 group flex flex-col h-full hover:shadow-2xl transition-all duration-500">
                                 <div className="p-10 sm:p-12 flex flex-col flex-grow">
@@ -142,7 +206,7 @@ export default function BlogPage() {
                                             </div>
                                         </div>
                                     </div>
-                                    <h2 className="text-2xl sm:text-3xl font-black text-slate-900 mb-6 group-hover:text-[#efc802] transition-colors leading-tight uppercase tracking-tighter">
+                                    <h2 className="text-xl sm:text-2xl font-black text-slate-900 mb-6 group-hover:text-[#efc802] transition-colors leading-tight uppercase tracking-tighter">
                                         <Link href={`/blog/${post.slug}`}>{post.title}</Link>
                                     </h2>
                                     <p className="text-slate-500 text-sm sm:text-base font-medium mb-10 leading-relaxed line-clamp-4">
@@ -156,13 +220,21 @@ export default function BlogPage() {
                                             href={`/blog/${post.slug}`} 
                                             className="inline-flex items-center gap-2 text-slate-900 font-black text-xs sm:text-sm uppercase tracking-widest hover:text-[#efc802] transition-colors"
                                         >
-                                            Прочети повече <ArrowRight className="w-4 h-4" />
+                                            Прочети <ArrowRight className="w-4 h-4" />
                                         </Link>
                                     </div>
                                 </div>
                             </article>
                         ))}
                     </div>
+                    
+                    {POSTS.length > 50 && (
+                        <div className="mt-20 text-center">
+                            <button className="bg-slate-900 text-white px-12 py-5 rounded-2xl font-black uppercase tracking-widest hover:bg-[#efc802] hover:text-black transition-all shadow-xl">
+                                Зареди още статии
+                            </button>
+                        </div>
+                    )}
                 </div>
             </section>
 
