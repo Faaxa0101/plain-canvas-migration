@@ -165,10 +165,10 @@ export default function Ceni() {
                 <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
-                        Цени за Ремонт на Покриви
+                        Актуални Цени за Ремонт на Покриви и Хидроизолация 2026
                     </h1>
                     <p className="text-[#efc802] font-black tracking-[0.1em] sm:tracking-[0.2em] uppercase text-[10px] sm:text-xs">
-                        Най-добрите цени за София, Варна, Бургас и цяла България
+                        Най-добрите цени за София, Варна, Бургас и цяла България от ИРИС БИЛД
                     </p>
                 </div>
             </div>

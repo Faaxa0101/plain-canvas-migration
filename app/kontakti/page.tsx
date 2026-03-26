@@ -20,11 +20,11 @@ export default function Contacts() {
                 <div className="absolute top-0 right-0 w-96 h-96 bg-[#efc802]/10 rounded-full blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Свържете се с нас</span>
-                    <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4">
-                        Готови сме да помогнем
+                    <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
+                        Свържете се с нас за Ремонт на Покриви - Безплатен Оглед
                     </h1>
                     <p className="text-slate-400 text-lg font-medium max-w-2xl mx-auto">
-                        Потърсете ни за безплатна консултация, оглед или авариен ремонт на вашия покрив.
+                        Потърсете ИРИС БИЛД за безплатен оглед в София, Пловдив, Варна, Бургас и страната. 24/7 Реакция!
                     </p>
                 </div>
             </div>

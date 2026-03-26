@@ -72,10 +72,10 @@ export default async function CityPage({ params }: { params: any }) {
                 <div className="container mx-auto px-4 relative z-10">
                     <span className="inline-flex items-center gap-2 bg-[#efc802] text-black px-4 py-1 rounded-full text-[10px] font-black tracking-widest uppercase mb-6">Локални Услуги</span>
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tighter mb-4 leading-tight">
-                        Ремонт на покриви <span className="text-[#efc802]">{cityName}</span>
+                        Професионален Ремонт на покриви <span className="text-[#efc802]">{cityName}</span> - Цени и Гаранция
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
-                        Професионално качество, писмена гаранция и директни цени от изпълнител за град {cityName} и целия регион.
+                        Топ качество, писмена гаранция 15г. и директни цени от изпълнител за град {cityName} и целия регион.
                     </p>
                 </div>
             </div>
@@ -103,7 +103,7 @@ export default async function CityPage({ params }: { params: any }) {
                                 </p>
                                 <ul>
                                     <li><strong>Основен ремонт на покриви:</strong> Пълно разкриване, почистване на кал, подмяна на скара и полагане на дифузно фолио.</li>
-                                    <li><strong>Хидроизолация:</strong> Професионално газопламъчно лепене на воалит и полагане на течна гума за тераси и плоски покриви.</li>
+                                    <li><strong>Хидроизолация:</strong> Професионално газопламъчно лепене на воалит и полагане на течна гума за тераси и плоски покриви в {cityName}.</li>
                                     <li><strong>Изграждане на нови покриви:</strong> Проектиране и монтаж на дървени и метални конструкции с висока здравина.</li>
                                     <li><strong>Тенекеджийски услуги:</strong> Обшиване на комини, монтаж на безшевни улуци и водосточни системи в района на {cityName}.</li>
                                 </ul>

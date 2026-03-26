@@ -101,9 +101,9 @@ export default function Home() {
 
                 <div className="container mx-auto px-6 relative z-10 h-full flex flex-col justify-center items-start">
                     <h1 className="text-4xl font-black text-white uppercase tracking-tighter leading-[0.9] mb-6 drop-shadow-2xl animate-in fade-in slide-in-from-left duration-700">
-                        КАЧЕСТВЕН <br />
-                        РЕМОНТ <br />
-                        <span className="text-white">НА ПОКРИВИ</span>
+                        Ремонт на покриви <br />
+                        София, Пловдив, <br />
+                        <span className="text-[#efc802]">Варна и Бургас</span>
                     </h1>
                     
                     <p className="text-white font-bold text-[10px] sm:text-xs uppercase tracking-[0.15em] mb-10 opacity-90">
@@ -137,10 +137,10 @@ export default function Home() {
                     <div className="max-w-4xl">
                         <span className="inline-block bg-[#efc802] text-black px-4 py-1.5 rounded-lg text-sm font-black uppercase tracking-widest mb-6">Гарантирано Качество 15 години</span>
                         <h1 className="text-7xl uppercase font-black tracking-tighter leading-[1.05] text-white mb-8">
-                            Лидер в Ремонт на Покриви <br /> <span className="text-[#efc802]">в Цяла България</span>
+                            Ремонт на покриви София, <br /> Пловдив, Варна, <span className="text-[#efc802]">Бургас</span>
                         </h1>
                         <p className="mt-3 mb-12 text-xl font-medium text-slate-300 max-w-2xl">
-                            Професионални майстори за ремонт на покриви in София, Пловдив, Варна, Бургас и страната. Ние предлагаме безплатен оглед и експресна оферта до 24 часа.
+                            ИРИС БИЛД ИНЖЕНЕРИНГ - Професионални майстори за ремонт на покриви, хидроизолация и изграждане на нови покриви в цяла България.
                         </p>
                         <div className="flex items-center gap-6">
                             <a 

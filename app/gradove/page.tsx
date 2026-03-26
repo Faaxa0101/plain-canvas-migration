@@ -12,77 +12,13 @@ export const metadata: Metadata = {
 };
 
 const CITIES_MAP = [
-    { name: "София" },
-    { name: "Пловдив" },
-    { name: "Варна" },
-    { name: "Бургас" },
-    { name: "Русе" },
-    { name: "Стара Загора" },
-    { name: "Плевен" },
-    { name: "Сливен" },
-    { name: "Добрич" },
-    { name: "Шумен" },
-    { name: "Перник" },
-    { name: "Хасково" },
-    { name: "Ямбол" },
-    { name: "Пазарджик" },
-    { name: "Благоевград" },
-    { name: "Велико Търново" },
-    { name: "Враца" },
-    { name: "Габрово" },
-    { name: "Видин" },
-    { name: "Монтана" },
-    { name: "Кюстендил" },
-    { name: "Кърджали" },
-    { name: "Ловеч" },
-    { name: "Силистра" },
-    { name: "Разград" },
-    { name: "Смолян" },
-    { name: "Търговище" }
-];
-
-const ADDITIONAL_TOWNS = [
-    { name: "Дупница" },
-    { name: "Казанлък" },
-    { name: "Асеновград" },
-    { name: "Димитровград" },
-    { name: "Сандански" },
-    { name: "Самоков" },
-    { name: "Лом" },
-    { name: "Свищов" },
-    { name: "Троян" },
-    { name: "Велинград" },
-    { name: "Ботевград" },
-    { name: "Гоце Делчев" },
-    { name: "Пещера" },
-    { name: "Карлово" },
-    { name: "Свиленград" },
-    { name: "Панагюрище" },
-    { name: "Чирпан" },
-    { name: "Попово" },
-    { name: "Раковски" },
-    { name: "Радомир" },
-    { name: "Първомай" },
-    { name: "Берковица" },
-    { name: "Раднево" },
-    { name: "Поморие" },
-    { name: "Провадия" },
-    { name: "Нови Пазар" },
-    { name: "Червен бряг" },
-    { name: "Козлодуй" },
-    { name: "Севлиево" },
-    { name: "Мездра" },
-    { name: "Ихтиман" },
-    { name: "Омуртаг" },
-    { name: "Симитли" },
-    { name: "Септември" },
-    { name: "Сопот" },
-    { name: "Кричим" },
-    { name: "Белослав" },
-    { name: "Девня" },
-    { name: "Божурище" },
-    { name: "Костинброд" },
-    { name: "Елин Пелин" }
+    { name: "София" }, { name: "Пловдив" }, { name: "Варна" }, { name: "Бургас" }, { name: "Русе" },
+    { name: "Стара Загора" }, { name: "Плевен" }, { name: "Сливен" }, { name: "Добрич" },
+    { name: "Шумен" }, { name: "Перник" }, { name: "Хасково" }, { name: "Ямбол" },
+    { name: "Пазарджик" }, { name: "Благоевград" }, { name: "Велико Търново" },
+    { name: "Враца" }, { name: "Габрово" }, { name: "Видин" }, { name: "Монтана" },
+    { name: "Кюстендил" }, { name: "Кърджали" }, { name: "Ловеч" }, { name: "Силистра" },
+    { name: "Разград" }, { name: "Смолян" }, { name: "Търговище" }
 ];
 
 export default function GradovePage() {
@@ -95,7 +31,7 @@ export default function GradovePage() {
                 <div className="container mx-auto px-4 relative z-10">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] sm:text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Регионално покритие</span>
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tighter mb-4 leading-tight">
-                        Ремонт на Покриви в <span className="text-[#efc802]">Цяла България</span>
+                        Ремонт на Покриви във Всички Области и Градове на България
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-3xl mx-auto leading-relaxed">
                         Изберете вашия град, за да получите индивидуална оферта от нашите локални екипи. ИРИС БИЛД обслужва всяко населено място с гарантирано качество.
@@ -109,17 +45,17 @@ export default function GradovePage() {
                         <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <Truck className="w-12 h-12 text-[#efc802] mb-6" />
                             <h3 className="text-xl font-black uppercase tracking-tight mb-4">Собствен Транспорт</h3>
-                            <p className="text-slate-500 text-sm font-bold leading-relaxed">Доставяме материали (Bramac, Tondach) до всяка точка на страната без оскъпяване.</p>
+                            <p className="text-slate-500 text-sm font-bold leading-relaxed">Доставяме материали до всяка точка на страната без оскъпяване.</p>
                         </div>
                         <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <Zap className="w-12 h-12 text-[#efc802] mb-6" />
                             <h3 className="text-xl font-black uppercase tracking-tight mb-4">Експресен Оглед</h3>
-                            <p className="text-slate-500 text-sm font-bold leading-relaxed">Мобилни екипи във Вашия регион, готови за инспекция до 24 часа след обаждане.</p>
+                            <p className="text-slate-500 text-sm font-bold leading-relaxed">Мобилни екипи във Вашия регион, готови за инспекция до 24 часа.</p>
                         </div>
                         <div className="p-8 rounded-[2rem] bg-slate-50 border border-slate-100 flex flex-col items-center text-center">
                             <ShieldCheck className="w-12 h-12 text-[#efc802] mb-6" />
                             <h3 className="text-xl font-black uppercase tracking-tight mb-4">Национална Гаранция</h3>
-                            <p className="text-slate-500 text-sm font-bold leading-relaxed">15 години писмена гаранция за всеки обект, независимо от местоположението му.</p>
+                            <p className="text-slate-500 text-sm font-bold leading-relaxed">15 години писмена гаранция за всеки обект в България.</p>
                         </div>
                     </div>
 
@@ -129,7 +65,7 @@ export default function GradovePage() {
                             Изберете град за ремонт на покрив
                         </h2>
                         
-                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 mb-16">
+                        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
                             {CITIES_MAP.map((city) => (
                                 <Link 
                                     key={city.name} 
@@ -147,21 +83,6 @@ export default function GradovePage() {
                                     </div>
                                 </Link>
                             ))}
-                        </div>
-
-                        <div className="pt-12 border-t border-white/10">
-                            <h3 className="text-xl font-black uppercase tracking-widest mb-8 text-center text-slate-400">Всички останали градове:</h3>
-                            <div className="flex flex-wrap justify-center gap-x-4 sm:gap-x-6 gap-y-4">
-                                {ADDITIONAL_TOWNS.map((town) => (
-                                    <Link 
-                                        key={town.name} 
-                                        href={`/gradove/ремонт-на-покриви-${town.name.toLowerCase().replace(/ /g, '-')}`}
-                                        className="bg-white/5 px-4 py-2 rounded-lg text-[10px] sm:text-xs font-black uppercase tracking-widest text-slate-300 hover:bg-[#efc802] hover:text-black transition-all"
-                                    >
-                                        {town.name}
-                                    </Link>
-                                ))}
-                            </div>
                         </div>
                     </div>
                 </div>

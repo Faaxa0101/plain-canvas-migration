@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -46,7 +47,7 @@ export default function AboutUs() {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-2 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Вашият доверен партньор</span>
                     <h1 className="text-4xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
-                        Историята на ИРИС БИЛД
+                        За ИРИС БИЛД - Лидер в Ремонта на Покриви с 15г. Опит
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
                         Повече от 15 години изграждаме доверие и сигурност над главите на хиляди семейства в цяла България. Нашата мисия е качеството без компромис.

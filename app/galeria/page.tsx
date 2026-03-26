@@ -44,10 +44,10 @@ export default function Gallery() {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] sm:text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Доказано Качество</span>
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
-                        Реализирани Обекти
+                        Галерия: Изпълнени Обекти за Ремонт на Покриви и Хидроизолация
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
-                        Разгледайте нашите проекти за ремонт на покриви и хидроизолация в София, Варна, Бургас, Пловдив и цялата страна.
+                        Разгледайте нашите проекти в София, Варна, Бургас, Пловдив и цялата страна. Качествено изпълнение con 15г. гаранция.
                     </p>
                 </div>
             </div>
