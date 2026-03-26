@@ -1502,6 +1502,9 @@ video {
 .left-4 {
   left: 1rem;
 }
+.left-6 {
+  left: 1.5rem;
+}
 .left-\[50\%\] {
   left: 50%;
 }
@@ -1549,9 +1552,6 @@ video {
 }
 .top-\[50\%\] {
   top: 50%;
-}
-.left-6 {
-  left: 1.5rem;
 }
 .z-0 {
   z-index: 0;
@@ -1672,6 +1672,12 @@ video {
 }
 .mt-auto {
   margin-top: auto;
+}
+.line-clamp-1 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
 }
 .line-clamp-4 {
   overflow: hidden;
@@ -2436,6 +2442,9 @@ video {
   --tw-bg-opacity: 1;
   background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
 }
+.bg-black\/5 {
+  background-color: rgb(0 0 0 / 0.05);
+}
 .bg-black\/60 {
   background-color: rgb(0 0 0 / 0.6);
 }
@@ -2495,9 +2504,6 @@ video {
 }
 .bg-white\/95 {
   background-color: rgb(255 255 255 / 0.95);
-}
-.bg-black\/5 {
-  background-color: rgb(0 0 0 / 0.05);
 }
 .fill-\[\#efc802\] {
   fill: #efc802;
@@ -2665,6 +2671,9 @@ video {
 .pb-8 {
   padding-bottom: 2rem;
 }
+.pl-16 {
+  padding-left: 4rem;
+}
 .pl-4 {
   padding-left: 1rem;
 }
@@ -2718,9 +2727,6 @@ video {
 }
 .pt-8 {
   padding-top: 2rem;
-}
-.pl-16 {
-  padding-left: 4rem;
 }
 .text-left {
   text-align: left;
@@ -3834,12 +3840,12 @@ video {
   --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
   box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
 }
-.focus\:ring-ring:focus {
-  --tw-ring-color: hsl(var(--ring));
-}
 .focus\:ring-\[\#efc802\]:focus {
   --tw-ring-opacity: 1;
   --tw-ring-color: rgb(239 200 2 / var(--tw-ring-opacity, 1));
+}
+.focus\:ring-ring:focus {
+  --tw-ring-color: hsl(var(--ring));
 }
 .focus\:ring-offset-2:focus {
   --tw-ring-offset-width: 2px;
@@ -3899,6 +3905,11 @@ video {
 .group:hover .group-hover\:scale-110 {
   --tw-scale-x: 1.1;
   --tw-scale-y: 1.1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+.group:hover .group-hover\:scale-150 {
+  --tw-scale-x: 1.5;
+  --tw-scale-y: 1.5;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 .group:hover .group-hover\:bg-\[\#ecc805\] {

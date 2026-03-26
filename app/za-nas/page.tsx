@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -10,7 +9,9 @@ import {
     Award, 
     HardHat,
     Users,
-    Target
+    Target,
+    Globe,
+    ArrowRight
 } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -18,6 +19,22 @@ export const metadata: Metadata = {
     description: "Научете повече за историята и екипа на Ирис Билд Инженеринг. Над 2100 успешно завършени обекта за ремонт на покриви в цяла България с гарантирано качество.",
     keywords: ["ремонт на покриви фирма", "майстори за покриви софия", "ирис билд история", "ремонт на покриви пловдив фирма"],
 };
+
+const MAIN_CITIES = [
+    "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", 
+    "Добрич", "Шумен", "Перник", "Хасково", "Ямбол", "Пазарджик", "Благоевград", 
+    "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", 
+    "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище"
+];
+
+const SECONDARY_TOWNS = [
+    "Дупница", "Казанлък", "Асеновград", "Димитровград", "Сандански", "Самоков", "Лом", 
+    "Свищов", "Троян", "Велинград", "Ботевград", "Гоце Делчев", "Пещера", "Карлово", 
+    "Свиленград", "Панагюрище", "Чирпан", "Попово", "Раковски", "Радомир", "Първомай", 
+    "Берковица", "Раднево", "Поморие", "Провадия", "Нови Пазар", "Червен бряг", 
+    "Козлодуй", "Севлиево", "Мездра", "Ихтиман", "Омуртаг", "Симитли", "Септември", 
+    "Сопот", "Кричим", "Белослав", "Девня", "Божурище", "Костинброд", "Елин Пелин"
+];
 
 export default function AboutUs() {
     return (
@@ -79,6 +96,72 @@ export default function AboutUs() {
                             <div className="absolute -bottom-6 -left-6 sm:-bottom-10 sm:-left-10 bg-[#efc802] p-5 sm:p-8 rounded-2xl sm:rounded-3xl shadow-xl animate-fade-in">
                                 <div className="text-2xl sm:text-4xl font-black text-black">15+</div>
                                 <div className="text-[8px] sm:text-[10px] font-black uppercase tracking-widest text-black/70">Години Опит</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Nationwide Coverage Section - SEO Monster */}
+            <section className="py-12 sm:py-24 bg-slate-50 border-t border-slate-100">
+                <div className="container mx-auto px-4">
+                    <div className="text-center mb-16">
+                        <div className="inline-flex items-center gap-2 bg-[#efc802]/10 text-[#efc802] px-4 py-2 rounded-full text-[10px] font-black uppercase tracking-widest mb-4">
+                            <Globe className="w-4 h-4" /> Национално покритие
+                        </div>
+                        <h2 className="text-3xl sm:text-5xl font-black text-slate-900 uppercase tracking-tighter mb-6">
+                            Локални услуги в <span className="text-[#efc802]">цяла България</span>
+                        </h2>
+                        <p className="text-slate-500 font-medium max-w-3xl mx-auto text-sm sm:text-lg leading-relaxed">
+                            ИРИС БИЛД ИНЖЕНЕРИНГ разполага с мобилни екипи, готови за реакция във всяка точка на страната. Изберете вашия град за професионален оглед.
+                        </p>
+                    </div>
+
+                    <div className="bg-white rounded-[3rem] p-8 sm:p-16 shadow-xl border border-slate-100">
+                        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                            <div className="lg:col-span-4 space-y-8">
+                                <div className="bg-slate-900 rounded-[2.5rem] p-10 text-white relative overflow-hidden">
+                                    <div className="absolute top-0 right-0 w-32 h-32 bg-[#efc802]/5 rounded-full blur-3xl"></div>
+                                    <h3 className="text-xl font-black uppercase tracking-widest text-[#efc802] mb-6">Топ Дестинации</h3>
+                                    <div className="space-y-4">
+                                        <Link href="/gradove/ремонт-на-покриви-софия" className="flex items-center justify-between group">
+                                            <span className="font-black text-xs uppercase tracking-widest group-hover:text-[#efc802] transition-colors">Ремонт на покриви София</span>
+                                            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                                        </Link>
+                                        <Link href="/gradove/ремонт-на-покриви-сливен" className="flex items-center justify-between group">
+                                            <span className="font-black text-xs uppercase tracking-widest group-hover:text-[#efc802] transition-colors">Ремонт на покриви Сливен</span>
+                                            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                                        </Link>
+                                        <Link href="/gradove/ремонт-на-покриви-пловдив" className="flex items-center justify-between group">
+                                            <span className="font-black text-xs uppercase tracking-widest group-hover:text-[#efc802] transition-colors">Ремонт на покриви Пловдив</span>
+                                            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                                        </Link>
+                                        <Link href="/gradove/ремонт-на-покриви-варна" className="flex items-center justify-between group">
+                                            <span className="font-black text-xs uppercase tracking-widest group-hover:text-[#efc802] transition-colors">Ремонт на покриви Варна</span>
+                                            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                                        </Link>
+                                    </div>
+                                    <div className="mt-10 pt-8 border-t border-white/10">
+                                        <p className="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-4 text-center">Запитване за оглед</p>
+                                        <a href="tel:+359892041499" className="text-xl font-black text-center block hover:text-[#efc802] transition-colors">0892 041 499</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div className="lg:col-span-8">
+                                <h4 className="text-lg font-black uppercase tracking-widest text-slate-900 mb-8 border-b-2 border-[#efc802] inline-block">Всички градове:</h4>
+                                <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-4">
+                                    {[...MAIN_CITIES, ...SECONDARY_TOWNS].sort((a, b) => a.localeCompare(b, 'bg')).map((city) => (
+                                        <Link 
+                                            key={city} 
+                                            href={`/gradove/ремонт-на-покриви-${city.toLowerCase().replace(/ /g, '-')}`}
+                                            className="flex items-center gap-2 text-[10px] sm:text-xs font-black text-slate-600 uppercase tracking-tight hover:text-[#efc802] transition-colors group"
+                                        >
+                                            <div className="w-1.5 h-1.5 bg-[#efc802] rounded-full shrink-0 group-hover:scale-150 transition-transform"></div> 
+                                            <span className="line-clamp-1">Ремонт на покриви {city}</span>
+                                        </Link>
+                                    ))}
+                                </div>
                             </div>
                         </div>
                     </div>
