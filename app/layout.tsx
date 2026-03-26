@@ -11,6 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+    metadataBase: new URL('https://pokrivniteremonti.com'),
     title: {
         default: "Ремонт на покриви София, Пловдив, Варна, Бургас - ИРИС БИЛД ИНЖЕНЕРИНГ",
         template: "%s | ИРИС БИЛД ИНЖЕНЕРИНГ"
@@ -33,6 +34,9 @@ export const metadata: Metadata = {
     authors: [{ name: "ИРИС БИЛД ИНЖЕНЕРИНГ" }],
     creator: "ИРИС БИЛД ИНЖЕНЕРИНГ",
     publisher: "ИРИС БИЛД ИНЖЕНЕРИНГ",
+    alternates: {
+        canonical: '/',
+    },
     openGraph: {
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
         description: "Качествен ремонт на покриви с гаранция in София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
@@ -59,9 +63,6 @@ export default function RootLayout({
         "url": "https://pokrivniteremonti.com",
         "telephone": "+359892041499",
         "hasMap": "https://maps.app.goo.gl/ZBihxcRkDYHtdZwz5",
-        "sameAs": [
-            "https://maps.app.goo.gl/ZBihxcRkDYHtdZwz5"
-        ],
         "priceRange": "$$",
         "address": {
             "@type": "PostalAddress",
