@@ -272,7 +272,7 @@ export default function Home() {
                             <div className="prose prose-invert max-w-none text-left">
                                 <h3 className="text-2xl font-black text-[#efc802] uppercase tracking-widest mb-6">Защо сме лидери в ремонта на покриви в София?</h3>
                                 <p className="text-slate-300 leading-relaxed text-sm sm:text-base mb-8">
-                                    Ремонтът на покриви в София изисква познаване на специфичната архитектура - от старите сгради в Центъра и Лозенец до новите кооперации в Манастирски ливади и Кръстова вада. Ние използваме само сертифицирани материали от световни лидери като <strong>Bramac</strong>, <strong>Tondach</strong> и <strong>General Membrane</strong>. Нашите майстори са специализирани в:
+                                    Ремонтът на покриви в София изисква познаване на специфичната архитектура - от старите сгради в Центъра и Лозенец до новите кооперации в Манастирски ливади и Кръстова вада. Ние използваме само сертифицирани материали от световни лидери като <strong>Bramac</strong>, <strong>Tondach</strong> and <strong>General Membrane</strong>. Нашите майстори са специализирани в:
                                 </p>
                                 <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm font-bold uppercase text-[#efc802] list-none p-0 mb-12">
                                     <li className="flex items-center gap-2"><Check className="w-4 h-4" /> Почистване на кал и стара скара</li>
@@ -330,9 +330,10 @@ export default function Home() {
                                         <Link 
                                             key={city} 
                                             href={`/gradove/ремонт-на-покриви-${city.toLowerCase().replace(/ /g, '-')}`}
-                                            className="flex items-center gap-2 text-[11px] sm:text-xs font-black text-slate-600 uppercase tracking-tight hover:text-[#efc802] transition-colors"
+                                            className="flex items-center gap-2 text-[10px] sm:text-[11px] font-black text-slate-600 uppercase tracking-tight hover:text-[#efc802] transition-colors group"
                                         >
-                                            <div className="w-1.5 h-1.5 bg-[#efc802] rounded-full"></div> {city}
+                                            <div className="w-1.5 h-1.5 bg-[#efc802] rounded-full shrink-0 group-hover:scale-150 transition-transform"></div> 
+                                            <span className="line-clamp-1">Ремонт на покриви {city}</span>
                                         </Link>
                                     ))}
                                 </div>

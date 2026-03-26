@@ -3766,6 +3766,9 @@ video {
 .hover\:bg-white\/10:hover {
   background-color: rgb(255 255 255 / 0.1);
 }
+.hover\:bg-black\/10:hover {
+  background-color: rgb(0 0 0 / 0.1);
+}
 .hover\:text-\[\#efc802\]:hover {
   --tw-text-opacity: 1;
   color: rgb(239 200 2 / var(--tw-text-opacity, 1));
