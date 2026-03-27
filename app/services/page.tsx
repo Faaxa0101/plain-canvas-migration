@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -195,7 +194,7 @@ export default function ServicesPage() {
                                     </div>
                                 </div>
 
-                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl">
+                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl not-prose">
                                     <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/5 rounded-full blur-[100px]"></div>
                                     <h3 className="text-2xl sm:text-3xl font-black text-[#efc802] uppercase tracking-widest mb-8 text-center">Защо да не отлагате Вашия ремонт?</h3>
                                     <p className="text-slate-300 mb-10 text-center text-lg leading-relaxed">

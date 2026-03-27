@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
-        description: "Качествен ремонт на покриви с гаранция in София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
+        description: "Качествен ремонт на покриви с гаранция в София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
         url: 'https://pokrivniteremonti.com',
         siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
         locale: 'bg_BG',
@@ -57,13 +57,21 @@ export default function RootLayout({
         "@type": "RoofingContractor",
         "name": "ИРИС БИЛД ИНЖЕНЕРИНГ",
         "alternateName": "Iris Build Engineering",
-        "description": "Професионален ремонт на покриви, хидроизолация и изграждане на нови покриви в София, Пловдив, Варна, Бургас и цяла България.",
+        "legalName": "ИРИС БИЛД ИНЖЕНЕРИНГ ЕООД",
+        "description": "Лидер в професионалния ремонт на покриви, хидроизолация и изграждане на нови покриви в София, Пловдив, Варна, Бургас и цяла България. 15 години опит и над 2100 обекта.",
         "image": "https://pokrivniteremonti.com/images/logo.jpg",
         "logo": "https://pokrivniteremonti.com/images/logo.jpg",
         "url": "https://pokrivniteremonti.com",
         "telephone": "+359892041499",
-        "hasMap": "https://maps.app.goo.gl/ZBihxcRkDYHtdZwz5",
+        "email": "elisacvetkova@abv.bg",
         "priceRange": "$$",
+        "foundingDate": "2011-01-01",
+        "award": "Над 2100 успешно завършени обекта в цяла България",
+        "hasMap": "https://share.google/wxdAFv9rFnPnhOhN3",
+        "sameAs": [
+            "https://share.google/wxdAFv9rFnPnhOhN3",
+            "https://pokrivniteremonti.com"
+        ],
         "address": {
             "@type": "PostalAddress",
             "streetAddress": "София",
@@ -84,6 +92,26 @@ export default function RootLayout({
             "opens": "00:00",
             "closes": "23:59"
         },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+359892041499",
+            "contactType": "customer service",
+            "areaServed": "BG",
+            "availableLanguage": ["Bulgarian", "English"]
+        },
+        "knowsAbout": [
+            "ремонт на покриви",
+            "хидроизолация на покриви",
+            "изграждане на нови покриви",
+            "тенекеджийски услуги",
+            "надстройка на тавани",
+            "метални керемиди",
+            "битумни шиндли",
+            "покривни прозорци Velux",
+            "американски безшевни улуци",
+            "двойна летвена скара",
+            "паропропускливи мембрани"
+        ],
         "areaServed": [
             "София", "Пловдив", "Варна", "Бургас", "Русе", "Стара Загора", "Плевен", "Сливен", "Добрич", "Шумен", "Перник", "Хасково", "Ямбол", "Пазарджик", "Благоевград", "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище", "Дупница", "Казанлък", "Асеновград", "Димитровград", "Сандански", "Самоков", "Лом", "Свищов", "Троян", "Велинград", "Ботевград", "Гоце Делчев", "Пещера", "Карлово", "Свиленград", "Панагюрище", "Чирпан", "Попово", "Раковски", "Радомир", "Първомай", "Берковица", "Раднево", "Поморие", "Провадия", "Нови Пазар", "Червен бряг", "Козлодуй", "Севлиево", "Мездра", "Ихтиман", "Омуртаг", "Симитли", "Септември", "Сопот", "Кричим", "Белослав", "Девня", "Божурище", "Костинброд", "Елин Пелин"
         ],
@@ -116,6 +144,23 @@ export default function RootLayout({
                     }
                 }
             ]
+        },
+        "potentialAction": {
+            "@type": "CommunicateAction",
+            "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "tel:+359892041499",
+                "actionPlatform": [
+                    "http://schema.org/DesktopWebPlatform",
+                    "http://schema.org/MobileWebPlatform",
+                    "http://schema.org/IOSPlatform",
+                    "http://schema.org/AndroidPlatform"
+                ]
+            },
+            "result": {
+                "@type": "Message",
+                "name": "Запитване за безплатен оглед"
+            }
         }
     };
 

@@ -47,7 +47,7 @@ export default function Gallery() {
                         Галерия: Изпълнени Обекти за Ремонт на Покриви и Хидроизолация
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
-                        Разгледайте нашите проекти в София, Варна, Бургас, Пловдив и цялата страна. Качествено изпълнение con 15г. гаранция.
+                        Разгледайте нашите проекти в София, Варна, Бургас, Пловдив и цялата страна. Качествено изпълнение с 15г. гаранция.
                     </p>
                 </div>
             </div>
@@ -107,7 +107,7 @@ export default function Gallery() {
                             </h2>
                             <div className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed space-y-10">
                                 <p className="text-xl font-bold text-slate-900 leading-relaxed">
-                                    Галерията на ИРИС БИЛД ИНЖЕНЕРИНГ не е просто набор от снимки, а визуално доказателство за нашия инженерингов подход. Всеки обект, представен тук – от фамилни къщи в <strong>София</strong> до мащабни индустриални халета в <strong>Пловдив</strong> – е преминал през стриктен контрол на качеството. Професионалният <strong>ремонт на покриви</strong> изисква внимание към детайла, което само екип con над 15 години опит може да предложи.
+                                    Галерията на ИРИС БИЛД ИНЖЕНЕРИНГ не е просто набор от снимки, а визуално доказателство за нашия инженерингов подход. Всеки обект, представен тук – от фамилни къщи в <strong>София</strong> до мащабни индустриални халета в <strong>Пловдив</strong> – е преминал през стриктен контрол на качеството. Професионалният <strong>ремонт на покриви</strong> изисква внимание към детайла, което само екип с над 15 години опит може да предложи.
                                 </p>
 
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
@@ -126,7 +126,7 @@ export default function Gallery() {
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Монтаж на контралетви за вертикален въздушен поток.
                                             </li>
                                             <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
-                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Механично укрепване на билни капаци con скоби Bramac.
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Механично укрепване на билни капаци със скоби Bramac.
                                             </li>
                                         </ul>
                                     </div>
@@ -140,10 +140,10 @@ export default function Gallery() {
                                         </p>
                                         <ul className="space-y-4">
                                             <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
-                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Двуслойно газопламъчно лепене con воалит 4.5кг.
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Двуслойно газопламъчно лепене с воалит 4.5кг.
                                             </li>
                                             <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
-                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Армирани битумни мембрани con полиестерна основа.
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Армирани битумни мембрани с полиестерна основа.
                                             </li>
                                             <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Прецизно обшиване на бордове и воронки.
@@ -152,11 +152,11 @@ export default function Gallery() {
                                     </div>
                                 </div>
 
-                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl">
+                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl not-prose">
                                     <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/5 rounded-full blur-[100px]"></div>
                                     <h3 className="text-2xl sm:text-3xl font-black text-[#efc802] uppercase tracking-widest mb-8 text-center">Защо резултатите ни са дълготрайни?</h3>
                                     <p className="text-slate-300 mb-10 text-center text-lg leading-relaxed">
-                                        Когато разглеждате галерията, обърнете внимание на чистотата на обекта и прецизността на тенекеджийските детайли. В ИРИС БИЛД вярваме, че <strong>цената за ремонт на покрив</strong> трябва да включва не само труд, но и спокойствие за следващите 15 години. Обслужваме <strong>Благоевград</strong>, <strong>Сливен</strong>, <strong>Перник</strong> и цяла България con еднакъв стандарт на изпълнение. Над 2100 успешно завършени обекта са нашата визитка за коректност и професионализъм.
+                                        Когато разглеждате галерията, обърнете внимание на чистотата на обекта и прецизността на тенекеджийските детайли. В ИРИС БИЛД вярваме, че <strong className="text-white">цената за ремонт на покрив</strong> трябва да включва не само труд, но и спокойствие за следващите 15 години. Обслужваме <strong className="text-white">Благоевград</strong>, <strong className="text-white">Сливен</strong>, <strong className="text-white">Перник</strong> и цяла България с еднакъв стандарт на изпълнение. Над 2100 успешно завършени обекта са нашата визитка за коректност и професионализъм.
                                     </p>
                                     <div className="flex flex-wrap justify-center gap-10">
                                         <div className="flex items-center gap-3">
@@ -186,7 +186,7 @@ export default function Gallery() {
                                 <div className="mt-16 text-slate-600">
                                     <h4 className="text-2xl font-black text-slate-900 uppercase tracking-tighter mb-6">Готови ли сте за Вашия проект?</h4>
                                     <p>
-                                        Всеки обект в нашата галерия започва con една стъпка – безплатен оглед. Независимо дали става въпрос за <strong>ремонт на покриви в Плевен</strong> или <strong>надстройка на таван в Самоков</strong>, ние сме готови да приложим нашата експертиза и при Вас. Свържете се con нас още днес, за да превърнем и Вашия дом в пример за качество и сигурност.
+                                        Всеки обект в нашата галерия започва с една стъпка – безплатен оглед. Независимо дали става въпрос за <strong>ремонт на покриви в Плевен</strong> или <strong>надстройка на таван в Самоков</strong>, ние сме готови да приложим нашата експертиза и при Вас. Свържете се с нас още днес, за да превърнем и Вашия дом в пример за качество и сигурност.
                                     </p>
                                 </div>
                             </div>

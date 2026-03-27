@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { CheckCircle2, Phone, ShieldCheck, Zap, Award, HardHat, Info, TrendingDown, Check } from 'lucide-react';
@@ -209,7 +208,7 @@ export default function Ceni() {
                             </h2>
                             <div className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed space-y-10">
                                 <p className="text-xl font-bold text-slate-900 leading-relaxed">
-                                    ИРИС БИЛД ИНЖЕНЕРИНГ залага на пълна прозрачност при формирането на <strong>цените за ремонт на покриви</strong>. Ние вярваме, че доверието на клиента се гради върху честни отношения и липса на скрити такси. Нашите оферти за <strong>София</strong>, <strong>Пловдив</strong>, <strong>Варна</strong> и <strong>Бургас</strong> са окончателни и включват всички необходими материали, труд и логистика. Когато сравнявате цени, важно е да знаете какво точно получавате за парите si.
+                                    ИРИС БИЛД ИНЖЕНЕРИНГ залага на пълна прозрачност при формирането на <strong>цените за ремонт на покриви</strong>. Ние вярваме, че доверието на клиента се гради върху честни отношения и липса на скрити такси. Нашите оферти за <strong>София</strong>, <strong>Пловдив</strong>, <strong>Варна</strong> и <strong>Бургас</strong> са окончателни и включват всички необходими материали, труд и логистика. Когато сравнявате цени, важно е да знаете какво точно получавате за парите си.
                                 </p>
 
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
@@ -254,11 +253,11 @@ export default function Ceni() {
                                     </div>
                                 </div>
 
-                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl">
+                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl not-prose">
                                     <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/5 rounded-full blur-[100px]"></div>
                                     <h3 className="text-2xl sm:text-3xl font-black text-[#efc802] uppercase tracking-widest mb-8 text-center">Защо ниската цена често излиза скъпо?</h3>
                                     <p className="text-slate-300 mb-10 text-center text-lg leading-relaxed">
-                                        В сектора за <strong>ремонт на покриви в София</strong> и страната има много "майстори", които предлагат нереалистично ниски цени. Обикновено това означава използване на материали от нисък клас, липса на паропропускливи мембрани или прескачане на критични етапи като двойната летвена скара. В ИРИС БИЛД ИНЖЕНЕРИНГ ние не правим компромис с качеството. Нашите <strong>цени за ремонт</strong> включват 15 години писмена гаранция, което е Вашата застраховка срещу бъдещи течове и разходи.
+                                        В сектора за <strong>ремонт на покриви в София</strong> и страната има много "майстори", които предлагат нереалистично ниски цени. Обикновено това означава използване на материали от нисък клас, липса на паропропускливи мембрани или прескачане на критични етапи като двойната летвена скара. В ИРИС БИЛД ИНЖЕНЕРИНГ ние не правим компромис с качеството. Нашите <strong className="text-white">цени за ремонт</strong> включват 15 години писмена гаранция, което е Вашата застраховка срещу бъдещи течове и разходи.
                                     </p>
                                     <div className="flex flex-wrap justify-center gap-10">
                                         <div className="flex items-center gap-3">
@@ -288,7 +287,7 @@ export default function Ceni() {
                                 <div className="mt-16 text-slate-600">
                                     <h4 className="text-2xl font-black text-slate-900 uppercase tracking-tighter mb-6">Регионални специфики в ценообразуването</h4>
                                     <p>
-                                        Обслужваме <strong>Пловдив</strong>, <strong>Благоевград</strong>, <strong>Сливен</strong>, <strong>Перник</strong> и много други градове с еднакви стандарти за качество. Логистиката е включена в нашата оферта, така че няма значение дали Вашият обект е в центъра на София или в малко населено място в планината. Свържете се с нас още днес, за да получите Вашата индивидуална <strong>цена за ремонт на покрив</strong>. Не отлагайте защитата на дома si, защото влагата разрушава конструкцията всеки ден.
+                                        Обслужваме <strong>Пловдив</strong>, <strong>Благоевград</strong>, <strong>Сливен</strong>, <strong>Перник</strong> и много други градове с еднакви стандарти за качество. Логистиката е включена в нашата оферта, така че няма значение дали Вашият обект е в центъра на София или в малко населено място в планината. Свържете се с нас още днес, за да получите Вашата индивидуална <strong>цена за ремонт на покрив</strong>. Не отлагайте защитата на дома си, защото влагата разрушава конструкцията всеки ден.
                                     </p>
                                 </div>
                             </div>
