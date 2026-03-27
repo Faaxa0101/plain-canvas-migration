@@ -18,7 +18,9 @@ import {
     Truck,
     Check,
     HelpCircle,
-    Phone
+    Phone,
+    Award,
+    HardHat
 } from 'lucide-react';
 import {
   Accordion,
@@ -33,11 +35,11 @@ const BULGARIAN_CITIES = [
     "Велико Търново", "Враца", "Габрово", "Видин", "Монтана", "Кюстендил", 
     "Кърджали", "Ловеч", "Силистра", "Разград", "Смолян", "Търговище", "Дупница",
     "Казанлък", "Асеновград", "Димитровград", "Сандански", "Самоков", "Лом", "Свищов",
-    "Троян", "Велинград", "Ботевград", "Гоце Делчев", "Пещера", "Карлово", 
-    "Свиленград", "Панагюрище", "Чирпан", "Попово", "Раковски", "Радомир", 
-    "Първомай", "Берковица", "Раднево", "Поморие", "Провадия", "Нови Пазар", 
-    "Червен бряг", "Козлодуй", "Севлиево", "Мездра", "Ихтиман", "Омуртаг", 
-    "Симитли", "септември", "сопот", "кричим", "белослав", "девня", "божурище", 
+    "троян", "велинград", "ботевград", "гоце-делчев", "пещера", "карлово", 
+    "свиленград", "панагюрище", "чирпан", "попово", "раковски", "радомир", 
+    "първомай", "берковица", "раднево", "поморие", "провадия", "нови-пазар", 
+    "червен-бряг", "козлодуй", "севлиево", "мездра", "ихтиман", "омуртаг", 
+    "симитли", "септември", "сопот", "кричим", "белослав", "девня", "божурище", 
     "костинброд", "елин-пелин"
 ];
 
@@ -228,8 +230,88 @@ export default function Home() {
                 </div>
             </section>
 
+            {/* NEW: Massive Technical SEO Section */}
+            <section className="py-24 bg-white">
+                <div className="container mx-auto px-4">
+                    <div className="max-w-5xl mx-auto">
+                        <div className="mb-16">
+                            <h2 className="text-3xl md:text-5xl font-black text-slate-900 uppercase tracking-tighter mb-10 leading-tight border-l-8 border-[#efc802] pl-8">
+                                Експертни Решения за Ремонт на Покриви и <span className="text-[#efc802]">Дълготрайна Хидроизолация</span>
+                            </h2>
+                            <div className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed space-y-8">
+                                <p className="text-xl font-bold text-slate-900">
+                                    ИРИС БИЛД ИНЖЕНЕРИНГ утвърждава стандартите за качество в строителния сектор в България. Нашата мисия е да предоставим на клиентите в София, Пловдив, Варна и Бургас не просто ремонт, а инженерингово решение с доживотна стойност.
+                                </p>
+                                
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
+                                    <div>
+                                        <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 flex items-center gap-3">
+                                            <HardHat className="text-[#efc802] w-8 h-8" /> Технологичен Стандарт
+                                        </h3>
+                                        <p className="mb-4">
+                                            Всеки <strong>ремонт на покриви</strong>, извършен от нашите сертифицирани екипи, включва внедряването на двойна летвена скара и паропропускливи мембрани от ново поколение. Този процес осигурява оптимална вентилация под керемидите, предотвратявайки конденз и гниене на дървената конструкция.
+                                        </p>
+                                        <ul className="space-y-3">
+                                            <li className="flex items-center gap-2 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5" /> Използване на импрегниран сух материал
+                                            </li>
+                                            <li className="flex items-center gap-2 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5" /> Полагане на 140гр/кв.м дифузно фолио
+                                            </li>
+                                            <li className="flex items-center gap-2 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5" /> Механично фиксиране на крайните елементи
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div>
+                                        <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 flex items-center gap-3">
+                                            <Droplets className="text-[#efc802] w-8 h-8" /> Безкомпромисна Хидроизолация
+                                        </h3>
+                                        <p className="mb-4">
+                                            Влагата е най-големият враг на сградата. Нашата <strong>хидроизолация на покриви</strong> в Пловдив и Варна е проектирана да издържа на екстремни температури от -20°C до +80°C. Използваме модифициран воалит с висока еластичност и UV защита.
+                                        </p>
+                                        <ul className="space-y-3">
+                                            <li className="flex items-center gap-2 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5" /> Двуслойно газопламъчно лепене
+                                            </li>
+                                            <li className="flex items-center gap-2 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5" /> Армирани битумни мембрани (4.5кг+)
+                                            </li>
+                                            <li className="flex items-center gap-2 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5" /> 100% безшевни решения за тераси
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div className="mt-16 p-8 bg-slate-50 rounded-[2.5rem] border border-slate-100">
+                                    <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 text-center">Защо да изберете ИРИС БИЛД за Вашата област?</h3>
+                                    <p className="text-center mb-8">
+                                        Независимо дали се нуждаете от <strong>ремонт на покриви в София</strong>, Благоевград или Русе, ние гарантираме мобилност и експресна реакция. Нашите над 2100 успешно завършени обекта са доказателство за доверието, което клиентите ни гласуват. Предлагаме директни цени от изпълнител, писмена гаранция от 15 години и легитимен договор за всяка услуга.
+                                    </p>
+                                    <div className="flex flex-wrap justify-center gap-10">
+                                        <div className="text-center">
+                                            <div className="text-3xl font-black text-[#efc802] mb-1">15г.</div>
+                                            <div className="text-[10px] font-black uppercase tracking-widest text-slate-400">Гаранция</div>
+                                        </div>
+                                        <div className="text-center">
+                                            <div className="text-3xl font-black text-[#efc802] mb-1">24ч.</div>
+                                            <div className="text-[10px] font-black uppercase tracking-widest text-slate-400">Оглед</div>
+                                        </div>
+                                        <div className="text-center">
+                                            <div className="text-3xl font-black text-[#efc802] mb-1">100%</div>
+                                            <div className="text-[10px] font-black uppercase tracking-widest text-slate-400">Коректност</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             {/* FAQ Section */}
-            <section className="py-20 bg-white">
+            <section className="py-20 bg-slate-50">
                 <div className="container mx-auto px-4 max-w-4xl">
                     <div className="text-center mb-16">
                         <HelpCircle className="w-12 h-12 text-[#efc802] mx-auto mb-6" />
@@ -238,7 +320,7 @@ export default function Home() {
                     </div>
 
                     <Accordion type="single" collapsible className="space-y-4">
-                        <AccordionItem value="item-1" className="border border-slate-100 rounded-3xl px-8 bg-slate-50">
+                        <AccordionItem value="item-1" className="border border-slate-100 rounded-3xl px-8 bg-white">
                             <AccordionTrigger className="text-left font-black uppercase text-xs tracking-widest hover:no-underline py-6">
                                 Каква е цената за ремонт на покрив на кв.м.?
                             </AccordionTrigger>
@@ -247,7 +329,7 @@ export default function Home() {
                             </AccordionContent>
                         </AccordionItem>
 
-                        <AccordionItem value="item-2" className="border border-slate-100 rounded-3xl px-8 bg-slate-50">
+                        <AccordionItem value="item-2" className="border border-slate-100 rounded-3xl px-8 bg-white">
                             <AccordionTrigger className="text-left font-black uppercase text-xs tracking-widest hover:no-underline py-6">
                                 Давате ли писмена гаранция за извършената работа?
                             </AccordionTrigger>
@@ -256,7 +338,7 @@ export default function Home() {
                             </AccordionContent>
                         </AccordionItem>
 
-                        <AccordionItem value="item-3" className="border border-slate-100 rounded-3xl px-8 bg-slate-50">
+                        <AccordionItem value="item-3" className="border border-slate-100 rounded-3xl px-8 bg-white">
                             <AccordionTrigger className="text-left font-black uppercase text-xs tracking-widest hover:no-underline py-6">
                                 Колко време отнема един основен ремонт?
                             </AccordionTrigger>
@@ -265,7 +347,7 @@ export default function Home() {
                             </AccordionContent>
                         </AccordionItem>
 
-                        <AccordionItem value="item-4" className="border border-slate-100 rounded-3xl px-8 bg-slate-50">
+                        <AccordionItem value="item-4" className="border border-slate-100 rounded-3xl px-8 bg-white">
                             <AccordionTrigger className="text-left font-black uppercase text-xs tracking-widest hover:no-underline py-6">
                                 Работите ли в по-малки населени места?
                             </AccordionTrigger>
