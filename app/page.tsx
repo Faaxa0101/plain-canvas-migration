@@ -63,7 +63,7 @@ export default function Home() {
                     <div className="absolute inset-0 bg-black/60 backdrop-blur-[1px]"></div>
                 </div>
                 <div className="container mx-auto px-6 relative z-10 h-full flex flex-col justify-center items-start">
-                    <h1 className="text-4xl font-black text-white uppercase tracking-tighter leading-[0.9] mb-6 drop-shadow-2xl">
+                    <h1 className="text-3xl font-black text-white uppercase tracking-tighter leading-tight mb-6 drop-shadow-2xl">
                         Ремонт на покриви <br />
                         София, Пловдив, <br />
                         <span className="text-[#efc802]">Варна и Бургас</span>
@@ -94,7 +94,7 @@ export default function Home() {
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="max-w-4xl">
                         <span className="inline-block bg-[#efc802] text-black px-4 py-1.5 rounded-lg text-sm font-black uppercase tracking-widest mb-6">Гарантирано Качество 15 години</span>
-                        <h1 className="text-7xl uppercase font-black tracking-tighter leading-[1.05] text-white mb-8">
+                        <h1 className="text-5xl xl:text-6xl uppercase font-black tracking-tighter leading-[1.1] text-white mb-8">
                             Ремонт на покриви София, <br /> Пловдив, Варна, <span className="text-[#efc802]">Бургас</span> - ИРИС БИЛД
                         </h1>
                         <p className="mt-3 mb-12 text-xl font-medium text-slate-300 max-w-2xl">
