@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import type { Metadata } from 'next';
@@ -11,13 +12,17 @@ import {
     ShieldCheck, 
     Phone, 
     ArrowRight,
-    CheckCircle2
+    CheckCircle2,
+    HardHat,
+    Zap,
+    Award,
+    Check
 } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: "Услуги за ремонт на покриви София, Пловдив, Варна, Бургас | ИРИС БИЛД",
-    description: "Професионални комплексни услуги за ремонт на покриви, хидроизолация и изграждане на нови покриви. Пълен списък с услуги за София и цялата страна с 15г. гаранция.",
-    keywords: ["услуги ремонт на покриви", "ремонт на покриви софия", "хидроизолация цени", "изграждане на покриви пловдив"],
+    title: "Услуги за Ремонт на Покриви 2026 - София, Пловдив, Варна, Бургас | ИРИС БИЛД",
+    description: "Вижте пълния списък с професионални услуги за ремонт на покриви, хидроизолация и изграждане на нови покриви. Експертно качество с 15г. гаранция в цяла България.",
+    keywords: ["услуги ремонт на покриви", "ремонт на покриви софия", "хидроизолация цени", "изграждане на покриви пловдив", "тенекеджийски услуги варна", "ремонт на покриви бургас"],
 };
 
 const SERVICES = [
@@ -27,7 +32,7 @@ const SERVICES = [
         icon: Hammer,
         description: "Цялостен ремонт на стари покриви, пренареждане на керемиди, подмяна на греди и почистване на улуци.",
         features: ["Пренареждане на керемиди", "Смяна на скара", "Почистване на кал", "Подмяна на греди"],
-        image: "https://picsum.photos/seed/repair-1/600/400"
+        image: "https://i.ibb.co/gFP32yXN/Gemini-Generated-Image-i1yem2i1yem2i1ye.png"
     },
     {
         slug: "hidroizolacia",
@@ -35,7 +40,7 @@ const SERVICES = [
         icon: Droplets,
         description: "Висококачествена хидроизолация за плоски и скатни покриви с италиански и чешки воалит.",
         features: ["Газопламъчно лепене", "Течна гума", "Изолация на бордове", "Ремонт на тераси"],
-        image: "https://picsum.photos/seed/hydro-1/600/400"
+        image: "https://i.ibb.co/Y4VpWJMY/Gemini-Generated-Image-v693hlv693hlv693.png"
     },
     {
         slug: "novi-pokrivi",
@@ -43,15 +48,15 @@ const SERVICES = [
         icon: Construction,
         description: "Изграждане на изцяло нови покривни конструкции от дърво или метал с най-съвременни материали.",
         features: ["Дървени конструкции", "Метални керемиди", "Дифузно фолио", "Битумни шиндли"],
-        image: "https://picsum.photos/seed/new-1/600/400"
+        image: "https://i.ibb.co/35XdVJFX/Gemini-Generated-Image-k8g4yjk8g4yjk8g4.png"
     },
     {
         slug: "tenekedjiiski-uslugi",
         title: "Тенекеджийски Услуги",
         icon: Wind,
-        description: "Професионално обшиване на комини, капандури, улуци and водосточни тръби.",
+        description: "Професионално обшиване на комини, капандури, улуци и водосточни тръби.",
         features: ["Обшиване на комини", "Монтаж на улуци", "Надулучни поли", "Казанчета"],
-        image: "https://picsum.photos/seed/metal-1/600/400"
+        image: "https://i.ibb.co/ksTQ26zq/image.png"
     },
     {
         slug: "nadstroika-na-tavani",
@@ -59,7 +64,7 @@ const SERVICES = [
         icon: Home,
         description: "Увеличаване на жилищното пространство чрез повдигане на нива и изграждане на тавански стаи.",
         features: ["Повдигане на покрива", "Топлоизолация", "Гипсокартон", "Покривни прозорци"],
-        image: "https://picsum.photos/seed/attic-1/600/400"
+        image: "https://i.ibb.co/XxDmhzrB/Gemini-Generated-Image-9gh9989gh9989gh9.png"
     },
     {
         slug: "avariini-remonti",
@@ -67,7 +72,7 @@ const SERVICES = [
         icon: ShieldCheck,
         description: "Бърза реакция при течове и бури. Отстраняваме проблема до 24 часа.",
         features: ["Спиране на течове", "Спешна инспекция", "Временни покрития", "Експресна оферта"],
-        image: "https://picsum.photos/seed/emergency-1/600/400"
+        image: "https://i.ibb.co/VphR6hPd/Gemini-Generated-Image-hhvprehhvprehhvp.png"
     }
 ];
 
@@ -76,8 +81,7 @@ export default function ServicesPage() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            {/* Page Header - Increased top padding significantly for mobile */}
-            <div className="pt-32 sm:pt-32 pb-16 sm:pb-24 bg-slate-900 relative overflow-hidden">
+            <div className="pt-28 sm:pt-32 pb-16 sm:pb-24 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] sm:text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Нашите Експертизи</span>
@@ -136,7 +140,97 @@ export default function ServicesPage() {
                 </div>
             </section>
 
-            <section className="pb-16 sm:pb-24">
+            {/* MASSIVE SEO SECTION */}
+            <section className="py-24 bg-white border-t border-slate-100">
+                <div className="container mx-auto px-4">
+                    <div className="max-w-5xl mx-auto">
+                        <div className="mb-20">
+                            <h2 className="text-3xl md:text-5xl font-black text-slate-900 uppercase tracking-tighter mb-10 leading-tight border-l-8 border-[#efc802] pl-8">
+                                Експертно Ръководство за <span className="text-[#efc802]">Ремонт на Покриви</span> и Хидроизолация 2026
+                            </h2>
+                            <div className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed space-y-10">
+                                <p className="text-xl font-bold text-slate-900 leading-relaxed">
+                                    ИРИС БИЛД ИНЖЕНЕРИНГ утвърждава стандартите за качество в строителния сектор в България. Нашата мисия е да предоставим на клиентите в <strong>София</strong>, <strong>Пловдив</strong>, <strong>Варна</strong> и <strong>Бургас</strong> не просто ремонт, а инженерингово решение с доживотна стойност. Професионалният <strong>ремонт на покриви</strong> е инвестиция, която пази Вашето имущество от атмосферните влияния.
+                                </p>
+
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
+                                    <div className="bg-slate-50 p-8 rounded-[2.5rem] border border-slate-100">
+                                        <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 flex items-center gap-3">
+                                            <HardHat className="text-[#efc802] w-8 h-8" /> Технически Стандарти
+                                        </h3>
+                                        <p className="mb-6">
+                                            Всеки <strong>ремонт на покриви</strong>, извършен от нашите сертифицирани екипи, включва внедряването на двойна летвена скара и паропропускливи мембрани от ново поколение. Този процес осигурява оптимална вентилация под керемидите, предотвратявайки конденз и гниене на дървената конструкция в райони като <strong>Плевен</strong> и <strong>Самоков</strong>.
+                                        </p>
+                                        <ul className="space-y-4">
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Полагане на 140гр/кв.м дифузно фолио
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Използване на импрегниран сух дървен материал
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Механично укрепване на крайни елементи
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div className="bg-slate-50 p-8 rounded-[2.5rem] border border-slate-100">
+                                        <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 flex items-center gap-3">
+                                            <Droplets className="text-[#efc802] w-8 h-8" /> Интелигентна Хидроизолация
+                                        </h3>
+                                        <p className="mb-6">
+                                            Влагата е най-големият враг на сградата. Нашата <strong>хидроизолация на покриви</strong> е проектирана да издържа на екстремни температури от -20°C до +80°C. Използваме SBS-модифициран воалит с висока еластичност и UV защита, което е идеално за климата в <strong>Хасково</strong>, <strong>Ямбол</strong> и <strong>Стара Загора</strong>.
+                                        </p>
+                                        <ul className="space-y-4">
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Двуслойно газопламъчно лепене
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Армирани битумни мембрани (4.5кг+)
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <Check className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Безшевни решения с течна гума
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl">
+                                    <div className="absolute bottom-0 left-0 w-64 h-64 bg-[#efc802]/5 rounded-full blur-[100px]"></div>
+                                    <h3 className="text-2xl sm:text-3xl font-black text-[#efc802] uppercase tracking-widest mb-8 text-center">Защо да изберете ИРИС БИЛД за Вашата област?</h3>
+                                    <p className="text-slate-300 mb-10 text-center text-lg leading-relaxed">
+                                        Независимо дали се нуждаете от <strong>ремонт на покриви в София</strong>, Сливен или Русе, ние гарантираме мобилност и експресна реакция. Нашите над 2100 успешно завършени обекта са доказателство за доверието, което клиентите ни гласуват. Предлагаме директни цени от изпълнител, писмена гаранция от 15 години и легитимен договор за всяка услуга. Не губете време и пари с несигурни бригади – заложете на професионализма.
+                                    </p>
+                                    <div className="flex flex-wrap justify-center gap-10">
+                                        <div className="text-center">
+                                            <div className="text-3xl font-black text-[#efc802] mb-1">15г.</div>
+                                            <div className="text-[10px] font-black uppercase tracking-widest text-slate-400">Гаранция</div>
+                                        </div>
+                                        <div className="text-center border-x border-white/10 px-10">
+                                            <div className="text-3xl font-black text-[#efc802] mb-1">24ч.</div>
+                                            <div className="text-[10px] font-black uppercase tracking-widest text-slate-400">Оглед</div>
+                                        </div>
+                                        <div className="text-center">
+                                            <div className="text-3xl font-black text-[#efc802] mb-1">100%</div>
+                                            <div className="text-[10px] font-black uppercase tracking-widest text-slate-400">Коректност</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="mt-16 text-slate-600">
+                                    <h4 className="text-2xl font-black text-slate-900 uppercase tracking-tighter mb-6">Професионална Консултация и Оферта</h4>
+                                    <p>
+                                        Вижте нашите актуални <a href="/ceni" className="text-[#efc802] font-black underline">ЦЕНИ</a> за ремонт на покриви и се свържете с нас още днес. Ние обслужваме и по-малки населени места като <strong>Дупница</strong>, <strong>Казанлък</strong> и <strong>Асеновград</strong> с гарантирано качество и същите високи стандарти за работа. Покривът е най-важната част от Вашия дом – доверете го на експертите.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* Final CTA */}
+            <section className="pb-16 sm:pb-24 bg-white">
                 <div className="container mx-auto px-4 text-center">
                     <div className="max-w-5xl mx-auto bg-slate-900 rounded-[2rem] sm:rounded-[3rem] p-8 sm:p-16 md:p-20 text-white shadow-2xl relative overflow-hidden">
                         <div className="absolute bottom-0 right-0 w-64 sm:w-80 h-64 sm:h-80 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/4 translate-y-1/4"></div>
