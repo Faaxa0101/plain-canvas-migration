@@ -132,7 +132,7 @@ export default function RootLayout({
                     "itemOffered": {
                         "@type": "Service",
                         "name": "Хидроизолация на плоски покриви и тераси",
-                        "description": "Полагане на воалит и течна гума за трайна защита от течове."
+                        "description": "Полагане на воалит и течна гума for трайна защита от течове."
                     }
                 },
                 {
