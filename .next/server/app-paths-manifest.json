@@ -1,6 +1,4 @@
 {
   "/page": "app/page.js",
-  "/services/page": "app/services/page.js",
-  "/ceni/page": "app/ceni/page.js",
-  "/galeria/page": "app/galeria/page.js"
+  "/gradove/[slug]/page": "app/gradove/[slug]/page.js"
 }
