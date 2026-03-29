@@ -230,7 +230,7 @@ export default function Home() {
                 </div>
             </section>
 
-            {/* NEW: Massive Technical SEO Section */}
+            {/* Technical SEO Section */}
             <section className="py-24 bg-white">
                 <div className="container mx-auto px-4">
                     <div className="max-w-5xl mx-auto">
