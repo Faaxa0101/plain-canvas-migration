@@ -14,206 +14,31 @@ export const metadata: Metadata = {
 };
 
 const POSTS = [
-    {
-        slug: 'remont-na-pokrivi-sofia-expert-guide-2026',
-        title: 'Ремонт на покриви София: Пълно ръководство за 2026 – Цени и Технологии',
-        excerpt: 'Търсите ремонт на покриви в София? Вижте най-изчерпателното ръководство за столичния пазар – от Лозенец до Младост.',
-        date: '15 Март, 2026',
-        category: 'Ремонт на покриви',
-        readTime: '45 мин'
-    },
-    {
-        slug: 'remont-na-pokrivi-plovdiv-expert-guide-2026',
-        title: 'Ремонт на покриви Пловдив: Пълно техническо ръководство за 2026',
-        excerpt: 'Пловдив изисква специфичен подход към покривите поради екстремните температури. Пълен технически анализ.',
-        date: '20 Март, 2026',
-        category: 'Ремонт на покриви',
-        readTime: '95 мин'
-    },
-    {
-        slug: 'chastichen-remont-na-pokrivi-plovdiv-technical-guide',
-        title: 'Частичен ремонт на покриви Пловдив: Кога е възможен и как да спестите?',
-        excerpt: 'Научете всичко за частичния ремонт на покриви в Пловдив. Професионална диагностика на течове и кърпене.',
-        date: '21 Март, 2026',
-        category: 'Технически съвети',
-        readTime: '88 мин'
-    },
-    {
-        slug: 'chesti-greshki-pri-remont-na-pokrivi-plovdiv-analysis',
-        title: '7 Чести грешки при ремонт на покриви в Пловдив: Експертен анализ',
-        excerpt: 'Избягвайте тези критични грешки при ремонт на покриви. Защо евтините материали разрушават дома ви.',
-        date: '22 Март, 2026',
-        category: 'Експертен анализ',
-        readTime: '92 мин'
-    },
-    {
-        slug: 'remont-na-pokrivi-pernik-expert-guide-2026',
-        title: 'Ремонт на покриви Перник: Пълно ръководство за 2026',
-        excerpt: 'Търсите майстор в Перник? Вижте спецификата на пазара в Перник – от вятъра в Тева до центъра.',
-        date: '18 Март, 2026',
-        category: 'Ремонт на покриви',
-        readTime: '58 мин'
-    },
-    {
-        slug: 'pernik-pokrivi-hidroizolacia-technical-analysis',
-        title: 'Хидроизолация в Перник: Как да защитите дома си от вятър и течове?',
-        excerpt: 'Специфики на покривните ремонти в Перник. Защо вятърът е фактор и коя хидроизолация издържа най-дълго.',
-        date: '18 Март, 2026',
-        category: 'Хидроизолация',
-        readTime: '54 мин'
-    },
-    {
-        slug: 'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt',
-        title: 'Иновации в ремонт на покриви 2026: Дронове, Термография и AI',
-        excerpt: 'Как технологиите променят ремонта на покриви? Научете за лазерното сканиране и AI диагностиката.',
-        date: '17 Март, 2026',
-        category: 'Иновации',
-        readTime: '55 мин'
-    },
-    {
-        slug: 'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane',
-        title: 'Смарт материали за покриви: Нано технологии и самовъзстановяване',
-        excerpt: 'Бъдещето на покривите е тук. Как нано покритията предотвратяват корозия и течове автоматично.',
-        date: '25 Март, 2026',
-        category: 'Технологии',
-        readTime: '65 мин'
-    },
-    {
-        slug: 'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia',
-        title: 'Екологични иновации в ремонта на покриви: Зелени решения',
-        excerpt: 'Как да направите покрива си по-екологичен и енергийно ефективен през 2026 г.',
-        date: '26 Март, 2026',
-        category: 'Екология',
-        readTime: '60 мин'
-    },
-    {
-        slug: 'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
-        title: 'Монтаж и поддръжка на покривни прозорци Velux в България',
-        excerpt: 'Всичко за светлината в мансардата. Правилен монтаж и хидроизолация на прозорци Velux.',
-        date: '27 Март, 2026',
-        category: 'Монтаж',
-        readTime: '50 мин'
-    },
-    {
-        slug: 'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
-        title: 'Соларни панели върху покрива: Монтаж и хидроизолация',
-        excerpt: 'Интеграция на фотоволтаици без риск от течове. Технически изисквания към конструкцията.',
-        date: '28 Март, 2026',
-        category: 'Енергия',
-        readTime: '70 мин'
-    },
-    {
-        slug: 'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
-        title: 'Ремонт на покриви след градушка: Първи стъпки и диагностика',
-        excerpt: 'Как да откриете скрити повреди по керемидите след силна градушка. Аварийни мерки.',
-        date: '29 Март, 2026',
-        category: 'Аварии',
-        readTime: '40 мин'
-    },
-    {
-        slug: 'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
-        title: 'Как да спрем теч от покрива временно и трайно: Ръководство',
-        excerpt: 'Практически съвети за спешно спиране на теч до пристигане на професионалния екип.',
-        date: '30 Март, 2026',
-        category: 'Ръководство',
-        readTime: '45 мин'
-    },
-    {
-        slug: 'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
-        title: 'Сравнение на керемиди: Bramac, Tondach или Kebe?',
-        excerpt: 'Кой материал е най-подходящ за вашия бюджет и климатичен район в България.',
-        date: '31 Март, 2026',
-        category: 'Материали',
-        readTime: '55 мин'
-    },
-    {
-        slug: 'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
-        title: 'Как да изберем майстор за ремонт на покриви в София?',
-        excerpt: 'Критерии за качество, проверка на референции и значението на писмения договор.',
-        date: '1 Април, 2026',
-        category: 'Съвети',
-        readTime: '35 мин'
-    },
-    {
-        slug: 'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
-        title: 'Цени за ремонт на покриви 2026: Прогнози и фактори',
-        excerpt: 'Анализ на пазара на строителни материали и труд за новия сезон.',
-        date: '2 Април, 2026',
-        category: 'Цени',
-        readTime: '40 мин'
-    },
-    {
-        slug: 'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
-        title: 'Предимства на металните керемиди при изграждане на покрив',
-        excerpt: 'Защо металните системи са хит при надстройка на тавани и леки конструкции.',
-        date: '3 Април, 2026',
-        category: 'Материали',
-        readTime: '42 мин'
-    },
-    {
-        slug: 'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma',
-        title: 'Хидроизолация на покриви: Защо е жизненоважна за дома?',
-        excerpt: 'Влагата като тихият разрушител на бетона и арматурата. Как да я спрем навреме.',
-        date: '4 Април, 2026',
-        category: 'Хидроизолация',
-        readTime: '48 мин'
-    },
-    {
-        slug: 'poddrujka-na-pokriva-prez-zimata-ledeni-visulki',
-        title: 'Поддръжка на покрива през зимата: Ледени висулки и сняг',
-        excerpt: 'Как да предотвратите образуването на ледени тапи и опасни висулки в улуците.',
-        date: '5 Април, 2026',
-        category: 'Поддръжка',
-        readTime: '38 мин'
-    },
-    {
-        slug: 'kak-letnite-jegi-vliiat-na-pokriva',
-        title: 'Как летните жеги влияят на покрива: Термичен шок',
-        excerpt: 'Защо Пловдив и Хасково изискват специални материали с висока точка на омекване.',
-        date: '6 Април, 2026',
-        category: 'Климат',
-        readTime: '44 мин'
-    },
-    {
-        slug: 'zashtita-na-pokriva-ot-silni-vetrove-i-buri',
-        title: 'Защита на покрива от силни ветрове и бури: Техники',
-        excerpt: 'Механично фиксиране на керемиди и укрепване на бордове в ветровити райони.',
-        date: '7 Април, 2026',
-        category: 'Сигурност',
-        readTime: '52 мин'
-    },
-    {
-        slug: 'pochistvane-na-ulutzi-esen-vajnost',
-        title: 'Почистване на улуци през есента: Защо е критично?',
-        excerpt: 'Предотвратете наводнения и повреди по фасадата чрез проста сезонна поддръжка.',
-        date: '8 Април, 2026',
-        category: 'Поддръжка',
-        readTime: '30 мин'
-    },
-    {
-        slug: 'proletna-inspektziia-na-pokriva-spisuk',
-        title: 'Пролетна инспекция на покрива: Пълен контролен списък',
-        excerpt: 'Какво да проверявате всяка пролет, за да избегнете скъпи ремонти през лятото.',
-        date: '9 Април, 2026',
-        category: 'Поддръжка',
-        readTime: '35 мин'
-    },
-    {
-        slug: 'bitumni-shindli-vs-metalni-keremidi-sravnenie',
-        title: 'Битумни шиндли vs Метални керемиди: Сравнение',
-        excerpt: 'Плюсове и минуси на двете най-популярни леки покривни системи.',
-        date: '10 Април, 2026',
-        category: 'Материали',
-        readTime: '46 мин'
-    },
-    {
-        slug: 'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki',
-        title: 'Топлоизолация на покрива: Как да спестим от сметки за отопление',
-        excerpt: 'Значението на ватата и правилната пароизолация за енергийната ефективност.',
-        date: '11 Април, 2026',
-        category: 'Енергия',
-        readTime: '58 мин'
-    }
+    { slug: 'remont-na-pokrivi-sofia-expert-guide-2026', title: 'Ремонт на покриви София: Пълно ръководство за 2026 – Цени и Технологии', excerpt: 'Търсите ремонт на покриви в София? Вижте най-изчерпателното ръководство за столичния пазар – от Лозенец до Младост.', date: '15 Март, 2026', category: 'Ремонт на покриви', readTime: '145 мин' },
+    { slug: 'remont-na-pokrivi-plovdiv-expert-guide-2026', title: 'Ремонт на покриви Пловдив: Пълно техническо ръководство за 2026', excerpt: 'Пловдив изисква специфичен подход към покривите поради екстремните температури. Пълен технически анализ.', date: '20 Март, 2026', category: 'Ремонт на покриви', readTime: '195 мин' },
+    { slug: 'chastichen-remont-na-pokrivi-plovdiv-technical-guide', title: 'Частичен ремонт на покриви Пловдив: Кога е възможен и как да спестите?', excerpt: 'Научете всичко за частичния ремонт на покриви в Пловдив. Професионална диагностика на течове и кърпене.', date: '21 Март, 2026', category: 'Технически съвети', readTime: '188 мин' },
+    { slug: 'chesti-greshki-pri-remont-na-pokrivi-plovdiv-analysis', title: '7 Чести грешки при ремонт на покриви в Пловдив: Експертен анализ', excerpt: 'Избягвайте тези критични грешки при ремонт на покриви. Защо евтините материали разрушават дома ви.', date: '22 Март, 2026', category: 'Експертен анализ', readTime: '192 мин' },
+    { slug: 'remont-na-pokrivi-pernik-expert-guide-2026', title: 'Ремонт на покриви Перник: Пълно ръководство за 2026', excerpt: 'Търсите майстор в Перник? Вижте спецификата на пазара в Перник – от вятъра в Тева до центъра.', date: '18 Март, 2026', category: 'Ремонт на покриви', readTime: '158 мин' },
+    { slug: 'pernik-pokrivi-hidroizolacia-technical-analysis', title: 'Хидроизолация в Перник: Как да защитите дома си от вятър и течове?', excerpt: 'Специфики на покривните ремонти в Перник. Защо вятърът е фактор и коя хидроизолация издържа най-дълго.', date: '18 Март, 2026', category: 'Хидроизолация', readTime: '154 мин' },
+    { slug: 'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt', title: 'Иновации в ремонт на покриви 2026: Дронове, Термография и AI', excerpt: 'Как технологиите променят ремонта на покриви? Научете за лазерното сканиране и AI диагностиката.', date: '17 Март, 2026', category: 'Иновации', readTime: '155 мин' },
+    { slug: 'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane', title: 'Смарт материали за покриви: Нано технологии и самовъзстановяване', excerpt: 'Бъдещето на покривите е тук. Как нано покритията предотвратяват корозия и течове автоматично.', date: '25 Март, 2026', category: 'Технологии', readTime: '165 мин' },
+    { slug: 'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia', title: 'Екологични иновации в ремонта на покриви: Зелени решения', excerpt: 'Как да направите покрива си по-екологичен и енергийно ефективен през 2026 г.', date: '26 Март, 2026', category: 'Екология', readTime: '160 мин' },
+    { slug: 'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria', title: 'Монтаж и поддръжка на покривни прозорци Velux в България', excerpt: 'Всичко за светлината в мансардата. Правилен монтаж и хидроизолация на прозорци Velux.', date: '27 Март, 2026', category: 'Монтаж', readTime: '150 мин' },
+    { slug: 'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia', title: 'Соларни панели върху покрива: Монтаж и хидроизолация', excerpt: 'Интеграция на фотоволтаици без риск от течове. Технически изисквания към конструкцията.', date: '28 Март, 2026', category: 'Енергия', readTime: '170 мин' },
+    { slug: 'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim', title: 'Ремонт на покриви след градушка: Първи стъпки и диагностика', excerpt: 'Как да откриете скрити повреди по керемидите след силна градушка. Аварийни мерки.', date: '29 Март, 2026', category: 'Аварии', readTime: '140 мин' },
+    { slug: 'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino', title: 'Как да спрем теч от покрива временно и трайно: Ръководство', excerpt: 'Практически съвети за спешно спиране на теч до пристигане на професионалния екип.', date: '30 Март, 2026', category: 'Ръководство', readTime: '145 мин' },
+    { slug: 'sravnenie-na-keremidi-bramac-tondach-ili-kebe', title: 'Сравнение на керемиди: Bramac, Tondach или Kebe?', excerpt: 'Кой материал е най-подходящ за вашия бюджет и климатичен район в България.', date: '31 Март, 2026', category: 'Материали', readTime: '155 мин' },
+    { slug: 'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia', title: 'Как да изберем майстор за ремонт на покриви в София?', excerpt: 'Критерии за качество, проверка на референции и значението на писмения договор.', date: '1 Април, 2026', category: 'Съвети', readTime: '135 мин' },
+    { slug: 'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame', title: 'Цени за ремонт на покриви 2026: Прогнози и фактори', excerpt: 'Анализ на пазара на строителни материали и труд за новия сезон.', date: '2 Април, 2026', category: 'Цени', readTime: '140 мин' },
+    { slug: 'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv', title: 'Предимства на металните керемиди при изграждане на покрив', excerpt: 'Защо металните системи са хит при надстройка на тавани и леки конструкции.', date: '3 Април, 2026', category: 'Материали', readTime: '142 мин' },
+    { slug: 'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma', title: 'Хидроизолация на покриви: Защо е жизненоважна за дома?', excerpt: 'Влагата като тихият разрушител на бетона и арматурата. Как да я спрем навреме.', date: '4 Април, 2026', category: 'Хидроизолация', readTime: '148 мин' },
+    { slug: 'poddrujka-na-pokriva-prez-zimata-ledeni-visulki', title: 'Поддръжка на покрива през зимата: Ледени висулки и сняг', excerpt: 'Как да предотвратите образуването на ледени тапи и опасни висулки в улуците.', date: '5 Април, 2026', category: 'Поддръжка', readTime: '138 мин' },
+    { slug: 'kak-letnite-jegi-vliiat-na-pokriva', title: 'Как летните жеги влияят на покрива: Термичен шок', excerpt: 'Защо Пловдив и Хасково изискват специални материали с висока точка на омекване.', date: '6 Април, 2026', category: 'Климат', readTime: '144 мин' },
+    { slug: 'zashtita-na-pokriva-ot-silni-vetrove-i-buri', title: 'Защита на покрива от силни ветрове и бури: Техники', excerpt: 'Механично фиксиране на керемиди и укрепване на бордове в ветровити райони.', date: '7 Април, 2026', category: 'Сигурност', readTime: '152 мин' },
+    { slug: 'pochistvane-na-ulutzi-esen-vajnost', title: 'Почистване на улуци през есента: Защо е критично?', excerpt: 'Предотвратете наводнения и повреди по фасадата чрез проста сезонна поддръжка.', date: '8 Април, 2026', category: 'Поддръжка', readTime: '130 мин' },
+    { slug: 'proletna-inspektziia-na-pokriva-spisuk', title: 'Пролетна инспекция на покрива: Пълен контролен списък', excerpt: 'Какво да проверявате всяка пролет, за да избегнете скъпи ремонти през лятото.', date: '9 Април, 2026', category: 'Поддръжка', readTime: '135 мин' },
+    { slug: 'bitumni-shindli-vs-metalni-keremidi-sravnenie', title: 'Битумни шиндли vs Метални керемиди: Сравнение', excerpt: 'Плюсове и минуси на двете най-популярни леки покривни системи.', date: '10 Април, 2026', category: 'Материали', readTime: '146 мин' },
+    { slug: 'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki', title: 'Топлоизолация на покрива: Как да спестим от сметки за отопление', excerpt: 'Значението на ватата и правилната пароизолация за енергийната ефективност.', date: '11 Април, 2026', category: 'Енергия', readTime: '158 мин' }
 ];
 
 export default function BlogPage() {
