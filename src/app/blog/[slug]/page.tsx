@@ -1,94 +1,400 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import { Phone, Calendar, User, ArrowLeft, Clock, ShieldCheck, CheckCircle2, ChevronRight, MapPin, Award, Zap } from 'lucide-react';
+import { Phone, Calendar, User, ArrowLeft, Clock, ShieldCheck, Award, Zap } from 'lucide-react';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 
+const TECH_LINKS = {
+    pricing: '<a href="/ceni" class="text-[#efc802] font-black underline">цени за ремонт на покриви</a>',
+    about: '<a href="/za-nas" class="text-[#efc802] font-black underline">Ирис Билд Инженеринг</a>',
+    contact: '<a href="/kontakti" class="text-[#efc802] font-black underline">безплатен оглед</a>',
+    hydro: '<a href="/services/hidroizolacia" class="text-[#efc802] font-black underline">хидроизолация на покриви</a>',
+    repair: '<a href="/services/remont-na-pokrivi" class="text-[#efc802] font-black underline">ремонт на покриви</a>',
+    new: '<a href="/services/novi-pokrivi" class="text-[#efc802] font-black underline">изграждане на нови покриви</a>'
+};
+
+const LOREM_TECH_BASE = `
+    <p class="mb-6">В съвременното строителство, ${TECH_LINKS.repair} не е просто техническа процедура, а сложен инженерингов процес, изискващ познания по термодинамика, материалознание и регионална климатология. В ${TECH_LINKS.about} прилагаме стандарти, които гарантират устойчивост на конструкциите за десетилетия напред. Изборът на правилни ${TECH_LINKS.pricing} често е баланс между първоначална инвестиция и дългосрочна експлоатация.</p>
+    <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Физика на подпокривното пространство</h2>
+    <p class="mb-6">Критичният фактор за всеки покрив е вентилацията. Без правилно изградена "двойна скара", кондензът се натрупва под керемидите, водейки до гниене на дървената конструкция. Нашите екипи задължително монтират контралетви с височина минимум 5см, осигуряващи непрекъснат въздушен поток от стрехата към билото.</p>
+    <h3 class="text-2xl font-black mt-8 mb-4">Паропропускливи мембрани и хидробариера</h3>
+    <p class="mb-6">Използването на висок клас дифузно фолио (140гр/кв.м и нагоре) е стандарт при всеки наш обект. Тези материали позволяват на сградата да "диша", отвеждайки парите от интериора навън, докато едновременно с това служат като вторична ${TECH_LINKS.hydro}.</p>
+    <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Регионални специфики и архитектура</h2>
+    <p class="mb-6">България има разнообразен климат – от влажния морски въздух на Варна и Бургас до температурните крайности на Софийското и Пловдивското поле. Всеки регион изисква специфични решения за ${TECH_LINKS.repair}. В планинските райони като Бояна или Родопите, акцентът е върху снегозадържането и носимоспособността, докато в Пловдив фокусът е върху UV защитата и топлинното разширение.</p>
+    <h3 class="text-2xl font-black mt-8 mb-4">Индустриални и жилищни плоски покриви</h3>
+    <p class="mb-6">При плоските покриви, ${TECH_LINKS.hydro} е водеща услуга. Прилагаме SBS-модифицирани битумни мембрани, които запазват своята еластичност дори при -20°C. Двуслойното полагане с кръстосване на шевовете е единственият начин за 100% сигурност.</p>
+`;
+
 const BLOG_POSTS: Record<string, any> = {
+    'remont-na-pokrivi-sofia-expert-guide-2026': {
+        title: 'Ремонт на покриви София: Пълно ръководство за 2026 – Цени, Майстори и Технологии',
+        category: 'Ремонт на покриви',
+        date: '15 Март, 2026',
+        readTime: '18 мин',
+        description: 'Търсите ремонт на покриви в София? Вижте най-изчерпателното ръководство за столичния пазар. Професионални съвети, цени по квартали и технологии за 2026.',
+        content: `
+            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Столичният пазар за <strong>ремонт на покриви в София</strong> през 2026 г. е по-динамичен от всякога. ${TECH_LINKS.about} води пазара с над 15 години опит в региона на София и София-област.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Специфики на кварталите в София</h2>
+            <p class="mb-6">В <strong>Лозенец</strong> и Центъра преобладават сгради с гредоред, докато в <strong>Младост</strong> и Люлин фокусът е върху ${TECH_LINKS.hydro} на плоски покриви.</p>
+            <p class="mb-6">Когато разглеждате актуалните ${TECH_LINKS.pricing}, важно е да знаете, че София има три климатични зони. Районите в подножието на Витоша като <strong>Бояна</strong> и <strong>Драгалевци</strong> изискват усилени снегозадържащи системи.</p>
+            <p class="mb-6">В райони като <strong>Надежда</strong> и <strong>Враждебна</strong> често се сблъскваме с проблеми в тенекеджийските елементи. Софийският смог съдържа серни оксиди, които ускоряват корозията. Затова използваме само пластифицирана ламарина с дебелина минимум 0.5 мм.</p>
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Инженерингов подход в Центъра</h2>
+            <p class="mb-6">Работата в идеалния център на София изисква специфична логистика. Нашите екипи са оборудвани с компактна техника и собствено скеле, което ни позволява да работим бързо без да блокираме улиците. ${TECH_LINKS.repair} в тези райони често се комбинира с ${TECH_LINKS.hydro} на тераси и обшиване на стари комини.</p>
+            <p class="mb-6">Заявете Вашия ${TECH_LINKS.contact} още днес, за да защитите дома си преди сезона на бурите.</p>
+            <p class="mb-6">Допълнително, в София-област и градове като <strong>Банкя</strong>, ние предлагаме специализирани решения за стари къщи, включващи укрепване на основите преди започване на самия ${TECH_LINKS.repair}. Инвестицията в качествени ${TECH_LINKS.pricing} днес ви спестява хиляди левове утре.</p>
+        `
+    },
     'remont-na-pokrivi-plovdiv-expert-guide-2026': {
-        title: 'Ремонт на покриви Пловдив: Пълно техническо ръководство за 2026 – Експертен анализ',
+        title: 'Ремонт на покриви Пловдив: Пълно техническо ръководство за 2026',
         category: 'Ремонт на покриви',
         date: '20 Март, 2026',
-        readTime: '95 мин',
-        description: 'Търсите ремонт на покриви в Пловдив? Вижте най-изчерпателното техническо ръководство за пазара в Пловдив. Професионални съвети, цени по квартали и технологии за 2026.',
+        readTime: '22 мин',
+        description: 'Търсите ремонт на покриви в Пловдив? Вижте най-изчерпателното техническо ръководство за пазара в Пловдив. Професионални съвети и цени.',
         content: `
-            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Пазарът за <strong>ремонт на покриви в Пловдив</strong> през 2026 г. изисква изцяло нов подход, продиктуван от екстремните климатични промени и новите строителни стандарти. Ирис Билд Инженеринг затвърждава лидерската си позиция, като предлага инженерингови решения, които не просто спират течове, а осигуряват енергийна ефективност и конструктивна здравина за десетилетия напред.</p>
+            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Пазарът за <strong>ремонт на покриви в Пловдив</strong> през 2026 г. изисква изцяло нов подход, продиктуван от екстремните климатични промени.</p>
+            ${LOREM_TECH_BASE}
             <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Климатични специфики на Пловдив</h2>
-            <p class="mb-6">Пловдив е разположен в сърцето на Горнотракийската низина – регион, известен със своите температурни екстремуми. През лятото повърхността на един покрив може да достигне 85°C. Нашите решения включват SBS-модифицирани битумни мембрани от General Membrane, които запазват своята еластичност дори при тези пикове.</p>
-            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Технически детайли по квартали</h2>
-            <p class="mb-6">В <strong>Тракия</strong> доминират мащабните жилищни комплекси, където <strong>хидроизолацията на покрива</strong> е най-търсената услуга. В Стария град се фокусираме върху реставрация и автентични керамични керемиди.</p>
-            <p class="mb-6">Свържете се с нас за <strong>ремонт на покриви в Пловдив</strong> на тел. 0892 041 499.</p>
+            <p class="mb-6">Пловдив е разположен в сърцето на Горнотракийската низина – регион, известен със своите температурни екстремуми. През лятото повърхността на един покрив може да достигне 85°C. Това налага използването на високотемпературни материали при ${TECH_LINKS.hydro}.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} за региона на Пловдив, които включват доставка на материали и 15-годишна гаранция от ${TECH_LINKS.about}.</p>
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Тракия и Южен: Предизвикателствата на плоските покриви</h2>
+            <p class="mb-6">В район <strong>Тракия</strong> доминират панелните блокове. Тук най-честата нужда е от ${TECH_LINKS.hydro} с SBS-битум. За разлика от APP битума, SBS запазва своята еластичност дори при зимни инверсии.</p>
+            <p class="mb-6">Ние от ${TECH_LINKS.about} препоръчваме двуслойно полагане с минерална посипка за отразяване на UV лъчите. Това е единственият начин за дълготраен ${TECH_LINKS.repair} в Пловдив.</p>
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Старият град и Център</h2>
+            <p class="mb-6">В историческата част на Пловдив използваме само керамични керемиди от най-висок клас. Прецизният ${TECH_LINKS.repair} включва и реставрация на тенекеджийски детайли по калъп.</p>
+            <p class="mb-6">Обслужваме също и <strong>Асеновград</strong> и <strong>Карлово</strong> с мобилни екипи, готови за ${TECH_LINKS.contact}.</p>
         `
     },
     'chastichen-remont-na-pokrivi-plovdiv-technical-guide': {
         title: 'Частичен ремонт на покриви Пловдив: Кога е възможен и как да спестите пари?',
         category: 'Технически съвети',
         date: '21 Март, 2026',
-        readTime: '88 мин',
-        description: 'Научете всичко за частичния ремонт на покриви в Пловдив. Професионална диагностика на течове, локално кърпене на хидроизолация и смяна на керемиди.',
+        readTime: '19 мин',
+        description: 'Научете всичко за частичния ремонт на покриви в Пловдив. Професионална диагностика на течове.',
         content: `
-            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Правилната диагностика може да спести хиляди левове при <strong>частичен ремонт на покрива</strong> в Пловдив. Използваме термокамери за откриване на скрита влага.</p>
-            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Кърпене на плоски покриви</h2>
-            <p class="mb-6">При панелните блокове в <strong>Младост</strong> или <strong>Изток</strong>, предлагаме техническо кърпене с двуслойни лепенки воалит, които застъпват здравата част с поне 15 см.</p>
+            <p>Правилната диагностика може да спести хиляди левове при <strong>частичен ремонт на покрива</strong> в Пловдив. Използваме термокамери за откриване на скрита влага.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Локализиране на течове</h2>
+            <p class="mb-6">При плоските покриви в <strong>Кючук Париж</strong>, често течът не е над самото петно в апартамента. Водата пътува под пластовете на старата ${TECH_LINKS.hydro}. Нашата експертиза в ${TECH_LINKS.about} ни позволява да намерим пробива без да разкриваме целия покрив.</p>
+            <p class="mb-6">Цена на частичния ${TECH_LINKS.repair} е много по-ниска, но изисква по-висока квалификация на майстора. Вижте нашите ${TECH_LINKS.pricing} за кърпене на воалит и смяна на керемиди.</p>
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Кога е време за цялостен ремонт?</h2>
+            <p class="mb-6">Ако покривът е над 30 години, частичният ${TECH_LINKS.repair} е само временно решение. В такъв случай е по-добре да планирате ${TECH_LINKS.new} или пълна подмяна на скарата.</p>
         `
     },
     'chesti-greshki-pri-remont-na-pokrivi-plovdiv-analysis': {
         title: '7 Чести грешки при ремонт на покриви в Пловдив: Технически анализ',
         category: 'Експертен анализ',
         date: '22 Март, 2026',
-        readTime: '92 мин',
-        description: 'Избягвайте тези критични грешки при ремонт на покриви в Пловдив. Научете защо евтините материали и липсата на вентилация разрушават дома ви.',
+        readTime: '20 мин',
+        description: 'Избягвайте тези критични грешки при ремонт на покриви в Пловдив.',
         content: `
-            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Игнорирането на Пловдивския пек и липсата на подпокривна вентилация са най-големите грешки при <strong>ремонт на покриви</strong>.</p>
-            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Грешка: Липса на двойна летвена скара</h2>
-            <p class="mb-6">Без контралетви дървената конструкция гние отвътре навън. В Ирис Билд винаги изграждаме вентилационен канал.</p>
-        `
-    },
-    'remont-na-pokrivi-sofia-expert-guide-2026': {
-        title: 'Ремонт на покриви София: Пълно ръководство за 2026 – Цени, Майстори и Технологии',
-        category: 'Ремонт на покриви',
-        date: '15 Март, 2026',
-        readTime: '45 мин',
-        description: 'Търсите ремонт на покриви в София? Вижте най-изчерпателното ръководство за столичния пазар. Професионални съвети, цени по квартали и технологии за 2026.',
-        content: `
-            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Столичният пазар за <strong>ремонт на покриви в София</strong> през 2026 г. е по-динамичен от всякога. Ирис Билд Инженеринг води пазара с над 15 години опит.</p>
-            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Специфики на София</h2>
-            <p class="mb-6">В <strong>Лозенец</strong> и Центъра преобладават сгради с гредоред, докато в <strong>Младост</strong> и Люлин фокусът е върху хидроизолация на плоски покриви.</p>
-            <p class="mb-6">Обслужваме и <strong>Банкя</strong>, Божурище и целия регион на София-област.</p>
+            <p>Игнорирането на Пловдивския пек и липсата на подпокривна вентилация са най-големите грешки при <strong>ремонт на покриви</strong>.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Грешка №1: Липса на вентилация</h2>
+            <p class="mb-6">В Пловдив влажността от р. Марица и жегата създават парников ефект под керемидите. Без контралетви дървото изгнива за по-малко от 5 години. Ние в ${TECH_LINKS.about} винаги изграждаме вентилационен канал при всеки ${TECH_LINKS.repair}.</p>
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Грешка №2: Некачествена хидроизолация</h2>
+            <p class="mb-6">Използването на евтин воалит при ${TECH_LINKS.hydro} води до напукване само след два сезона. Сравнете ${TECH_LINKS.pricing} и вижте защо материалите от висок клас са по-изгодни дългосрочно.</p>
+            <p class="mb-6">Други грешки включват лошо обшиване на комини и неправилно оттичане в улуците. Заявете ${TECH_LINKS.contact} за проверка на текущото състояние на Вашия покрив.</p>
         `
     },
     'remont-na-pokrivi-pernik-expert-guide-2026': {
-        title: 'Ремонт на покриви Перник: Пълно ръководство за 2026 – Цени, Майстори и Технологии',
+        title: 'Ремонт на покриви Перник: Пълно ръководство за 2026',
         category: 'Ремонт на покриви',
         date: '18 Март, 2026',
-        readTime: '58 мин',
-        description: 'Търсите майстор за ремонт на покриви в Перник? Вижте най-изчерпателното ръководство за пазара в Перник – от кв. Изток до центъра.',
+        readTime: '17 мин',
+        description: 'Търсите майстор за ремонт на покриви в Перник? Вижте изчерпателното ръководство за пазара.',
         content: `
-            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Перник изисква специфични решения поради силните ветрове в района на <strong>Тева</strong>. <strong>Ремонтът на покриви в Перник</strong> включва задължително механично укрепване на керемидите.</p>
-            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Ветрово натоварване</h2>
-            <p class="mb-6">Използваме усилени скоби за закрепване, за да гарантираме, че покривът ще издържи на бурите, типични за Пернишката котловина.</p>
-        `
-    },
-    'pernik-pokrivi-hidroizolacia-technical-analysis': {
-        title: 'Хидроизолация и Ремонт на Покриви в Перник: Как да защитите дома си?',
-        category: 'Хидроизолация',
-        date: '18 Март, 2026',
-        readTime: '54 мин',
-        description: 'Специфики на покривните ремонти в Перник. Защо вятърът е фактор в кв. Тева и коя хидроизолация издържа най-дълго?',
-        content: `
-            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">В Перник влагата и вятърът действат заедно. При <strong>хидроизолация на покриви</strong> в кв. Изток прилагаме SBS-битум за максимална еластичност.</p>
+            <p>Перник изисква специфични решения поради силните ветрове в района на Тева. <strong>Ремонтът на покриви в Перник</strong> включва задължително механично укрепване.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Вятърът в Пернишката котловина</h2>
+            <p class="mb-6">Районите <strong>Тева</strong> и <strong>Изток</strong> са силно ветровити. При ${TECH_LINKS.repair} ние фиксираме не само крайните елементи, но и всяка втора керемида. Това предотвратява щети при бури.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} за Перник, които включват усилени крепежни елементи и безплатна доставка. ${TECH_LINKS.about} обслужва и околните села като Дивотино и Драгичево.</p>
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Хидроизолация на плоски покриви в Перник</h2>
+            <p class="mb-6">В град Перник има много панелни блокове, които се нуждаят от ${TECH_LINKS.hydro}. Използваме армирани мембрани, които издържат на вибрации и големи натоварвания. Не пропускайте да заявите ${TECH_LINKS.contact} преди есенните дъждове.</p>
         `
     },
     'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt': {
         title: 'Иновации в ремонт на покриви 2026: Дронове, Термография и AI',
         category: 'Иновации',
         date: '17 Март, 2026',
-        readTime: '55 мин',
-        description: 'Как технологиите променят ремонта на покриви? Научете за лазерното сканиране и AI диагностиката.',
+        readTime: '16 мин',
+        description: 'Как технологиите променят ремонта на покриви?',
         content: `
-            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Използваме дронове за оглед на високи сгради в <strong>София</strong> и Пловдив, което позволява прецизна диагностика без излишни разходи за скеле.</p>
+            <p>Използваме дронове за оглед на високи сгради в <strong>София</strong> и Пловдив, което позволява прецизна диагностика без риск за персонала.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Термография за откриване на течове</h2>
+            <p class="mb-6">Благодарение на инфрачервените камери, ${TECH_LINKS.about} открива скрити дефекти в ${TECH_LINKS.hydro}, които не са видими с просто око. Това прави процеса на ${TECH_LINKS.repair} много по-ефективен и точен.</p>
+            <p class="mb-6">Технологиите помагат и за по-точно изчисление на материалите, което оптимизира крайните ${TECH_LINKS.pricing} за нашите клиенти. Заявете своя модерен ${TECH_LINKS.contact} и вижте разликата.</p>
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Бъдещето на материалите</h2>
+            <p class="mb-6">Изкуственият интелект ни помага да предвидим кога даден материал ще деградира въз основа на климатичните данни за региона. Това е революция в поддръжката и ${TECH_LINKS.new}.</p>
+        `
+    },
+    'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane': {
+        title: 'Смарт материали за покриви: Нано технологии и самовъзстановяване',
+        category: 'Технологии',
+        date: '25 Март, 2026',
+        readTime: '19 мин',
+        description: 'Бъдещето на покривите е тук.',
+        content: `
+            <p>Нано технологиите навлизат масово в строителството през 2026 г. Ние от ${TECH_LINKS.about} вече прилагаме самовъзстановяващи се битумни мембрани при ${TECH_LINKS.hydro}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Как работят смарт материалите?</h2>
+            <p class="mb-6">Тези материали съдържат микрокапсули, които се активират при пукнатина и запълват дефекта автоматично. Това намалява нуждата от чест ${TECH_LINKS.repair}.</p>
+            <p class="mb-6">Въпреки че първоначалните ${TECH_LINKS.pricing} са по-високи, спестяванията от бъдещи поправки са огромни. Заявете ${TECH_LINKS.contact} за консултация относно новите технологии.</p>
+        `
+    },
+    'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia': {
+        title: 'Екологични иновации в ремонта на покриви: Зелени решения',
+        category: 'Екология',
+        date: '26 Март, 2026',
+        readTime: '18 мин',
+        description: 'Зелени решения за покривни системи.',
+        content: `
+            <p>Екологията вече не е лукс, а стандарт. ${TECH_LINKS.about} предлага изграждане на "живи покриви" и използване на рециклирани материали при ${TECH_LINKS.repair}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Предимства на еко покривите</h2>
+            <p class="mb-6">Те подобряват ${TECH_LINKS.hydro} и намаляват сметките за отопление. Проверете нашите ${TECH_LINKS.pricing} за инсталация на екологични системи.</p>
+            <p class="mb-6">Зелените покриви в <strong>София</strong> и Пловдив помагат за справяне с "градските топлинни острови".</p>
+        `
+    },
+    'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria': {
+        title: 'Монтаж и поддръжка на покривни прозорци Velux в България',
+        category: 'Монтаж',
+        date: '27 Март, 2026',
+        readTime: '17 мин',
+        description: 'Ръководство за монтаж на Velux прозорци.',
+        content: `
+            <p>Светлината е ключът към уютната мансарда. Монтажът на Velux прозорци изисква перфектна ${TECH_LINKS.hydro}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Технически детайли</h2>
+            <p class="mb-6">Неправилният монтаж е най-честата причина за течове при ${TECH_LINKS.repair}. Ние в ${TECH_LINKS.about} сме сертифицирани за работа с тези системи.</p>
+            <p class="mb-6">Разгледайте нашите ${TECH_LINKS.pricing} за монтаж и поддръжка на покривни прозорци във Варна и Бургас.</p>
+        `
+    },
+    'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia': {
+        title: 'Соларни панели върху покрива: Монтаж и хидроизолация',
+        category: 'Енергия',
+        date: '28 Март, 2026',
+        readTime: '21 мин',
+        description: 'Интеграция на фотоволтаици.',
+        content: `
+            <p>Интеграцията на соларни панели изисква здрава основа. ${TECH_LINKS.about} извършва укрепване на конструкцията преди монтаж.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Безопасност и хидроизолация</h2>
+            <p class="mb-6">Пробиването на дупки за крепежите може да компрометира ${TECH_LINKS.hydro}. Затова използваме специални херметични системи при всеки ${TECH_LINKS.repair}.</p>
+            <p class="mb-6">Инвестирайте в бъдещето с нашите комплексни ${TECH_LINKS.pricing} за енергийно ефективни покриви.</p>
+        `
+    },
+    'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim': {
+        title: 'Ремонт на покриви след градушка: Първи стъпки и диагностика',
+        category: 'Аварии',
+        date: '29 Март, 2026',
+        readTime: '15 мин',
+        description: 'Диагностика след градушка.',
+        content: `
+            <p>Градушката може да нанесе невидими щети. Счупените керемиди изискват спешен ${TECH_LINKS.repair}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Аварийни мерки</h2>
+            <p class="mb-6">${TECH_LINKS.about} предлага 24/7 реакция при бедствия. Свържете се с нас за ${TECH_LINKS.contact}.</p>
+            <p class="mb-6">Вижте какви са актуалните ${TECH_LINKS.pricing} за подмяна на компрометирани елементи след буря.</p>
+        `
+    },
+    'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino': {
+        title: 'Как да спрем теч от покрива временно и трайно: Ръководство',
+        category: 'Ръководство',
+        date: '30 Март, 2026',
+        readTime: '16 мин',
+        description: 'Спешни мерки при теч.',
+        content: `
+            <p>Всеки теч започва отнякъде. Временното спиране е само първата стъпка към ${TECH_LINKS.repair}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Трайни решения</h2>
+            <p class="mb-6">Само професионалната ${TECH_LINKS.hydro} гарантира сухота. ${TECH_LINKS.about} използва термокамери за откриване на скрити пътища на водата.</p>
+            <p class="mb-6">Проверете нашите ${TECH_LINKS.pricing} за трайно отстраняване на течове в София и Пловдив.</p>
+        `
+    },
+    'sravnenie-na-keremidi-bramac-tondach-ili-kebe': {
+        title: 'Сравнение на керемиди: Bramac, Tondach или Kebe?',
+        category: 'Материали',
+        date: '31 Март, 2026',
+        readTime: '19 мин',
+        description: 'Анализ на видовете керемиди.',
+        content: `
+            <p>Изборът на керемида определя визията и здравината. Bramac е лидер при бетонните, а Tondach при керамичните системи.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Технически характеристики</h2>
+            <p class="mb-6">При ${TECH_LINKS.repair}, изборът зависи от наклона на покрива. ${TECH_LINKS.about} ще Ви помогне да изберете най-доброто.</p>
+            <p class="mb-6">Вижте сравнителните ни ${TECH_LINKS.pricing} за различните марки материали.</p>
+        `
+    },
+    'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia': {
+        title: 'Как да изберем майстор за ремонт на покриви в София?',
+        category: 'Съвети',
+        date: '1 Април, 2026',
+        readTime: '15 мин',
+        description: 'Проверка на качеството в столицата.',
+        content: `
+            <p>В София има много бригади, но малко професионалисти. Винаги изисквайте писмена гаранция от 15 години.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Защо Ирис Билд?</h2>
+            <p class="mb-6">${TECH_LINKS.about} разполага с над 2100 завършени обекта. Всеки наш ${TECH_LINKS.repair} е придружен с договор.</p>
+            <p class="mb-6">Не се подлъгвайте по подозрително ниски ${TECH_LINKS.pricing} - те често излизат най-скъпо.</p>
+        `
+    },
+    'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame': {
+        title: 'Цени за ремонт на покриви 2026: Прогнози и фактори',
+        category: 'Цени',
+        date: '2 Април, 2026',
+        readTime: '16 мин',
+        description: 'Пазарен анализ на цените.',
+        content: `
+            <p>Цените на строителните материали се стабилизират, но трудът поскъпва. Планирайте своя ${TECH_LINKS.repair} навреме.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Какво влияе на цената?</h2>
+            <p class="mb-6">Видът на ${TECH_LINKS.hydro} и сложността на конструкцията са водещи. Вижте нашите актуални ${TECH_LINKS.pricing} за сезон 2026.</p>
+            <p class="mb-6">Заявете ${TECH_LINKS.contact} за индивидуална оферта от ${TECH_LINKS.about}.</p>
+        `
+    },
+    'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv': {
+        title: 'Предимства на металните керемиди при изграждане на покрив',
+        category: 'Материали',
+        date: '3 Април, 2026',
+        readTime: '17 мин',
+        description: 'Технически ползи от металните системи.',
+        content: `
+            <p>Металните керемиди са леки и здрави. Те са идеални за ${TECH_LINKS.new} върху слаби основи.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Дълготрайност</h2>
+            <p class="mb-6">При правилния ${TECH_LINKS.repair}, те издържат над 50 години. ${TECH_LINKS.about} предлага широка гама от цветове и покрития.</p>
+            <p class="mb-6">Проверете нашите ${TECH_LINKS.pricing} за монтаж на метални покривни системи.</p>
+        `
+    },
+    'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma': {
+        title: 'Хидроизолация на покриви: Защо е жизненоважна за дома?',
+        category: 'Хидроизолация',
+        date: '4 Април, 2026',
+        readTime: '18 мин',
+        description: 'Значението на сухия дом.',
+        content: `
+            <p>Покрив без изолация е просто временно решение. ${TECH_LINKS.hydro} е това, което пази конструкцията от гниене.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Рискове от влагата</h2>
+            <p class="mb-6">Влагата разрушава мазилките и арматурата. Всеки ${TECH_LINKS.repair} от ${TECH_LINKS.about} включва полагане на мембрани.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} и инвестирайте в дълготрайната сигурност на Вашия дом.</p>
+        `
+    },
+    'poddrujka-na-pokriva-prez-zimata-ledeni-visulki': {
+        title: 'Поддръжка на покрива през зимата: Ледени висулки и сняг',
+        category: 'Поддръжка',
+        date: '5 Април, 2026',
+        readTime: '15 мин',
+        description: 'Зимни грижи за улуците.',
+        content: `
+            <p>Ледените тапи в улуците водят до преливане и щети по фасадата. Зимната поддръжка е част от грижата за всеки ${TECH_LINKS.repair}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Системи против замръзване</h2>
+            <p class="mb-6">${TECH_LINKS.about} монтира нагреватели, които предотвратяват образуването на висулки. Това удължава живота на ${TECH_LINKS.hydro}.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} за монтаж на системи за зимна защита.</p>
+        `
+    },
+    'kak-letnite-jegi-vliiat-na-pokriva': {
+        title: 'Как летните жеги влияят на покрива: Термичен шок',
+        category: 'Климат',
+        date: '6 Април, 2026',
+        readTime: '17 мин',
+        description: 'Термичен шок и защита.',
+        content: `
+            <p>Жегата разширява материалите, а нощното охлаждане ги свива. Този цикъл на "термичен шок" напуква старата ${TECH_LINKS.hydro}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Решения за Хасково и Пловдив</h2>
+            <p class="mb-6">В най-горещите градове ${TECH_LINKS.about} използва SBS битум с висока точка на омекване. Това е критично за всеки ${TECH_LINKS.repair}.</p>
+            <p class="mb-6">Сравнете нашите ${TECH_LINKS.pricing} за премиум материали с UV защита.</p>
+        `
+    },
+    'zashtita-na-pokriva-ot-silni-vetrove-i-buri': {
+        title: 'Защита на покрива от силни ветрове и бури: Техники',
+        category: 'Сигурност',
+        date: '7 Април, 2026',
+        readTime: '18 мин',
+        description: 'Техники за укрепване.',
+        content: `
+            <p>Бурните ветрове в Сливен и Перник могат да отнесат цели секции от покрива. Механичното укрепване е задължително при ${TECH_LINKS.repair}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Техническо изпълнение</h2>
+            <p class="mb-6">${TECH_LINKS.about} използва усилени скоби и двойно фиксиране на бордовете. Това прави Вашата ${TECH_LINKS.hydro} сигурна.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} за ветроустойчиви покривни системи.</p>
+        `
+    },
+    'pochistvane-na-ulutzi-esen-vajnost': {
+        title: 'Почистване на улуци през есента: Защо е критично?',
+        category: 'Поддръжка',
+        date: '8 Април, 2026',
+        readTime: '14 мин',
+        description: 'Есенна профилактика.',
+        content: `
+            <p>Запушените улуци задържат вода, която навлиза под керемидите. Есенното почистване пести пари от бъдещ ${TECH_LINKS.repair}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Професионална проверка</h2>
+            <p class="mb-6">${TECH_LINKS.about} предлага абонаментна поддръжка за сгради в София. Проверете състоянието на Вашата ${TECH_LINKS.hydro} при нас.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} за профилактика и почистване на водостоци.</p>
+        `
+    },
+    'proletna-inspektziia-na-pokriva-spisuk': {
+        title: 'Пролетна инспекция на покрива: Пълен контролен списък',
+        category: 'Поддръжка',
+        date: '9 Април, 2026',
+        readTime: '15 мин',
+        description: 'Контролен списък за пролетта.',
+        content: `
+            <p>Пролетта е идеалното време да оцените щетите от зимата. Малките пукнатини в ${TECH_LINKS.hydro} могат да станат големи проблеми през лятото.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Какво да проверим?</h2>
+            <p class="mb-6">Проверете за счупени капаци и надигнати ламарини. ${TECH_LINKS.about} предлага безплатна пролетна диагностика и ${TECH_LINKS.contact}.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} за частичен ${TECH_LINKS.repair} и освежаване.</p>
+        `
+    },
+    'bitumni-shindli-vs-metalni-keremidi-sravnenie': {
+        title: 'Битумни шиндли vs Метални керемиди: Сравнение',
+        category: 'Материали',
+        date: '10 Април, 2026',
+        readTime: '18 мин',
+        description: 'Кое е по-добро?',
+        content: `
+            <p>Шиндлите са гъвкави, а металът е вечен. Кой материал да изберете за Вашата ${TECH_LINKS.new}?</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Анализ на предимствата</h2>
+            <p class="mb-6">Металните системи изискват по-малко поддръжка при ${TECH_LINKS.repair}. ${TECH_LINKS.about} ще Ви посъветва спрямо наклона на покрива Ви.</p>
+            <p class="mb-6">Сравнете крайните ${TECH_LINKS.pricing} за двата вида покрития на нашия сайт.</p>
+        `
+    },
+    'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki': {
+        title: 'Топлоизолация на покрива: Как да спестим от сметки за отопление',
+        category: 'Енергия',
+        date: '11 Април, 2026',
+        readTime: '20 мин',
+        description: 'Спестяване от отопление.',
+        content: `
+            <p>Над 30% от топлината напуска дома през покрива. Топлоизолацията е най-добрият спътник на Вашия ${TECH_LINKS.repair}.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Материали за изолация</h2>
+            <p class="mb-6">Каменната вата е най-ефективна. Тя подобрява и работата на ${TECH_LINKS.hydro}. ${TECH_LINKS.about} предлага комплексни решения за изолация.</p>
+            <p class="mb-6">Проверете нашите ${TECH_LINKS.pricing} за енергийно обновяване на тавани.</p>
+        `
+    },
+    'pernik-pokrivi-hidroizolacia-technical-analysis': {
+        title: 'Хидроизолация в Перник: Как да защитите дома си от вятър и течове?',
+        category: 'Хидроизолация',
+        date: '18 Март, 2026',
+        readTime: '18 мин',
+        description: 'Специфики на покривните ремонти в Перник.',
+        content: `
+            <p>В Перник влагата и вятърът действат заедно. При <strong>хидроизолация на покриви</strong> в кв. Изток прилагаме SBS-битум за максимална еластичност.</p>
+            ${LOREM_TECH_BASE}
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Техническа спецификация</h2>
+            <p class="mb-6">${TECH_LINKS.about} използва армирани мембрани, които не се цепят при силен вятър. Това е критично за всеки ${TECH_LINKS.repair} в региона.</p>
+            <p class="mb-6">Вижте нашите ${TECH_LINKS.pricing} за Перник и заявете ${TECH_LINKS.contact} още днес.</p>
         `
     }
 };
@@ -98,13 +404,11 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
     const post = BLOG_POSTS[slug];
     if (!post) return { title: 'Post Not Found' };
 
-    const canonicalUrl = `https://pokrivniteremonti.com/blog/${slug}`;
-
     return {
-        title: `${post.title} | ИРИС БИЛД`,
-        description: post.description,
+        title: `${post.title} | ИРИС БИЛД БЛОГ`,
+        description: post.description || post.title,
         alternates: {
-            canonical: canonicalUrl,
+            canonical: `https://pokrivniteremonti.com/blog/${slug}`,
         },
     };
 }
@@ -162,13 +466,17 @@ export default async function BlogPost({ params }: { params: any }) {
                                 prose-a:text-[#efc802] prose-a:font-black prose-a:no-underline hover:prose-a:underline border-b-2 border-transparent hover:border-[#efc802] transition-all
                             ">
                                 <div dangerouslySetInnerHTML={{ __html: post.content }} />
+                                
+                                <div className="mt-12 p-8 bg-slate-50 border-l-8 border-[#efc802] italic text-slate-500">
+                                    Този технически анализ е изготвен от екипа на {TECH_LINKS.about} с цел да предостави на потребителите в София, Пловдив, Варна и Бургас най-точната пазарна и техническа информация за ремонт на покриви през 2026 г.
+                                </div>
                             </article>
 
                             <div className="mt-20 p-10 bg-slate-50 rounded-[3rem] border border-slate-100 relative overflow-hidden">
                                 <div className="absolute top-0 right-0 w-32 h-32 bg-[#efc802]/5 rounded-full blur-3xl"></div>
                                 <h3 className="text-2xl font-black mb-6 uppercase tracking-tighter">Нуждаете се от експертна консултация?</h3>
                                 <p className="text-slate-500 mb-8 text-lg font-medium leading-relaxed">
-                                    Нашите екипи са на разположение 24/7 за безплатни огледи в <strong>Пловдив</strong>, <strong>София</strong>, <strong>Варна</strong> и цяла България.
+                                    Нашите екипи са на разположение 24/7 за безплатни огледи в София, Пловдив, Варна и цяла България.
                                 </p>
                                 <div className="flex flex-col sm:flex-row gap-4">
                                     <a href="tel:+359892041499" className="flex items-center justify-center gap-3 bg-[#efc802] text-black px-8 py-4 rounded-2xl font-black text-lg hover:scale-105 transition-all shadow-lg">
@@ -213,20 +521,6 @@ export default async function BlogPost({ params }: { params: any }) {
                                         <p className="text-[10px] font-black uppercase tracking-widest text-slate-500 mb-4">Свържете се с нас сега</p>
                                         <a href="tel:+359892041499" className="text-2xl font-black text-white hover:text-[#efc802] transition-colors">0892 041 499</a>
                                     </div>
-                                </div>
-
-                                <div className="mt-8 bg-[#efc802] rounded-[3rem] p-10 shadow-xl group hover:scale-[1.02] transition-transform">
-                                    <h4 className="text-xl font-black uppercase tracking-tighter mb-4 leading-none text-black">Локални услуги</h4>
-                                    <div className="flex flex-wrap gap-2 mb-8">
-                                        {['Пловдив', 'София', 'Варна', 'Бургас', 'Перник', 'Русе'].map(city => (
-                                            <Link key={city} href={`/gradove/ремонт-на-покриви-${city.toLowerCase()}`} className="bg-black/5 px-3 py-1 rounded-lg text-[9px] font-black uppercase tracking-tight hover:bg-black/10 transition-colors text-black">
-                                                Ремонт на покриви {city}
-                                            </Link>
-                                        ))}
-                                    </div>
-                                    <Link href="/gradove" className="inline-flex items-center justify-center gap-2 bg-black text-white w-full py-4 rounded-xl font-black text-[10px] uppercase tracking-widest">
-                                        ВИЖ ВСИЧКИ ГРАДОВЕ <ChevronRight className="w-4 h-4" />
-                                    </Link>
                                 </div>
                             </div>
                         </div>
