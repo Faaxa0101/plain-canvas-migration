@@ -40,6 +40,14 @@ const POSTS = [
         readTime: '92 мин'
     },
     {
+        slug: 'remont-na-pokrivi-sofia-expert-guide-2026',
+        title: 'Ремонт на покриви София: Пълно ръководство за 2026 – Цени, Майстори и Технологии',
+        excerpt: 'Търсите ремонт на покриви в София? Вижте най-изчерпателното ръководство за столичния пазар. От цени в Лозенец до хидроизолация в Младост.',
+        date: '15 Март, 2026',
+        category: 'Ремонт на покриви',
+        readTime: '45 мин'
+    },
+    {
         slug: 'remont-na-pokrivi-pernik-expert-guide-2026',
         title: 'Ремонт на покриви Перник: Пълно ръководство за 2026 – Цени, Майстори и Технологии',
         excerpt: 'Търсите майстор за ремонт на покриви в Перник? Вижте най-изчерпателното ръководство за пазара в Перник – от кв. Изток до центъра. Всичко за цените и материалите.',
@@ -48,12 +56,20 @@ const POSTS = [
         readTime: '58 мин'
     },
     {
-        slug: 'remont-na-pokrivi-sofia-expert-guide-2026',
-        title: 'Ремонт на покриви София: Пълно ръководство за 2026 – Цени, Майстори и Технологии',
-        excerpt: 'Търсите ремонт на покриви в София? Вижте най-изчерпателното ръководство за столичния пазар. От цени в Лозенец до хидроизолация в Младост.',
-        date: '15 Март, 2026',
-        category: 'Ремонт на покриви',
-        readTime: '45 мин'
+        slug: 'pernik-pokrivi-hidroizolacia-technical-analysis',
+        title: 'Хидроизолация в Перник: Как да защитите дома си от вятър и течове?',
+        excerpt: 'Специфики на покривните ремонти в Перник. Защо вятърът е фактор в кв. Тева и коя хидроизолация издържа най-дълго в индустриалните зони?',
+        date: '18 Март, 2026',
+        category: 'Хидроизолация',
+        readTime: '54 мин'
+    },
+    {
+        slug: 'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt',
+        title: 'Иновации в ремонт на покриви 2026: Дронове, Термография и AI',
+        excerpt: 'Как технологиите променят ремонта на покриви? Научете за лазерното сканиране и AI диагностиката, които пестят време и пари на собствениците.',
+        date: '17 Март, 2026',
+        category: 'Иновации',
+        readTime: '55 мин'
     }
 ];
 
@@ -67,10 +83,10 @@ export default function BlogPage() {
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] sm:text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Експертно мнение</span>
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
-                        Блог и Експертни Съвети за Покриви
+                        Блог и Технически Съвети за Покриви
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto leading-relaxed">
-                        Всичко за ремонта на покриви в София, Пловдив, Варна, Бургас и страната – от цени до детайлни технически анализи.
+                        Всичко за ремонта на покриви в София, Пловдив, Варна, Бургас и страната – от цени до детайлни технически анализи и иновации.
                     </p>
                 </div>
             </div>
