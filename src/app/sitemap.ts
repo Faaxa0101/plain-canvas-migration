@@ -14,8 +14,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
-    'remont-na-pokrivi-sofia-expert-guide-2026',
     'remont-na-pokrivi-plovdiv-expert-guide-2026',
+    'chastichen-remont-na-pokrivi-plovdiv-technical-guide',
+    'chesti-greshki-pri-remont-na-pokrivi-plovdiv-analysis',
+    'remont-na-pokrivi-pernik-expert-guide-2026',
+    'pernik-pokrivi-hidroizolacia-technical-analysis',
+    'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt',
+    'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane',
+    'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia',
+    'remont-na-pokrivi-sofia-expert-guide-2026',
     'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
     'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
     'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
