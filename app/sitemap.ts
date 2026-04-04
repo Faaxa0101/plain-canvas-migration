@@ -15,15 +15,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'remont-na-pokrivi-sofia-expert-guide-2026',
+    'remont-na-pokrivi-plovdiv-expert-guide-2026',
+    'chastichen-remont-na-pokrivi-plovdiv-technical-guide',
+    'chesti-greshki-pri-remont-na-pokrivi-plovdiv-analysis',
     'remont-na-pokrivi-pernik-expert-guide-2026',
     'pernik-pokrivi-hidroizolacia-technical-analysis',
     'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt',
     'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane',
     'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia',
-    'remont-na-pokrivi-sofia-expert-guide-2026',
-    'remont-na-pokrivi-plovdiv-expert-guide-2026',
-    'chastichen-remont-na-pokrivi-plovdiv-technical-guide',
-    'chesti-greshki-pri-remont-na-pokrivi-plovdiv-analysis',
     'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
     'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
     'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
@@ -80,7 +80,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const partialRepairCityPages = cities.map(city => ({
-    url: `${baseUrl}/services/chastichen-remont-na-pokrivi/частичен-ремонт-на-покриви-${encodeURIComponent(city.toLowerCase())}`,
+    url: `${baseUrl}/services/chastichen-remont-na-pokrivi/частичен-ремонт-на-покриви-${city.toLowerCase().replace(/ /g, '-')}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
@@ -94,7 +94,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const cityPages = cities.map(city => ({
-    url: `${baseUrl}/gradove/ремонт-на-покриви-${encodeURIComponent(city.toLowerCase())}`,
+    url: `${baseUrl}/gradove/ремонт-на-покриви-${city.toLowerCase().replace(/ /g, '-')}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.5,

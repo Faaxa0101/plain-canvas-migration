@@ -45,6 +45,11 @@
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/services/chastichen-remont-na-pokrivi/[slug]/page.js"
+    ],
+    "/ceni/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/ceni/page.js"
     ]
   }
 }

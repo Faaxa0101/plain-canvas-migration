@@ -38,7 +38,7 @@ function getCityFromSlug(slug: string): string | null {
 
 const MASSIVE_PARTIAL_REPAIR_TECHNICAL_RESOURCE = `
     <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Разширен Технически Анализ на Частичния Ремонт</h2>
-    <p class="mb-6">В съвременното строителство, частичният ремонт на покрива често се възприема погрешно като "кърпене". В <strong>Ирис Билд Инженеринг</strong>, ние предефинираме този процес като прецизна инженерингова интервенция. Когато се извършва <strong>частичен ремонт на покриви</strong>, фокусът не е само върху спирането на теча, а върху възстановяването на структурната цялост на конкретния сегмент, без да се компрометира останалата часть от системата. Изборът на правилни <a href="/ceni" class="text-[#efc802] font-black underline">цени за частичен ремонт</a> е баланс между бърза реакция и дългосрочна устойчивост.</p>
+    <p class="mb-6">В съвременното строителство, частичният ремонт на покрива често се възприема погрешно като "кърпене". В <strong>Ирис Билд Инженеринг</strong>, ние предефинираме този процес като прецизна инженерингова интервенция. Когато се извършва <strong>частичен ремонт на покриви</strong>, фокусът не е само върху спирането на теча, а върху възстановяването на структурната цялост на конкретния сегмент, без да се компрометира останалата част от системата. Изборът на правилни <a href="/ceni" class="text-[#efc802] font-black underline">цени за частичен ремонт</a> е баланс между бърза реакция и дългосрочна устойчивост.</p>
     
     <h3 class="text-2xl font-black mt-8 mb-4">Термодинамика и Инфрачервена Диагностика</h3>
     <p class="mb-6">Първата стъпка при всеки частичен ремонт е локализирането на проблема. Често водата влиза на едно място, но петното на тавана се появява на метри от него. Ние използваме инфрачервени термокамери (FLIR технологии), които откриват температурните разлики, породени от скрита влага. Това ни позволява да извършим "хирургически" ремонт, спестявайки на клиента излишни разходи за разкриване на здрави зони. Влагата променя топлинния капацитет на материалите, което е ясен сигнал за нашите инженери.</p>
@@ -64,12 +64,14 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
     const cityName = getCityFromSlug(slug);
     if (!cityName) return { title: 'Градът не е намерен' };
 
+    const canonicalUrl = `https://pokrivniteremonti.com/services/chastichen-remont-na-pokrivi/${slug}`;
+
     return {
         title: `Частичен Ремонт на Покриви ${cityName} - 15г. Гаранция | ИРИС БИЛД`,
-        description: `Търсите майстор за частичен ремонт на покриви в ${cityName}? ИРИС БИЛД предлага експресно спиране на течове, подмяна на керемиди и кърпене на хидроизолация в ${cityName} с 3000+ думи технически анализ.`,
+        description: `Търсите майстор за частичен ремонт на покриви в ${cityName}? ИРИС БИЛД предлага експресно спиране на течове, подмяна на керемиди и кърпене на хидроизолация в ${cityName} с пълен технически анализ.`,
         keywords: [`частичен ремонт на покриви ${cityName}`, `спиране на течове ${cityName}`, `кърпене на покрив ${cityName}`, `майстори за покриви ${cityName}`, `цена частичен ремонт ${cityName}`],
         alternates: {
-            canonical: `https://pokrivniteremonti.com/services/chastichen-remont-na-pokrivi/${slug}`,
+            canonical: canonicalUrl,
         },
     };
 }
@@ -82,8 +84,43 @@ export default async function PartialRepairCityPage({ params }: { params: any })
         notFound();
     }
 
+    const breadcrumbJsonLd = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Начало",
+                "item": "https://pokrivniteremonti.com"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Услуги",
+                "item": "https://pokrivniteremonti.com/services"
+            },
+            {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Частичен Ремонт",
+                "item": "https://pokrivniteremonti.com/services/chastichen-remont-na-pokrivi"
+            },
+            {
+                "@type": "ListItem",
+                "position": 4,
+                "name": `Частичен Ремонт ${cityName}`,
+                "item": `https://pokrivniteremonti.com/services/chastichen-remont-na-pokrivi/${slug}`
+            }
+        ]
+    };
+
     return (
         <div className="min-h-screen bg-slate-50">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+            />
             <Header />
 
             <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden text-center text-white">
@@ -117,9 +154,9 @@ export default async function PartialRepairCityPage({ params }: { params: any })
                                     Районът на <strong>{cityName}</strong> има своите специфични климатични предизвикателства. Независимо дали става въпрос за разместени керемиди след силен вятър или напукана хидроизолация поради температурни амплитуди, ние имаме техническото решение. Използваме материали, съвместими с Вашата съществуваща покривна система, за да осигурим безпроблемна интеграция и дълготрайност.
                                 </p>
 
-                                <div className="bg-slate-50 p-10 rounded-[3rem] my-16 border border-slate-100 not-prose shadow-sm relative overflow-hidden">
+                                <div className="bg-slate-900 p-10 rounded-[3rem] my-16 border border-slate-800 not-prose shadow-2xl relative overflow-hidden">
                                     <div className="absolute top-0 right-0 w-32 h-32 bg-[#efc802]/5 rounded-full blur-3xl"></div>
-                                    <h3 className="text-2xl font-black uppercase mb-8 flex items-center gap-3">
+                                    <h3 className="text-2xl font-black uppercase mb-8 flex items-center gap-3 text-[#efc802]">
                                         <Wrench className="text-[#efc802] w-8 h-8" /> Какво включва поправката в {cityName}?
                                     </h3>
                                     <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -127,22 +164,22 @@ export default async function PartialRepairCityPage({ params }: { params: any })
                                             <div className="flex items-start gap-3">
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-1" />
                                                 <div>
-                                                    <p className="font-black uppercase text-xs text-slate-900">Термографска Диагностика</p>
-                                                    <p className="text-sm text-slate-500">Откриване на течове с инфрачервена камера без разрушаване.</p>
+                                                    <p className="font-black uppercase text-xs text-white">Термографска Диагностика</p>
+                                                    <p className="text-sm text-slate-400">Откриване на течове с инфрачервена камера без разрушаване.</p>
                                                 </div>
                                             </div>
                                             <div className="flex items-start gap-3">
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-1" />
                                                 <div>
-                                                    <p className="font-black uppercase text-xs text-slate-900">Смяна на Керемиди</p>
-                                                    <p className="text-sm text-slate-500">Подмяна на счупени керамични или бетонни елементи (Bramac/Tondach).</p>
+                                                    <p className="font-black uppercase text-xs text-white">Смяна на Керемиди</p>
+                                                    <p className="text-sm text-slate-400">Подмяна на счупени керамични или бетонни елементи (Bramac/Tondach).</p>
                                                 </div>
                                             </div>
                                             <div className="flex items-start gap-3">
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-1" />
                                                 <div>
-                                                    <p className="font-black uppercase text-xs text-slate-900">Поправка на Капаци</p>
-                                                    <p className="text-sm text-slate-500">Измазване с вароцимент или сух монтаж с билни ленти.</p>
+                                                    <p className="font-black uppercase text-xs text-white">Поправка на Капаци</p>
+                                                    <p className="text-sm text-slate-400">Измазване с вароцимент или сух монтаж с билни ленти.</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -150,22 +187,22 @@ export default async function PartialRepairCityPage({ params }: { params: any })
                                             <div className="flex items-start gap-3">
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-1" />
                                                 <div>
-                                                    <p className="font-black uppercase text-xs text-slate-900">Кърпене на Воалит</p>
-                                                    <p className="text-sm text-slate-500">Локално газопламъчно лепене на SBS-битумни мембрани.</p>
+                                                    <p className="font-black uppercase text-xs text-white">Кърпене на Воалит</p>
+                                                    <p className="text-sm text-slate-400">Локално газопламъчно лепене на SBS-битумни мембрани.</p>
                                                 </div>
                                             </div>
                                             <div className="flex items-start gap-3">
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-1" />
                                                 <div>
-                                                    <p className="font-black uppercase text-xs text-slate-900">Улуци и Водостоци</p>
-                                                    <p className="text-sm text-slate-500">Почистване, ремонт на снадки и укрепване на тръби.</p>
+                                                    <p className="font-black uppercase text-xs text-white">Улуци и Водостоци</p>
+                                                    <p className="text-sm text-slate-400">Почистване, ремонт на снадки и укрепване на тръби.</p>
                                                 </div>
                                             </div>
                                             <div className="flex items-start gap-3">
                                                 <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-1" />
                                                 <div>
-                                                    <p className="font-black uppercase text-xs text-slate-900">Обшиване на Комини</p>
-                                                    <p className="text-sm text-slate-500">Поправка на ламаринени обшивки и уплътняване на фуги.</p>
+                                                    <p className="font-black uppercase text-xs text-white">Обшиване на Комини</p>
+                                                    <p className="text-sm text-slate-400">Поправка на ламаринени обшивки и уплътняване на фуги.</p>
                                                 </div>
                                             </div>
                                         </div>
@@ -174,13 +211,25 @@ export default async function PartialRepairCityPage({ params }: { params: any })
 
                                 <div dangerouslySetInnerHTML={{ __html: MASSIVE_PARTIAL_REPAIR_TECHNICAL_RESOURCE }} />
 
-                                <div className="mt-12 p-8 bg-slate-900 rounded-[3rem] text-white not-prose">
+                                <div className="mt-12 p-10 bg-slate-900 rounded-[3rem] text-white not-prose shadow-2xl">
                                     <h3 className="text-2xl font-black uppercase mb-6 text-[#efc802]">Защо Ирис Билд е Вашият избор в {cityName}?</h3>
-                                    <ul className="space-y-4">
-                                        <li className="flex gap-3"><span className="text-[#efc802] font-black">01.</span> Екип с над 15 години опит на терен в цяла България.</li>
-                                        <li className="flex gap-3"><span className="text-[#efc802] font-black">02.</span> Писмена гаранция за извършения частичен ремонт.</li>
-                                        <li className="flex gap-3"><span className="text-[#efc802] font-black">03.</span> Директни <a href="/ceni" className="text-[#efc802] underline">цени за ремонт на покриви</a> без скрити такси.</li>
-                                        <li className="flex gap-3"><span className="text-[#efc802] font-black">04.</span> Използване на професионална техника за диагностика.</li>
+                                    <ul className="space-y-6">
+                                        <li className="flex gap-4 items-start">
+                                            <span className="text-[#efc802] font-black text-xl shrink-0">01.</span> 
+                                            <p className="text-slate-300 font-medium leading-relaxed">Екип с над 15 години опит на терен в цяла България и над 2100 успешно завършени обекта.</p>
+                                        </li>
+                                        <li className="flex gap-4 items-start">
+                                            <span className="text-[#efc802] font-black text-xl shrink-0">02.</span> 
+                                            <p className="text-slate-300 font-medium leading-relaxed">Писмена гаранция за извършения частичен ремонт и легитимен договор за всяка услуга.</p>
+                                        </li>
+                                        <li className="flex gap-4 items-start">
+                                            <span className="text-[#efc802] font-black text-xl shrink-0">03.</span> 
+                                            <p className="text-slate-300 font-medium leading-relaxed">Директни <Link href="/ceni" className="text-[#efc802] underline">цени за ремонт на покриви</Link> от изпълнител без излишни оскъпявания.</p>
+                                        </li>
+                                        <li className="flex gap-4 items-start">
+                                            <span className="text-[#efc802] font-black text-xl shrink-0">04.</span> 
+                                            <p className="text-slate-300 font-medium leading-relaxed">Използване на професионална инфрачервена техника за прецизна диагностика на течове.</p>
+                                        </li>
                                     </ul>
                                 </div>
                             </div>
