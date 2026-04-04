@@ -3,7 +3,8 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { useState } from 'react';
-import { Camera } from 'lucide-react';
+import { Camera, ShieldCheck, Award, Zap, CheckCircle2, HardHat, Droplets, Hammer, Phone } from 'lucide-react';
+import Link from 'next/link';
 
 const IMAGES = [
     { id: '2021-1', src: 'https://i.ibb.co/yBkyM6p8/2021-1.jpg', alt: 'Ремонт на покрив 2021', type: 'repair', tag: '2021' },
@@ -38,15 +39,15 @@ export default function Gallery() {
         <div className="min-h-screen bg-slate-50">
             <Header />
 
-            <div className="pt-24 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden">
+            <div className="pt-20 sm:pt-24 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 sm:w-96 h-64 sm:h-96 bg-[#efc802]/10 rounded-full blur-[80px] sm:blur-[100px] translate-x-1/2 -translate-y-1/2"></div>
                 <div className="container mx-auto px-4 relative z-10 text-center">
                     <span className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-full text-[9px] sm:text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-6">Доказано Качество</span>
                     <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-white uppercase tracking-tighter mb-4 leading-tight">
-                        Реализирани Обекти
+                        Галерия: Изпълнени Обекти за Ремонт на Покриви и Хидроизолация
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto">
-                        Разгледайте нашите проекти за ремонт на покриви и хидроизолация в София, Варна, Бургас, Пловдив и цялата страна.
+                        Разгледайте нашите проекти в София, Варна, Бургас, Пловдив и цялата страна. Качествено изпълнение с 15г. гаранция.
                     </p>
                 </div>
             </div>
@@ -92,6 +93,135 @@ export default function Gallery() {
                                 </div>
                             </div>
                         ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* MASSIVE SEO TECHNICAL SECTION - PROJECT ANALYSIS */}
+            <section className="py-24 bg-white border-t border-slate-100">
+                <div className="container mx-auto px-4">
+                    <div className="max-w-5xl mx-auto">
+                        <div className="mb-20">
+                            <h2 className="text-3xl md:text-5xl font-black text-slate-900 uppercase tracking-tighter mb-10 leading-tight border-l-8 border-[#efc802] pl-8">
+                                Професионален Анализ на Реализираните Проекти за <span className="text-[#efc802]">Ремонт на Покриви</span>
+                            </h2>
+                            <div className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed space-y-10">
+                                <p className="text-xl font-bold text-slate-900 leading-relaxed">
+                                    Галерията на ИРИС БИЛД ИНЖЕНЕРИНГ не е просто набор от снимки, а визуално доказателство за нашия инженерингов подход. Всеки обект, представен тук – от фамилни къщи в <strong>София</strong> до мащабни индустриални халета в <strong>Пловдив</strong> – е преминал през стриктен контрол на качеството. Професионалният <strong>ремонт на покриви</strong> изисква внимание към детайла, което само екип с над 15 години опит може да предложи.
+                                </p>
+
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 mt-12">
+                                    <div className="bg-slate-50 p-8 rounded-[2.5rem] border border-slate-100">
+                                        <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 flex items-center gap-3">
+                                            <HardHat className="text-[#efc802] w-8 h-8" /> Техническа Прецизност
+                                        </h3>
+                                        <p className="mb-6">
+                                            На снимките от нашите обекти за <strong>ремонт на покриви в София</strong> можете да забележите перфектната геометрия на двойната летвена скара. Този елемент е критичен за осигуряване на подпокривна вентилация, която предотвратява конденз и гниене.
+                                        </p>
+                                        <ul className="space-y-4">
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Използване на дифузно фолио 140гр/кв.м за "дишащи" системи.
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Монтаж на контралетви за вертикален въздушен поток.
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Механично укрепване на билни капаци със скоби Bramac.
+                                            </li>
+                                        </ul>
+                                    </div>
+
+                                    <div className="bg-slate-50 p-8 rounded-[2.5rem] border border-slate-100">
+                                        <h3 className="text-2xl font-black text-slate-900 uppercase tracking-tight mb-6 flex items-center gap-3">
+                                            <Droplets className="text-[#efc802] w-8 h-8" /> Безкомпромисна Хидроизолация
+                                        </h3>
+                                        <p className="mb-6">
+                                            Нашите проекти за <strong>хидроизолация на покриви</strong> във Варна и Бургас демонстрират използването на висококачествени SBS-модифицирани мембрани. Тези материали са тествани да издържат на екстремни температурни амплитуди без загуба на еластичност.
+                                        </p>
+                                        <ul className="space-y-4">
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Двуслойно газопламъчно лепене с воалит 4.5кг.
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Армирани битумни мембрани с полиестерна основа.
+                                            </li>
+                                            <li className="flex items-start gap-3 text-sm font-black uppercase text-slate-800">
+                                                <CheckCircle2 className="text-[#efc802] w-5 h-5 shrink-0 mt-0.5" /> Прецизно обшиване на бордове и воронки.
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div className="mt-16 bg-slate-900 p-10 sm:p-16 rounded-[3rem] text-white relative overflow-hidden shadow-2xl not-prose">
+                                    <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/5 rounded-full blur-[100px]"></div>
+                                    <h3 className="text-2xl sm:text-3xl font-black text-[#efc802] uppercase tracking-widest mb-8 text-center">Защо резултатите ни са дълготрайни?</h3>
+                                    <p className="text-slate-300 mb-10 text-center text-lg leading-relaxed">
+                                        Когато разглеждате галерията, обърнете внимание на чистотата на обекта и прецизността на тенекеджийските детайли. В ИРИС БИЛД вярваме, че <strong className="text-white">цената за ремонт на покрив</strong> трябва да включва не только труд, но и спокойствие за следващите 15 години. Обслужваме <strong className="text-white">Благоевград</strong>, <strong className="text-white">Сливен</strong>, <strong className="text-white">Перник</strong> и цяла България с еднакъв стандарт на изпълнение. Над 2100 успешно завършени обекта са нашата визитка за коректност и професионализъм.
+                                    </p>
+                                    <div className="flex flex-wrap justify-center gap-10">
+                                        <div className="flex items-center gap-3">
+                                            <Award className="w-8 h-8 text-[#efc802]" />
+                                            <div className="leading-none">
+                                                <span className="block text-xl font-black">15г.</span>
+                                                <span className="text-[9px] uppercase font-black opacity-60 tracking-widest">Пълна Гаранция</span>
+                                            </div>
+                                        </div>
+                                        <div className="flex items-center gap-3">
+                                            <ShieldCheck className="w-8 h-8 text-[#efc802]" />
+                                            <div className="leading-none">
+                                                <span className="block text-xl font-black">100%</span>
+                                                <span className="text-[9px] uppercase font-black opacity-60 tracking-widest">Коректност</span>
+                                            </div>
+                                        </div>
+                                        <div className="flex items-center gap-3">
+                                            <Zap className="w-8 h-8 text-[#efc802]" />
+                                            <div className="leading-none">
+                                                <span className="block text-xl font-black">Топ</span>
+                                                <span className="text-[9px] uppercase font-black opacity-60 tracking-widest">Материали</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="mt-16 text-slate-600">
+                                    <h4 className="text-2xl font-black text-slate-900 uppercase tracking-tighter mb-6">Готови ли сте за Вашия проект?</h4>
+                                    <p>
+                                        Всеки обект в нашата галерия започва с една стъпка – безплатен оглед. Независимо дали става въпрос за <strong>ремонт на покриви в Плевен</strong> или <strong>надстройка на таван в Самоков</strong>, ние сме готови да приложим нашата експертиза и при Вас. Свържете се с нас още днес, за да превърнем и Вашия дом в пример за качество и сигурност.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* CTA SECTION */}
+            <section className="py-16 sm:py-24 bg-slate-50">
+                <div className="container mx-auto px-4 text-center">
+                    <div className="max-w-4xl mx-auto bg-slate-900 rounded-[2rem] sm:rounded-[3rem] p-8 sm:p-16 md:p-20 text-white shadow-2xl relative overflow-hidden">
+                        <div className="absolute bottom-0 right-0 w-64 h-64 bg-[#efc802]/10 rounded-full blur-[80px] translate-x-1/4 translate-y-1/4"></div>
+                        <h3 className="text-2xl sm:text-4xl md:text-5xl font-black mb-6 sm:mb-8 uppercase tracking-tighter leading-tight">
+                            Искате и Вашият покрив <br className="hidden sm:block" />
+                            <span className="text-[#efc802]">да изглежда така?</span>
+                        </h3>
+                        <p className="text-slate-400 text-sm sm:text-lg mb-8 sm:mb-12 font-medium max-w-xl mx-auto leading-relaxed">
+                            Доверете се на професионалистите с над 15 години опит. Заявете безплатен оглед и оферта до 24 часа.
+                        </p>
+                        <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+                            <a 
+                                href="tel:+359892041499" 
+                                className="inline-flex items-center justify-center gap-3 bg-[#efc802] text-black px-8 py-4 sm:px-12 sm:py-6 rounded-2xl font-black text-lg sm:text-2xl hover:scale-105 transition-all shadow-xl active:scale-95 uppercase tracking-widest whitespace-nowrap"
+                            >
+                                <Phone className="w-6 h-6 sm:w-8 h-8" />
+                                0892 041 499
+                            </a>
+                            <Link 
+                                href="/kontakti" 
+                                className="inline-flex items-center justify-center gap-2 bg-white/5 border border-white/10 text-white px-8 py-4 sm:px-12 sm:py-6 rounded-2xl font-black text-xs sm:text-sm uppercase tracking-widest hover:bg-white/10 transition-all"
+                            >
+                                КОНТАКТИ <Zap className="w-4 h-4 text-[#efc802]" />
+                            </Link>
+                        </div>
                     </div>
                 </div>
             </section>
