@@ -22,7 +22,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'remont-na-pokrivi-plovdiv-expert-guide-2026',
     'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
     'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
-    'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
+    'remont-na-pokrivi-sled-gradushka-kakво-да-правим',
     'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
     'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
     'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
@@ -41,7 +41,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const cities = [
     "софия", "пловдив", "варна", "бургас", "русе", "стара-загора", "плевен", "сливен", 
     "добрич", "шумен", "перник", "хасково", "ямбол", "пазарджик", "благоевград", 
-    "велико-търново", "враца", "габрово", "видин", "монтана", "кюстендил", 
+    "велико-търново", "враца", "габрово", "विдин", "монтана", "кюстендил", 
     "кърджали", "ловеч", "силистра", "разград", "смолян", "търговище", "дупница",
     "казанлък", "асеновград", "димитровград", "сандански", "самоков", "лом", "свищов",
     "троян", "велинград", "ботевград", "гоце-делчев", "пещера", "карлово", 
@@ -83,7 +83,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const cityPages = cities.map(city => ({
-    url: `${baseUrl}/gradove/ремонт-на-покриви-${encodeURIComponent(city)}`,
+    url: `${baseUrl}/gradove/ремонт-на-покриви-${encodeURIComponent(city.toLowerCase())}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.5,

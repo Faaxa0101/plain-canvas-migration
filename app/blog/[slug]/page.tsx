@@ -201,7 +201,7 @@ const BLOG_POSTS: Record<string, any> = {
         `
     },
     'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim': {
-        title: 'Ремонт на покриви след градушка: Първи стъпки и диагностика',
+        title: 'Ремонт на покриви после градушка: Първи стъпки и диагностика',
         category: 'Аварии',
         date: '29 Март, 2026',
         readTime: '15 мин',

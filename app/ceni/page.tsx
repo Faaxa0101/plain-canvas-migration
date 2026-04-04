@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: "Цени за Ремонт на Покриви 2026 - София, Варна, Бургас | ИРИС БИЛД",
+    title: "Цена за Ремонт на Покрив 2026 - София, Варна, Бургас | ИРИС БИЛД",
     description: "Вижте нашите актуални цени за ремонт на покриви, хидроизолация и изграждане на нови покриви в цяла България. Най-добро съотношение цена-качество с гаранция.",
     keywords: ["ремонт на покриви цени", "хидроизолация цени", "цени покриви 2026", "цени ремонт на покриви софия", "цена на квадратен метър покрив", "ремонт на покриви цени пловдив"],
 };
@@ -204,7 +204,7 @@ export default function Ceni() {
                     <div className="max-w-5xl mx-auto">
                         <div className="mb-20">
                             <h2 className="text-3xl md:text-5xl font-black text-slate-900 uppercase tracking-tighter mb-10 leading-tight border-l-8 border-[#efc802] pl-8">
-                                Пълно Ръководство за <span className="text-[#efc802]">Цени при Ремонт на Покриви</span> и Хидроизолация
+                                Пълно Ръководство за <span className="text-[#efc802]">Цена при Ремонт на Покриви</span> и Хидроизолация
                             </h2>
                             <div className="prose prose-slate prose-lg max-w-none text-slate-600 font-medium leading-relaxed space-y-10">
                                 <p className="text-xl font-bold text-slate-900 leading-relaxed">
