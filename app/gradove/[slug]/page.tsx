@@ -1,3 +1,4 @@
+
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
@@ -103,7 +104,7 @@ export default async function CityPage({ params }: { params: any }) {
                                     <div className="mt-16 space-y-12">
                                         <div className="p-10 bg-slate-900 rounded-[3rem] text-white not-prose relative overflow-hidden shadow-2xl">
                                             <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/10 rounded-full blur-[100px]"></div>
-                                            <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-8 border-l-8 border-[#efc802] pl-8">
+                                            <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-8 border-l-8 border-[#efc802] pl-8 text-[#efc802]">
                                                 София: Пълно Техническо Ръководство за Покривни Ремонти 2026
                                             </h2>
                                             <p className="text-xl text-slate-300 font-medium leading-relaxed mb-8">
@@ -162,20 +163,20 @@ export default async function CityPage({ params }: { params: any }) {
                                             Ние прилагаме иновативни безшевни технологии – течна гума и полиуретанови мембрани. Тези материали са идеални за тераси, тъй като позволяват полагането на плочки директно върху тях (със съответните лепила) или остават като финишно покритие с висока износоустойчивост. Течната гума е хит в София през 2026 г., защото елиминира 100% от шевовете, откъдето обикновено започва течовете.
                                         </p>
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
-                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm">
-                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2">
+                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm not-prose">
+                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2 text-slate-900">
                                                     <Ruler className="text-[#efc802]" /> Прецизна Диагностика
                                                 </h3>
-                                                <p className="text-sm">
+                                                <p className="text-sm text-slate-600">
                                                     В София използваме термографски камери за откриване на скрити течове. Това е критично при многослойните изолации в новите комплекси, където водата може да влезе на едно място, а да се появи на 10 метра отстояние.
                                                 </p>
                                             </div>
-                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm">
+                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm not-prose">
                                                 <HardHat className="text-[#efc802] w-8 h-8 mb-4" />
-                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2">
+                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2 text-slate-900">
                                                     Сертифицирани Екипи
                                                 </h3>
-                                                <p className="text-sm">
+                                                <p className="text-sm text-slate-600">
                                                     Нашите майстори преминават ежегодни обучения за работа с новите системи на General Membrane и Bramac. В София стандартът е висок и ние не правим компромис.
                                                 </p>
                                             </div>
@@ -196,8 +197,8 @@ export default async function CityPage({ params }: { params: any }) {
                                         <p>
                                             За да предложим конкурентни <strong>цени за ремонт на покриви в София</strong>, ние инвестираме в собствена база и механизация. Разполагаме с няколко мобилни екипа, базирани в различни точки на града, което ни позволява да реагираме на аварии в рамките на няколко часа.
                                         </p>
-                                        <div className="bg-slate-900 p-12 rounded-[3rem] text-white my-16">
-                                            <h3 className="text-2xl font-black uppercase mb-8 border-b border-white/10 pb-4">Нашият Софийски Стандарт:</h3>
+                                        <div className="bg-slate-900 p-12 rounded-[3rem] text-white my-16 not-prose">
+                                            <h3 className="text-2xl font-black uppercase mb-8 border-b border-white/10 pb-4 text-[#efc802]">Нашият Софийски Стандарт:</h3>
                                             <ul className="space-y-6">
                                                 <li className="flex gap-4">
                                                     <CheckCircle2 className="text-[#efc802] shrink-0" />
@@ -252,7 +253,7 @@ export default async function CityPage({ params }: { params: any }) {
                                     <div className="mt-16 space-y-12">
                                         <div className="p-10 bg-slate-900 rounded-[3rem] text-white not-prose relative overflow-hidden shadow-2xl">
                                             <div className="absolute top-0 right-0 w-64 h-64 bg-[#efc802]/10 rounded-full blur-[100px]"></div>
-                                            <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-8 border-l-8 border-[#efc802] pl-8">
+                                            <h2 className="text-3xl md:text-5xl font-black uppercase tracking-tighter mb-8 border-l-8 border-[#efc802] pl-8 text-[#efc802]">
                                                 Пловдив: Пълно Техническо Ръководство за Покривни Системи
                                             </h2>
                                             <p className="text-xl text-slate-300 font-medium leading-relaxed mb-8">
@@ -330,19 +331,19 @@ export default async function CityPage({ params }: { params: any }) {
                                             За да предложим най-добрите <strong>цени за ремонт на покриви в Пловдив</strong>, без да правим компромис con качеството, ние инвестираме в собствена механизация. Разполагаме con мобилни екипи, които познават всяка уличка в Пловдив и околните села като <strong>Марково</strong>, <strong>Белащица</strong> и <strong>Ягодово</strong>.
                                         </p>
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
-                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm">
-                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2">
+                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm not-prose">
+                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2 text-slate-900">
                                                     <Waves className="text-[#efc802]" /> Влага и Конденз
                                                 </h3>
-                                                <p className="text-sm">
+                                                <p className="text-sm text-slate-600">
                                                     Поради близостта на Марица, влажността на въздуха в Пловдив е по-висока. Това изисква по-широки вентилационни канали в покривната конструкция. Ние монтираме контралетви con дебелина 5см (вместо стандартните 3см), за да осигурим мощен въздушен поток под керемидите.
                                                 </p>
                                             </div>
-                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm">
-                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2">
+                                            <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm not-prose">
+                                                <h3 className="text-xl font-black uppercase mb-4 flex items-center gap-2 text-slate-900">
                                                     <Wind className="text-[#efc802]" /> Ветрово натоварване
                                                 </h3>
-                                                <p className="text-sm">
+                                                <p className="text-sm text-slate-600">
                                                     Ветровете в Тракия могат да бъдат бурни. При <strong>ремонт на покриви в Пловдив</strong>, ние механично фиксиране не само крайните елементи, но и всяка трета керемида в основното поле con специални скоби от неръждаема стомана.
                                                 </p>
                                             </div>
@@ -360,8 +361,8 @@ export default async function CityPage({ params }: { params: any }) {
                                         <p>
                                             Когато се свържете con нас за град <strong>Пловдив</strong>, нашият регионален мениджър координира огледа в рамките на 24 часа. Използваме термографски камери за откриване на скрити течове в изолацията, което ни позволява да дадем точна цена без "изненади" по време на работа.
                                         </p>
-                                        <div className="bg-slate-900 p-12 rounded-[3rem] text-white my-16">
-                                            <h3 className="text-2xl font-black uppercase mb-8 border-b border-white/10 pb-4">Нашият стандарт за Пловдив:</h3>
+                                        <div className="bg-slate-900 p-12 rounded-[3rem] text-white my-16 not-prose">
+                                            <h3 className="text-2xl font-black uppercase mb-8 border-b border-white/10 pb-4 text-[#efc802]">Нашият стандарт за Пловдив:</h3>
                                             <ul className="space-y-6">
                                                 <li className="flex gap-4">
                                                     <CheckCircle2 className="text-[#efc802] shrink-0" />
@@ -394,7 +395,7 @@ export default async function CityPage({ params }: { params: any }) {
                                         </p>
                                         <h3>Колко време отнема един ремонт на покрив в Пловдив?</h3>
                                         <p>
-                                            За средностатистическа къща в района на Пловдив, работата отнема между 4 и 7 работни дни. Разполагаме con голям брой специалисти, което ни позволява да работим паралелно по конструкцията и тенекеджийските елементи.
+                                            За средностатистическа къща в района на Пловдив, работата отнема между 4 и 7 работни дни. Разполагаме con голям брой специалисти, което ни позволява да работат паралелно по конструкцията и тенекеджийските елементи.
                                         </p>
                                         <h3>Давате ли писмена гаранция?</h3>
                                         <p>
