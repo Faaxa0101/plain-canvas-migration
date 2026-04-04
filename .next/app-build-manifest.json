@@ -35,6 +35,16 @@
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
       "static/chunks/app/services/page.js"
+    ],
+    "/services/chastichen-remont-na-pokrivi/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/services/chastichen-remont-na-pokrivi/page.js"
+    ],
+    "/services/chastichen-remont-na-pokrivi/[slug]/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/services/chastichen-remont-na-pokrivi/[slug]/page.js"
     ]
   }
 }

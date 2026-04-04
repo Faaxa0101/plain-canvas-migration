@@ -1,5 +1,7 @@
 {
   "/page": "app/page.js",
-  "/gradove/page": "app/gradove/page.js",
-  "/gradove/[slug]/page": "app/gradove/[slug]/page.js"
+  "/gradove/[slug]/page": "app/gradove/[slug]/page.js",
+  "/services/page": "app/services/page.js",
+  "/services/chastichen-remont-na-pokrivi/[slug]/page": "app/services/chastichen-remont-na-pokrivi/[slug]/page.js",
+  "/services/chastichen-remont-na-pokrivi/page": "app/services/chastichen-remont-na-pokrivi/page.js"
 }

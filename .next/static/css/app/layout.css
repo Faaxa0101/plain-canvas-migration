@@ -2480,6 +2480,9 @@ video {
 .bg-white\/95 {
   background-color: rgb(255 255 255 / 0.95);
 }
+.bg-slate-900\/20 {
+  background-color: rgb(15 23 42 / 0.2);
+}
 .fill-current {
   fill: currentColor;
 }
@@ -3874,6 +3877,9 @@ video {
 .group:hover .group-hover\:bg-\[\#efc802\] {
   --tw-bg-opacity: 1;
   background-color: rgb(239 200 2 / var(--tw-bg-opacity, 1));
+}
+.group:hover .group-hover\:bg-transparent {
+  background-color: transparent;
 }
 .group:hover .group-hover\:text-\[\#efc802\] {
   --tw-text-opacity: 1;
