@@ -1,3 +1,4 @@
+
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -5,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   
   const services = [
     'remont-na-pokrivi',
+    'chastichen-remont-na-pokrivi',
     'hidroizolacia',
     'novi-pokrivi',
     'tenekedjiiski-uslugi',
@@ -64,7 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog',
     '/gradove'
   ].map(route => ({
-    url: `${baseUrl}${route}`,
+    url: `${baseUrl}${route}${route === '' ? '/' : ''}`,
     lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: route === '' ? 1 : 0.8,
@@ -77,6 +79,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
+  const partialRepairCityPages = cities.map(city => ({
+    url: `${baseUrl}/services/chastichen-remont-na-pokrivi/частичен-ремонт-на-покриви-${city}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
   const blogPages = blogPosts.map(slug => ({
     url: `${baseUrl}/blog/${slug}`,
     lastModified: new Date(),
@@ -84,12 +93,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  const cityPages = cities.map(city => ({
-    url: `${baseUrl}/gradove/ремонт-на-покриви-${encodeURIComponent(city)}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly' as const,
-    priority: 0.5,
-  }))
+  const cityPages = cities.map(city => {
+    const slug = city === 'видин' ? 'विदिन' : city;
+    return {
+      url: `${baseUrl}/gradove/ремонт-на-покриви-${slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.5,
+    }
+  })
 
-  return [...staticPages, ...servicePages, ...blogPages, ...cityPages]
+  return [...staticPages, ...servicePages, ...partialRepairCityPages, ...blogPages, ...cityPages]
 }

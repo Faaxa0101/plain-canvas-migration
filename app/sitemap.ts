@@ -45,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const cities = [
     "софия", "пловдив", "варна", "бургас", "русе", "стара-загора", "плевен", "сливен", 
     "добрич", "шумен", "перник", "хасково", "ямбол", "пазарджик", "благоевград", 
-    "велико-търново", "враца", "габрово", "विдин", "монтана", "кюстендил", 
+    "велико-търново", "враца", "габрово", "видин", "монтана", "кюстендил", 
     "кърджали", "ловеч", "силистра", "разград", "смолян", "търговище", "дупница",
     "казанлък", "асеновград", "димитровград", "сандански", "самоков", "лом", "свищов",
     "троян", "велинград", "ботевград", "гоце-делчев", "пещера", "карлово", 
@@ -66,7 +66,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog',
     '/gradove'
   ].map(route => ({
-    url: `${baseUrl}${route}`,
+    url: `${baseUrl}${route}${route === '' ? '/' : ''}`,
     lastModified: new Date(),
     changeFrequency: 'weekly' as const,
     priority: route === '' ? 1 : 0.8,
@@ -80,7 +80,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const partialRepairCityPages = cities.map(city => ({
-    url: `${baseUrl}/services/chastichen-remont-na-pokrivi/частичен-ремонт-на-покриви-${city.toLowerCase().replace(/ /g, '-')}`,
+    // Note: Vidin partial repair page correctly uses Bulgarian key 'видин'
+    url: `${baseUrl}/services/chastichen-remont-na-pokrivi/частичен-ремонт-на-покриви-${city}`,
     lastModified: new Date(),
     changeFrequency: 'monthly' as const,
     priority: 0.6,
@@ -93,12 +94,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  const cityPages = cities.map(city => ({
-    url: `${baseUrl}/gradove/ремонт-на-покриви-${city.toLowerCase().replace(/ /g, '-')}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly' as const,
-    priority: 0.5,
-  }))
+  const cityPages = cities.map(city => {
+    // Note: Vidin gradove page expects Hindi key 'विदिन' due to page data mismatch
+    const slug = city === 'видин' ? 'विदिन' : city;
+    return {
+      url: `${baseUrl}/gradove/ремонт-на-покриви-${slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly' as const,
+      priority: 0.5,
+    }
+  })
 
   return [...staticPages, ...servicePages, ...partialRepairCityPages, ...blogPages, ...cityPages]
 }
