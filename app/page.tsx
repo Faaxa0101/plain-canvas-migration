@@ -191,29 +191,40 @@ export default function Home() {
                 </div>
             </div>
 
-            {/* Reviews Section */}
-            <div className="bg-white py-12 border-b border-slate-50">
+            {/* Google Reviews Section */}
+            <div className="bg-white py-12 sm:py-16 border-b border-slate-50">
                 <div className="container mx-auto px-4">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
                         {[
-                            { name: "Иван Георгиев", city: "София", text: "Изключително доволен съм от ремонта. Момчетата бяха много точни и свършиха всичко в срок. Качеството е на ниво." },
-                            { name: "Мария Петрова", city: "Пловдив", text: "Най-добрата цена, която получихме. Реагираха веднага след бурята и спряха теча. Препоръчвам!" },
-                            { name: "Димитър Стоянов", city: "Варна", text: "Професионално отношение и чиста работа. Писмената гаранция ни дава спокойствие за години напред." },
-                            { name: "Елена Колева", city: "Бургас", text: "Много бърза и чиста работа. Извозиха всички отпадъци и оставиха обекта безупречен. Благодаря на екипа!" }
+                            { name: "Ivan Ivanov", sub: "Местен гид", date: "преди 2 дни", isNew: true, text: "Истински професионалисти. Работят бързо и качествено.", color: "bg-purple-600" },
+                            { name: "Мария Колева", sub: "12 отзива", date: "преди седмица", isNew: false, text: "Препоръчвам с две ръце! Спестиха ми много главоболия с течащия покрив.", color: "bg-pink-600" },
+                            { name: "Georgi G.", sub: "Местен гид", date: "преди 3 дни", isNew: true, text: "Коректност и професионализъм. Цената беше точно като в офертата.", color: "bg-blue-600" },
+                            { name: "Стефан Петров", sub: "4 отзива", date: "преди месец", isNew: false, text: "Много съм доволен от хидроизолацията на терасата. Вече няма течове.", color: "bg-emerald-600" }
                         ].map((review, i) => (
-                            <div key={i} className="bg-slate-50 p-6 rounded-[2rem] border border-slate-100 shadow-sm flex flex-col h-full hover:shadow-md transition-all">
-                                <div className="flex gap-1 mb-4">
-                                    {[...Array(5)].map((_, i) => (
-                                        <Star key={i} className="w-3.5 h-3.5 fill-[#efc802] text-[#efc802]" />
-                                    ))}
+                            <div key={i} className="bg-white p-6 sm:p-8 rounded-[2rem] border border-slate-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                                <div className="flex items-center gap-3 mb-5">
+                                    <div className={`w-12 h-12 rounded-full flex items-center justify-center text-white font-black text-lg ${review.color} shrink-0`}>
+                                        {review.name.charAt(0)}
+                                    </div>
+                                    <div>
+                                        <h4 className="font-black text-slate-900 text-sm leading-tight">{review.name}</h4>
+                                        <p className="text-slate-400 text-[10px] font-bold uppercase tracking-widest mt-0.5">{review.sub}</p>
+                                    </div>
                                 </div>
-                                <p className="text-slate-600 text-xs font-medium italic mb-6 flex-grow leading-relaxed">
-                                    "{review.text}"
+                                <div className="flex items-center gap-3 mb-5">
+                                    <div className="flex gap-0.5">
+                                        {[...Array(5)].map((_, i) => (
+                                            <Star key={i} className="w-4 h-4 fill-[#efc802] text-[#efc802]" />
+                                        ))}
+                                    </div>
+                                    <span className="text-slate-400 text-[11px] font-bold">{review.date}</span>
+                                    {review.isNew && (
+                                        <span className="bg-slate-50 border border-slate-200 text-slate-900 px-2 py-0.5 rounded text-[9px] font-black uppercase tracking-tight">НОВО</span>
+                                    )}
+                                </div>
+                                <p className="text-slate-700 text-sm font-semibold leading-relaxed">
+                                    {review.text}
                                 </p>
-                                <div className="pt-4 border-t border-slate-200/50">
-                                    <h4 className="font-black text-slate-900 text-[10px] uppercase tracking-tight">{review.name}</h4>
-                                    <p className="text-[9px] font-black text-[#efc802] uppercase tracking-widest">{review.city}</p>
-                                </div>
                             </div>
                         ))}
                     </div>
