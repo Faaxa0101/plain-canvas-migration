@@ -201,7 +201,7 @@ export default function Home() {
                             { name: "Georgi G.", sub: "Местен гид", date: "преди 3 дни", isNew: true, text: "Коректност и професионализъм. Цената беше точно като в офертата.", color: "bg-blue-600" },
                             { name: "Стефан Петров", sub: "4 отзива", date: "преди месец", isNew: false, text: "Много съм доволен от хидроизолацията на терасата. Вече няма течове.", color: "bg-emerald-600" }
                         ].map((review, i) => (
-                            <div key={i} className="bg-white p-6 sm:p-8 rounded-[2rem] border border-slate-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300">
+                            <div key={i} className="bg-white p-6 sm:p-8 rounded-[2rem] border border-slate-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300 text-left">
                                 <div className="flex items-center gap-3 mb-5">
                                     <div className={`w-12 h-12 rounded-full flex items-center justify-center text-white font-black text-lg ${review.color} shrink-0`}>
                                         {review.name.charAt(0)}
@@ -227,6 +227,18 @@ export default function Home() {
                                 </p>
                             </div>
                         ))}
+                    </div>
+                    
+                    <div className="mt-12 text-center">
+                        <a 
+                            href="https://share.google/UJbxOpBpBWnjrffNP" 
+                            target="_blank" 
+                            rel="noopener noreferrer"
+                            className="group inline-flex items-center gap-3 bg-slate-900 text-white px-8 py-4 rounded-2xl font-black text-xs sm:text-sm uppercase tracking-widest hover:bg-[#efc802] hover:text-black transition-all shadow-xl active:scale-95"
+                        >
+                            <Star className="w-4 h-4 text-[#efc802] group-hover:text-black" />
+                            ВИЖТЕ ВСИЧКИ 180+ ОТЗИВА В GOOGLE
+                        </a>
                     </div>
                 </div>
             </div>
@@ -425,7 +437,7 @@ export default function Home() {
 
                         <AccordionItem value="item-3" className="border border-slate-100 rounded-3xl px-8 bg-white">
                             <AccordionTrigger className="text-left font-black uppercase text-xs tracking-widest hover:no-underline py-6">
-                                Колко време отнема един основен ремонт?
+                                Колко време отнема один основен ремонт?
                             </AccordionTrigger>
                             <AccordionContent className="text-slate-600 leading-relaxed pb-6 text-sm">
                                 За стандартен покрив на къща, ремонтът обикновено отнема между 3 и 6 работни дни.
