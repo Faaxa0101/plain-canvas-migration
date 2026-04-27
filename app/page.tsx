@@ -237,7 +237,7 @@ export default function Home() {
                             className="group inline-flex items-center gap-3 bg-slate-900 text-white px-8 py-4 rounded-2xl font-black text-xs sm:text-sm uppercase tracking-widest hover:bg-[#efc802] hover:text-black transition-all shadow-xl active:scale-95"
                         >
                             <Star className="w-4 h-4 text-[#efc802] group-hover:text-black" />
-                            ВИЖТЕ ВСИЧКИ 180+ ОТЗИВА В GOOGLE
+                            Оставете Отзив
                         </a>
                     </div>
                 </div>

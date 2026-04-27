@@ -153,7 +153,7 @@ export default function Home() {
                         {[
                             { name: "Ivan Ivanov", sub: "Местен гид", date: "преди 2 дни", isNew: true, text: "Истински професионалисти. Работят бързо и качествено.", color: "bg-purple-600" },
                             { name: "Мария Колева", sub: "12 отзива", date: "преди седмица", isNew: false, text: "Препоръчвам с две ръце! Спестиха ми много главоболия с течащия покрив.", color: "bg-pink-600" },
-                            { name: "Georgi G.", sub: "Местен гид", date: "преди 3 дни", isNew: true, text: "Коректност и професионализъм. Цената беше точно като в офертата.", color: "bg-blue-600" },
+                            { name: "Georgi G.", sub: "Местен гид", date: "преди 3 дни", isNew: true, text: "Коректност and професионализъм. Цената беше точно като в офертата.", color: "bg-blue-600" },
                             { name: "Стефан Петров", sub: "4 отзива", date: "преди месец", isNew: false, text: "Много съм доволен от хидроизолацията на терасата. Вече няма течове.", color: "bg-emerald-600" }
                         ].map((review, i) => (
                             <div key={i} className="bg-white p-6 sm:p-8 rounded-[2rem] border border-slate-100 shadow-sm flex flex-col h-full hover:shadow-xl transition-all duration-300 text-left">
@@ -192,7 +192,7 @@ export default function Home() {
                             className="group inline-flex items-center gap-3 bg-slate-900 text-white px-8 py-4 rounded-2xl font-black text-xs sm:text-sm uppercase tracking-widest hover:bg-[#efc802] hover:text-black transition-all shadow-xl active:scale-95"
                         >
                             <Star className="w-4 h-4 text-[#efc802] group-hover:text-black" />
-                            ВИЖТЕ ВСИЧКИ 180+ ОТЗИВА В GOOGLE
+                            Оставете Отзив
                         </a>
                     </div>
                 </div>
