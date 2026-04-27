@@ -1,6 +1,7 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 import Link from 'next/link';
 import { Phone, ArrowRight, Wrench, CheckCircle2, ShieldCheck, Clock, MapPin, Zap, HardHat, Droplets, Ruler, Search, Construction } from 'lucide-react';
 import type { Metadata } from 'next';
@@ -74,7 +75,7 @@ export default function PartialRepairHub() {
                             </div>
                         </div>
                         <div className="relative rounded-[3rem] overflow-hidden shadow-2xl border-8 border-slate-50 aspect-video group">
-                            <img src="https://i.ibb.co/HDR4pdgT/2020-4.jpg" alt="Частичен ремонт на покрив" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+                            <Image src="https://i.ibb.co/HDR4pdgT/2020-4.jpg" alt="Частичен ремонт на покрив" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover group-hover:scale-105 transition-transform duration-700" />
                             <div className="absolute inset-0 bg-slate-900/20 group-hover:bg-transparent transition-colors"></div>
                         </div>
                     </div>

@@ -18,6 +18,9 @@ import {
 export const metadata: Metadata = {
     title: "За Нас - ИРИС БИЛД ИНЖЕНЕРИНГ | 15+ Години Опит",
     description: "Научете повече за екипа на Ирис Билд Инженеринг. Професионални майстори за ремонт на покриви с над 2100 успешно завършени обекта в цяла България.",
+    alternates: {
+        canonical: 'https://pokrivniteremonti.com/za-nas',
+    },
 };
 
 export default function Remont() {

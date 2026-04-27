@@ -8,6 +8,15 @@ const nextConfig: NextConfig = {
   eslint: {
     ignoreDuringBuilds: true,
   },
+  async redirects() {
+    return [
+      {
+        source: '/remont',
+        destination: '/za-nas',
+        permanent: true,
+      },
+    ];
+  },
   images: {
     remotePatterns: [
       {

@@ -84,6 +84,19 @@ export default async function PartialRepairCityPage({ params }: { params: any })
         notFound();
     }
 
+    const localBusinessSchema = {
+        "@context": "https://schema.org",
+        "@type": "RoofingContractor",
+        "name": `ИРИС БИЛД ИНЖЕНЕРИНГ - Частичен Ремонт на Покриви ${cityName}`,
+        "description": `Частичен ремонт на покриви в ${cityName} с термографска диагностика. 15г. гаранция, безплатен оглед.`,
+        "url": `https://pokrivniteremonti.com/services/chastichen-remont-na-pokrivi/${slug}`,
+        "telephone": "+359892041499",
+        "hasMap": "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
+        "sameAs": ["https://maps.app.goo.gl/QryhVm8Nat2cUfjAA", "https://pokrivniteremonti.com"],
+        "areaServed": cityName,
+        "address": { "@type": "PostalAddress", "addressLocality": cityName, "addressCountry": "BG" }
+    };
+
     const breadcrumbJsonLd = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -117,6 +130,10 @@ export default async function PartialRepairCityPage({ params }: { params: any })
 
     return (
         <div className="min-h-screen bg-slate-50">
+            <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+            />
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}

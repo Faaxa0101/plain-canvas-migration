@@ -146,6 +146,35 @@ export default function Home() {
                 </div>
             </div>
 
+            {/* Reviews Section */}
+            <div className="bg-white py-12 border-b border-slate-50">
+                <div className="container mx-auto px-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        {[
+                            { name: "Иван Георгиев", city: "София", text: "Изключително доволен съм от ремонта. Момчетата бяха много точни и свършиха всичко в срок. Качеството е на ниво." },
+                            { name: "Мария Петрова", city: "Пловдив", text: "Най-добрата цена, която получихме. Реагираха веднага след бурята и спряха теча. Препоръчам!" },
+                            { name: "Димитър Стоянов", city: "Варна", text: "Професионално отношение и чиста работа. Писмената гаранция ни дава спокойствие за години напред." },
+                            { name: "Елена Колева", city: "Бургас", text: "Много бърза и чиста работа. Извозиха всички отпадъци и оставиха обекта безупречен. Благодаря на екипа!" }
+                        ].map((review, i) => (
+                            <div key={i} className="bg-slate-50 p-6 rounded-[2rem] border border-slate-100 shadow-sm flex flex-col h-full hover:shadow-md transition-all">
+                                <div className="flex gap-1 mb-4">
+                                    {[...Array(5)].map((_, i) => (
+                                        <Star key={i} className="w-3.5 h-3.5 fill-[#efc802] text-[#efc802]" />
+                                    ))}
+                                </div>
+                                <p className="text-slate-600 text-xs font-medium italic mb-6 flex-grow leading-relaxed">
+                                    "{review.text}"
+                                </p>
+                                <div className="pt-4 border-t border-slate-200/50">
+                                    <h4 className="font-black text-slate-900 text-[10px] uppercase tracking-tight">{review.name}</h4>
+                                    <p className="text-[9px] font-black text-[#efc802] uppercase tracking-widest">{review.city}</p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </div>
+
             {/* SEO Content Section */}
             <section className="py-20 bg-white overflow-hidden">
                 <div className="container mx-auto px-4">

@@ -14,10 +14,10 @@ const inter = Inter({
 export const metadata: Metadata = {
     metadataBase: new URL('https://pokrivniteremonti.com'),
     title: {
-        default: "Ремонт на покриви София, Пловдив, Варна, Бургас - ИРИС БИЛД ИНЖЕНЕРИНГ",
+        default: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
         template: "%s | ИРИС БИЛД ИНЖЕНЕРИНГ"
     },
-    description: "Професионален ремонт на покриви в София, Пловдив, Варна, Бургас, Благоевград, Шумен и цяла България. Хидроизолация и изграждане на нови покриви с 15г. гаранция. Топ цени!",
+    description: "Професионален ремонт на покриви в цяла България. Хидроизолация, частичен и основен ремонт с 15г. писмена гаранция. Над 2100 завършени обекта. Безплатен оглед.",
     keywords: [
         "ремонт на покриви", 
         "ремонт на покриви София", 
@@ -45,6 +45,11 @@ export const metadata: Metadata = {
         locale: 'bg_BG',
         type: 'website',
     },
+    twitter: {
+        card: 'summary_large_image',
+        title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
+        description: "Качествен ремонт на покриви с гаранция в София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
+    },
 };
 
 export default function RootLayout({
@@ -67,9 +72,9 @@ export default function RootLayout({
         "priceRange": "$$",
         "foundingDate": "2011-01-01",
         "award": "Над 2100 успешно завършени обекта в цяла България",
-        "hasMap": "https://share.google/wxdAFv9rFnPnhOhN3",
+        "hasMap": "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
         "sameAs": [
-            "https://share.google/wxdAFv9rFnPnhOhN3",
+            "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
             "https://pokrivniteremonti.com"
         ],
         "address": {
@@ -84,6 +89,52 @@ export default function RootLayout({
             "latitude": 42.6977,
             "longitude": 23.3219
         },
+        "location": [
+            {
+                "@type": "Place",
+                "name": "ИРИС БИЛД ИНЖЕНЕРИНГ - София",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "София",
+                    "postalCode": "1000",
+                    "addressCountry": "BG"
+                },
+                "geo": { "@type": "GeoCoordinates", "latitude": 42.6977, "longitude": 23.3219 }
+            },
+            {
+                "@type": "Place",
+                "name": "ИРИС БИЛД ИНЖЕНЕРИНГ - Пловдив",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Пловдив",
+                    "postalCode": "4000",
+                    "addressCountry": "BG"
+                },
+                "geo": { "@type": "GeoCoordinates", "latitude": 42.1354, "longitude": 24.7453 }
+            },
+            {
+                "@type": "Place",
+                "name": "ИРИС БИЛД ИНЖЕНЕРИНГ - Варна",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Варна",
+                    "postalCode": "9000",
+                    "addressCountry": "BG"
+                },
+                "geo": { "@type": "GeoCoordinates", "latitude": 43.2141, "longitude": 27.9147 }
+            },
+            {
+                "@type": "Place",
+                "name": "ИРИС БИЛД ИНЖЕНЕРИНГ - Бургас",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Бургас",
+                    "postalCode": "8000",
+                    "addressCountry": "BG"
+                },
+                "geo": { "@type": "GeoCoordinates", "latitude": 42.5048, "longitude": 27.4626 }
+            }
+        ],
         "knowsAbout": [
             "ремонт на покриви",
             "хидроизолация на покриви",
@@ -135,6 +186,35 @@ export default function RootLayout({
                         function gtag(){dataLayer.push(arguments);}
                         gtag('js', new Date());
                         gtag('config', 'G-Q2VNEKS65H');
+
+                        // Core Web Vitals reporting
+                        function sendWebVital(name, value, id) {
+                            gtag('event', name, {
+                                event_category: 'Web Vitals',
+                                event_label: id,
+                                value: Math.round(name === 'CLS' ? value * 1000 : value),
+                                non_interaction: true,
+                            });
+                        }
+                        if (typeof PerformanceObserver !== 'undefined') {
+                            try {
+                                new PerformanceObserver(function(list) {
+                                    list.getEntries().forEach(function(entry) {
+                                        sendWebVital('LCP', entry.startTime, entry.id || 'lcp');
+                                    });
+                                }).observe({ type: 'largest-contentful-paint', buffered: true });
+                                new PerformanceObserver(function(list) {
+                                    list.getEntries().forEach(function(entry) {
+                                        sendWebVital('CLS', entry.value, entry.id || 'cls');
+                                    });
+                                }).observe({ type: 'layout-shift', buffered: true });
+                                new PerformanceObserver(function(list) {
+                                    list.getEntries().forEach(function(entry) {
+                                        sendWebVital('FID', entry.processingStart - entry.startTime, entry.id || 'fid');
+                                    });
+                                }).observe({ type: 'first-input', buffered: true });
+                            } catch(e) {}
+                        }
 
                         document.addEventListener('click', function(e) {
                             var telLink = e.target.closest('a[href^="tel:"]');

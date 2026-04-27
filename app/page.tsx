@@ -1,6 +1,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Image from 'next/image';
+import Script from 'next/script';
 import Link from 'next/link';
 import { 
     ShieldCheck, 
@@ -44,8 +45,52 @@ const BULGARIAN_CITIES = [
 ];
 
 export default function Home() {
+    const faqSchema = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Каква е цената за ремонт на покрив на кв.м.?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Цените варират в зависимост от състоянието на покрива и избраните материали. За подробна информация разгледайте нашата страница с цени или ни се обадете за безплатен оглед."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Давате ли писмена гаранция за извършената работа?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Да, за всеки обект сключваме легитимен договор и предоставяме писмена гаранция от 10 до 15 години."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Колко време отнема един основен ремонт?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "За стандартен покрив на къща, ремонтът обикновено отнема между 3 и 6 работни дни."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Работите ли в по-малки населени места?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Да, ИРИС БИЛД обслужва абсолютно всички населени места в България. Имаме мобилни екипи, които реагират веднага."
+                }
+            }
+        ]
+    };
+
     return (
         <div className="min-h-screen bg-white">
+            <Script
+                id="faq-schema"
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+            />
             <Header />
 
             {/* MOBILE HERO */}
@@ -53,7 +98,7 @@ export default function Home() {
                 <div className="absolute inset-0 z-0">
                     <Image 
                         src="https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg" 
-                        alt="Ремонт на покриви София" 
+                        alt="Професионален ремонт на покриви в цяла България"
                         fill
                         className="object-cover"
                         priority
@@ -62,10 +107,10 @@ export default function Home() {
                 </div>
                 <div className="container mx-auto px-6 relative z-10 h-full flex flex-col justify-center items-start">
                     <span className="bg-[#efc802] text-black px-3 py-1 rounded text-[9px] font-black uppercase tracking-widest mb-4">№1 в България</span>
-                    <h1 className="text-xl font-black text-white uppercase tracking-tighter leading-tight mb-6 drop-shadow-2xl">
+                    <p className="text-xl font-black text-white uppercase tracking-tighter leading-tight mb-6 drop-shadow-2xl">
                         Ремонт на покриви София, Пловдив, <br />
                         <span className="text-[#efc802]">Варна и Бургас</span>
-                    </h1>
+                    </p>
                     <p className="text-white/80 font-bold text-[10px] uppercase tracking-widest mb-8">
                         ИРИС БИЛД ИНЖЕНЕРИНГ - 15г. ГАРАНЦИЯ
                     </p>
@@ -146,6 +191,35 @@ export default function Home() {
                 </div>
             </div>
 
+            {/* Reviews Section */}
+            <div className="bg-white py-12 border-b border-slate-50">
+                <div className="container mx-auto px-4">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                        {[
+                            { name: "Иван Георгиев", city: "София", text: "Изключително доволен съм от ремонта. Момчетата бяха много точни и свършиха всичко в срок. Качеството е на ниво." },
+                            { name: "Мария Петрова", city: "Пловдив", text: "Най-добрата цена, която получихме. Реагираха веднага след бурята и спряха теча. Препоръчвам!" },
+                            { name: "Димитър Стоянов", city: "Варна", text: "Професионално отношение и чиста работа. Писмената гаранция ни дава спокойствие за години напред." },
+                            { name: "Елена Колева", city: "Бургас", text: "Много бърза и чиста работа. Извозиха всички отпадъци и оставиха обекта безупречен. Благодаря на екипа!" }
+                        ].map((review, i) => (
+                            <div key={i} className="bg-slate-50 p-6 rounded-[2rem] border border-slate-100 shadow-sm flex flex-col h-full hover:shadow-md transition-all">
+                                <div className="flex gap-1 mb-4">
+                                    {[...Array(5)].map((_, i) => (
+                                        <Star key={i} className="w-3.5 h-3.5 fill-[#efc802] text-[#efc802]" />
+                                    ))}
+                                </div>
+                                <p className="text-slate-600 text-xs font-medium italic mb-6 flex-grow leading-relaxed">
+                                    "{review.text}"
+                                </p>
+                                <div className="pt-4 border-t border-slate-200/50">
+                                    <h4 className="font-black text-slate-900 text-[10px] uppercase tracking-tight">{review.name}</h4>
+                                    <p className="text-[9px] font-black text-[#efc802] uppercase tracking-widest">{review.city}</p>
+                                </div>
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </div>
+
             {/* SEO Content Section */}
             <section className="py-20 bg-white overflow-hidden">
                 <div className="container mx-auto px-4">
@@ -210,7 +284,7 @@ export default function Home() {
                             Локални услуги в <span className="text-[#efc802]">цяла България</span>
                         </h2>
                         <p className="text-slate-500 font-medium max-w-2xl mx-auto text-sm">
-                            Изберете вашия град за професионален ремонт на покрив и безплатен оглед от нашите мобилни екипи.
+                            Изберете вашия град за професионален ремонт на покрив и безплатен оглед от нашите mobile екипи.
                         </p>
                     </div>
                     <div className="bg-white rounded-[2.5rem] p-6 sm:p-12 shadow-inner border border-slate-100">

@@ -44,7 +44,7 @@ const getGeneralCitySupplement = (cityName: string) => `
     <p class="mb-6">Критичният фактор за всеки покрив в ${cityName} е управлението на водната пара. Когато топъл, влажен въздух от вътрешността на сградата се издига, той преминава през таванската плоча. Ако не е осигурена правилна вентилация чрез т.нар. "двойна скара", този въздух достига точката на оросяване при контакт със студената повърхност на керемидите. Резултатът е конденз, който постепенно разрушава дървената конструкция и компрометира всяка <a href="/services/hidroizolacia" class="text-[#efc802] font-black underline">хидроизолация на покриви</a>.</p>
     
     <h3 class="text-2xl font-black mt-8 mb-4">Молекулярна структура на Битумните Мембрани</h3>
-    <p class="mb-6">При работа в ${cityName}, ние използваме изключително SBS (Стирол-Бутадиен-Стирол) модифициран битум. За разлика от стандартния воалит, SBS добавката създава триизмерна мрежа в битумната матрица, която придава на материала "памет". Това е от съществено значение при определяне на реалните <a href="/ceni" class="text-[#efc802] font-black underline">цени на покриви</a> – по-скъпият материал спестява десетки ремонти в бъдеще.</p>
+    <p class="mb-6">При работа в ${cityName}, ние използваме изключително SBS (Стирол-Бутадиен-Стирол) модифициран битум. За разлика от стандартния воалит, SBS добавкаца създава триизмерна мрежа в битумната матрица, която придава на материала "памет". Това е от съществено значение при определяне на реалните <a href="/ceni" class="text-[#efc802] font-black underline">цени на покриви</a> – по-скъпият материал спестява десетки ремонти в бъдеще.</p>
 
     <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Статика и Динамично Натоварване за ${cityName}</h2>
     <p class="mb-6">Всеки <a href="/services/novi-pokrivi" class="text-[#efc802] font-black underline">нов покрив в ${cityName}</a> трябва да бъде проектиран да издържа на комбинирани натоварвания. В България снежното натоварване в северните райони може да бъде екстремно. Инженерите на Ирис Билд изчисляват сечението на ребрата с 20% резерв на безопасност.</p>
@@ -53,7 +53,7 @@ const getGeneralCitySupplement = (cityName: string) => `
     <p class="mb-6">Вятърът се опитва да "вдигне" покрива чрез аеродинамична подемна сила. При <a href="/services/remont-na-pokrivi" class="text-[#efc802] font-black underline">ремонт на покриви в ${cityName}</a>, ние прилагаме засилено механично фиксиране. Всяка керемида в периферните зони се захваща със специални ветроупорни скоби. Това предотвратява "ефекта на доминото" при буря.</p>
 
     <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Химическа Устойчивост и Градска Среда</h2>
-    <p class="mb-6">В градската среда на ${cityName}, дъждовната вода често има киселинен характер поради азотните оксиди. Това изисква тенекеджийските елементи да са защитени с полимерно покритие. Стандартната поцинкована ламарина губи защитния si слой за 5-7 години. При нас цените включват материали, които не реагират с киселинните валежи.</p>
+    <p class="mb-6">В градската среда на ${cityName}, дъждовната вода често има киселинен характер поради азотните оксиди. Това изисква тенекеджийските елементи да са защитени с полимерно покритие. Стандартната поцинкована ламарина губи защитния си слой за 5-7 години. При нас цените включват материали, които не реагират с киселинните валежи.</p>
 
     <h3 class="text-2xl font-black mt-8 mb-4">Подпокривна вентилация и "Ефектът на Комина"</h3>
     <p class="mb-6">Правилно изградената вентилационна система разчита на физичния закон за конвекцията. Студеният въздух влиза през стрехата и се издига нагоре. За да работи това в ${cityName}, контралетвите трябва да са с височина минимум 50 мм. Много "майстори" използват тънки летви, което "задушава" покрива. Ирис Билд никога не прави компромис с този детайл.</p>
@@ -61,6 +61,12 @@ const getGeneralCitySupplement = (cityName: string) => `
     <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Заключение: Инженеринг vs. Кърпене в ${cityName}</h2>
     <p class="mb-6">Разликата между професионалния ремонт и обикновеното кърпене е в детайлите. Пълната диагностика с термокамери, изчисляването на паропропускливостта и правилното натоварване са това, което ни прави лидер. Заявете своя <a href="/kontakti" class="text-[#efc802] font-black underline">безплатен оглед в ${cityName}</a> и получете експертно мнение.</p>
 `;
+
+export async function generateStaticParams() {
+    return Object.keys(CITIES_DATA).map((city) => ({
+        slug: `ремонт-на-покриви-${city}`,
+    }));
+}
 
 export async function generateMetadata({ params }: { params: any }): Promise<Metadata> {
     const { slug } = await params;
@@ -101,8 +107,49 @@ export default async function CityPage({ params }: { params: any }) {
     const isPernik = cityName === "Перник";
     const isHaskovo = cityName === "Хасково";
 
+    const baseUrl = 'https://pokrivniteremonti.com';
+
+    const schemaFAQ = {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: [
+            { '@type': 'Question', name: `Колко струва ремонт на покрив в ${cityName}?`, acceptedAnswer: { '@type': 'Answer', text: `Цената зависи от вида покрив и обема на работата. Ориентировъчно: частичен ремонт от 300 лв., хидроизолация от 35 лв./кв.м. Безплатен оглед и точна оферта до 24 часа.` } },
+            { '@type': 'Question', name: `Колко бързо може да пристигне екип в ${cityName}?`, acceptedAnswer: { '@type': 'Answer', text: `При планови ремонти — оглед до 24–48 часа. При аварии — реакция до 90 минути чрез нашата 24/7 аварийна линия 0892 041 499.` } },
+            { '@type': 'Question', name: 'Каква гаранция давате за ремонт на покрив?', acceptedAnswer: { '@type': 'Answer', text: '15 години писмена гаранция за цялостни ремонти и хидроизолации. 10 години за частични интервенции. Документът е персонален и обвързва фирмата с конкретния обект.' } },
+            { '@type': 'Question', name: `Работите ли само в ${cityName} или и в региона?`, acceptedAnswer: { '@type': 'Answer', text: `Обслужваме ${cityName} и всички по-малки населени места в радиус от 50 км. Транспортът е включен в офертата.` } },
+        ],
+    };
+
+    const schemaBreadcrumb = {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Начало', item: `${baseUrl}/` },
+            { '@type': 'ListItem', position: 2, name: 'Градове', item: `${baseUrl}/gradove` },
+            { '@type': 'ListItem', position: 3, name: `Ремонт на Покриви ${cityName}`, item: `${baseUrl}/gradove/${slug}` },
+        ],
+    };
+
+    const schemaLocalBusiness = {
+        '@context': 'https://schema.org',
+        '@type': 'RoofingContractor',
+        name: 'Ирис Билд Инженеринг',
+        telephone: '+359892041499',
+        url: baseUrl,
+        areaServed: { '@type': 'City', name: cityName },
+        priceRange: '$$',
+        openingHours: 'Mo-Su 00:00-24:00',
+        hasOfferCatalog: {
+            '@type': 'OfferCatalog',
+            name: `Ремонт на покриви ${cityName}`,
+        },
+    };
+
     return (
         <div className="min-h-screen bg-slate-50">
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaFAQ) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaBreadcrumb) }} />
+            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaLocalBusiness) }} />
             <Header />
 
             <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden text-center text-white">

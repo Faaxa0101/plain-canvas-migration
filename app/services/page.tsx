@@ -1,6 +1,7 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { 
@@ -109,10 +110,13 @@ export default function ServicesPage() {
                         {SERVICES.map((service) => (
                             <div key={service.slug} className="bg-white rounded-[2rem] sm:rounded-[3rem] overflow-hidden shadow-xl border border-slate-100 group flex flex-col hover:shadow-2xl transition-all duration-500">
                                 <Link href={`/services/${service.slug}`} className="block aspect-[16/10] overflow-hidden relative">
-                                    <img 
-                                        src={service.image} 
-                                        alt={service.title} 
-                                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                                    <Image
+                                        src={service.image}
+                                        alt={service.title}
+                                        fill
+                                        sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                        className="object-cover transition-transform duration-700 group-hover:scale-110"
+                                        loading="lazy"
                                     />
                                     <div className="absolute top-4 left-4 sm:top-6 sm:left-6">
                                         <div className="bg-[#efc802] text-black p-3 sm:p-4 rounded-xl sm:rounded-2xl shadow-lg">

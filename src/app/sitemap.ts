@@ -39,7 +39,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'pochistvane-na-ulutzi-esen-vajnost',
     'proletna-inspektziia-na-pokriva-spisuk',
     'bitumni-shindli-vs-metalni-keremidi-sravnenie',
-    'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki'
+    'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki',
+    'chastichen-remont-na-pokrivi-saveti-i-tehnologii-2026',
+    'speshen-remont-na-pokrivi-avariya-2026'
   ]
 
   const cities = [
@@ -59,12 +61,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages = [
     '',
     '/services',
+    '/remont',
     '/za-nas',
     '/ceni',
     '/galeria',
     '/kontakti',
     '/blog',
-    '/gradove'
+    '/gradove',
+    '/speshen-remont-na-pokrivi'
   ].map(route => ({
     url: `${baseUrl}${route}${route === '' ? '/' : ''}`,
     lastModified: new Date(),
@@ -103,5 +107,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   })
 
-  return [...staticPages, ...servicePages, ...partialRepairCityPages, ...blogPages, ...cityPages]
+  const speshenCityPages = cities.map(city => ({
+    url: `${baseUrl}/speshen-remont-na-pokrivi/${city}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.7,
+  }))
+
+  const remontVGradPages = cities.map(city => ({
+    url: `${baseUrl}/ремонт-на-покриви-в-${city}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly' as const,
+    priority: 0.8,
+  }))
+
+  return [...staticPages, ...servicePages, ...partialRepairCityPages, ...blogPages, ...cityPages, ...speshenCityPages, ...remontVGradPages]
 }

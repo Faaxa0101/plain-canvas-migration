@@ -93,7 +93,7 @@ export default function Footer() {
             <div className="bg-black py-6 sm:py-8 border-t border-white/5">
                 <div className="container mx-auto px-4 flex flex-col md:flex-row justify-between architecture items-center gap-4 text-white text-[9px] sm:text-[11px] font-black uppercase tracking-widest">
                     <p className="text-center sm:text-left">© 2026 ИРИС БИЛД ИНЖЕНЕРИНГ. ВСИЧКИ ПРАВА ЗАПАЗЕНИ.</p>
-                    <p className="opacity-50 text-center sm:text-right">made by <a href="https://maistor.faaxa.com" className="hover:text-[#efc802] transition-colors underline">maistor.faaxa.com</a></p>
+                    <p className="opacity-50 text-center sm:text-right">made by <a href="https://maistor.faaxa.com" className="hover:text-[#efc802] transition-colors underline" rel="noindex nofollow">maistor.faaxa.com</a></p>
                 </div>
             </div>
         </>

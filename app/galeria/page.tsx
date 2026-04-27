@@ -2,6 +2,7 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 import { useState } from 'react';
 import { Camera, ShieldCheck, Award, Zap, CheckCircle2, HardHat, Droplets, Hammer, Phone } from 'lucide-react';
 import Link from 'next/link';
@@ -80,10 +81,13 @@ export default function Gallery() {
                                 key={img.id} 
                                 className="group relative aspect-square rounded-[1.5rem] sm:rounded-[2.5rem] overflow-hidden bg-white shadow-xl border border-slate-100 animate-in fade-in zoom-in duration-500"
                             >
-                                <img 
-                                    src={img.src} 
-                                    alt={img.alt} 
-                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" 
+                                <Image
+                                    src={img.src}
+                                    alt={img.alt}
+                                    fill
+                                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                                    loading="lazy"
                                 />
                                 <div className="absolute inset-0 bg-slate-900/60 opacity-0 group-hover:opacity-100 transition-all duration-300 flex flex-col items-center justify-center p-6 sm:p-8 backdrop-blur-[2px]">
                                     <Camera className="w-8 h-8 sm:w-12 sm:h-12 text-[#efc802] mb-4 transform -translate-y-4 group-hover:translate-y-0 transition-transform duration-500" />

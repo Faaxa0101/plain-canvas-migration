@@ -2,6 +2,7 @@
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
+import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import { Phone, CheckCircle2, ShieldCheck, Zap, ArrowRight, MapPin, Award, Clock, Droplets, Hammer, Construction, Sun, ThermometerSun, Building2, HardHat, Waves, Wind, Mountain, Ruler, PencilRuler, Factory, CloudRain } from 'lucide-react';
 import type { Metadata } from 'next';
@@ -13,7 +14,7 @@ const CITIES_DATA: Record<string, string> = {
     "стара-загора": "Стара Загора", "плевен": "Плевен", "сливен": "Сливен", "добрич": "Добрич",
     "шумен": "Шумен", "перник": "Перник", "хасково": "Хасково", "ямбол": "Ямбол",
     "пазарджик": "Пазарджик", "благоевград": "Благоевград", "велико-търново": "Велико Търново",
-    "враца": "Враца", "габрово": "Габрово", "विदिन": "Видин", "монтана": "Монтана",
+    "враца": "Враца", "габрово": "Габрово", "видин": "Видин", "монтана": "Монтана",
     "кюстендил": "Кюстендил", "кърджали": "Кърджали", "ловеч": "Ловеч", "силистра": "Силистра",
     "разград": "Разград", "смолян": "Смолян", "търговище": "Търговище", "дупница": "Дупница",
     "казанлък": "Казанлък", "асеновград": "Асеновград", "димитровград": "Димитровград",
@@ -53,7 +54,7 @@ const getGeneralCitySupplement = (cityName: string) => `
     <p class="mb-6">Вятърът се опитва да "вдигне" покрива чрез аеродинамична подемна сила. При <a href="/services/remont-na-pokrivi" class="text-[#efc802] font-black underline">ремонт на покриви в ${cityName}</a>, ние прилагаме засилено механично фиксиране. Всяка керемида в периферните зони се захваща със специални ветроупорни скоби. Това предотвратява "ефекта на доминото" при буря.</p>
 
     <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Химическа Устойчивост и Градска Среда</h2>
-    <p class="mb-6">В градската среда на ${cityName}, дъждовната вода често има киселинен характер поради азотните оксиди. Това изисква тенекеджийските елементи да са защитени с полимерно покритие. Стандартната поцинкована ламарина губи защитния si слой за 5-7 години. При нас цените включват материали, които не реагират с киселинните валежи.</p>
+    <p class="mb-6">В градската среда на ${cityName}, дъждовната вода често има киселинен характер поради азотните оксиди. Това изисква тенекеджийските елементи да са защитени с полимерно покритие. Стандартната поцинкована ламарина губи защитния си слой за 5-7 години. При нас цените включват материали, които не реагират с киселинните валежи.</p>
 
     <h3 class="text-2xl font-black mt-8 mb-4">Подпокривна вентилация и "Ефектът на Комина"</h3>
     <p class="mb-6">Правилно изградената вентилационна система разчита на физичния закон за конвекцията. Студеният въздух влиза през стрехата и се издига нагоре. За да работи това в ${cityName}, контралетвите трябва да са с височина минимум 50 мм. Много "майстори" използват тънки летви, което "задушава" покрива. Ирис Билд никога не прави компромис с този детайл.</p>
@@ -67,10 +68,30 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
     const cityName = getCityFromSlug(slug);
     if (!cityName) return { title: 'Градът не е намерен' };
 
+    const title = `Ремонт на Покриви ${cityName} - Професионален Екип, 15г. Гаранция`;
+    const description = `Търсите майстор за ремонт на покриви в ${cityName}? ИРИС БИЛД - хидроизолация, частичен и основен ремонт в ${cityName} с 15г. писмена гаранция. Безплатен оглед до 24 часа.`;
+    const url = `https://pokrivniteremonti.com/gradove/${slug}`;
+
     return {
-        title: `Професионален Ремонт на Покриви ${cityName} - Цени и Гаранция 15г.`,
-        description: `Търсите майстор за ремонт на покриви в ${cityName}? ИРИС БИЛД предлага професионална хидроизолация и ремонт в ${cityName} с 15г. гаранция и безплатен оглед. Най-добри цени!`,
-        keywords: [`ремонт на покриви ${cityName}`, `хидроизолация ${cityName}`, `майстори покриви ${cityName}`, `цени покриви ${cityName}`],
+        title,
+        description,
+        keywords: [`ремонт на покриви ${cityName}`, `хидроизолация ${cityName}`, `майстори покриви ${cityName}`, `покривен ремонт ${cityName}`, `частичен ремонт покриви ${cityName}`],
+        alternates: {
+            canonical: url,
+        },
+        openGraph: {
+            title,
+            description,
+            url,
+            siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
+            locale: 'bg_BG',
+            type: 'website',
+        },
+        twitter: {
+            card: 'summary_large_image',
+            title,
+            description,
+        },
     };
 }
 
@@ -92,8 +113,53 @@ export default async function CityPage({ params }: { params: any }) {
     const isPlovdiv = cityName === "Пловдив";
     const isSofia = cityName === "София";
 
+    const localBusinessSchema = {
+        "@context": "https://schema.org",
+        "@type": "RoofingContractor",
+        "@id": `https://pokrivniteremonti.com/gradove/${slug}`,
+        "name": `ИРИС БИЛД ИНЖЕНЕРИНГ - Ремонт на Покриви ${cityName}`,
+        "description": `Професионален ремонт на покриви в ${cityName}. Хидроизолация и изграждане на нови покриви с 15г. гаранция.`,
+        "url": `https://pokrivniteremonti.com/gradove/${slug}`,
+        "telephone": "+359892041499",
+        "email": "elisacvetkova@abv.bg",
+        "priceRange": "$$",
+        "hasMap": "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
+        "sameAs": ["https://maps.app.goo.gl/QryhVm8Nat2cUfjAA", "https://pokrivniteremonti.com"],
+        "areaServed": cityName,
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": cityName,
+            "addressCountry": "BG"
+        },
+        "parentOrganization": {
+            "@type": "RoofingContractor",
+            "name": "ИРИС БИЛД ИНЖЕНЕРИНГ",
+            "url": "https://pokrivniteremonti.com"
+        }
+    };
+
+    const breadcrumbSchema = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Начало", "item": "https://pokrivniteremonti.com/" },
+            { "@type": "ListItem", "position": 2, "name": "Градове", "item": "https://pokrivniteremonti.com/gradove" },
+            { "@type": "ListItem", "position": 3, "name": `Ремонт на Покриви ${cityName}`, "item": `https://pokrivniteremonti.com/gradove/${slug}` }
+        ]
+    };
+
     return (
         <div className="min-h-screen bg-slate-50">
+            <Script
+                id={`local-business-${slug}`}
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+            />
+            <Script
+                id={`breadcrumb-${slug}`}
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+            />
             <Header />
 
             <div className="pt-28 sm:pt-32 pb-12 sm:pb-20 bg-slate-900 relative overflow-hidden text-center text-white">
@@ -465,7 +531,7 @@ export default async function CityPage({ params }: { params: any }) {
                                     <li>Екип от специалисти con над 15г. опит на терен в цяла България.</li>
                                 </ul>
                                 <p>
-                                    Вижте нашите актуални <Link href="/ceni">цени за ремонт на покриви</Link> и се свържете con нас още днес за консултация. Не отлагайте защитата на дома si в {cityName}!
+                                    Вижте нашите актуални <Link href="/ceni">цени за ремонт на покриви</Link> и се свържете con нас още днес за консултация. Не отлагайте защитата на дома си в {cityName}!
                                 </p>
                             </div>
                         </div>

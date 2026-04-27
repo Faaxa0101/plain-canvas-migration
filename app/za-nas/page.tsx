@@ -1,6 +1,7 @@
 
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { 
@@ -19,6 +20,9 @@ export const metadata: Metadata = {
     title: "За Нас - ИРИС БИЛД ИНЖЕНЕРИНГ | 15+ Години Опит в Ремонт на Покриви",
     description: "Научете повече за историята и екипа на Ирис Билд Инженеринг. Над 2100 успешно завършени обекта за ремонт на покриви в цяла България с гарантирано качество.",
     keywords: ["ремонт на покриви фирма", "майстори за покриви софия", "ирис билд история", "ремонт на покриви пловдив фирма"],
+    alternates: {
+        canonical: 'https://pokrivniteremonti.com/za-nas',
+    },
 };
 
 const MAIN_CITIES = [
@@ -89,10 +93,12 @@ export default function AboutUs() {
                         </div>
                         <div className="relative">
                             <div className="absolute -inset-4 bg-[#efc802]/20 rounded-[2rem] sm:rounded-[3rem] blur-2xl sm:blur-3xl"></div>
-                            <img 
-                                src="https://i.ibb.co/PGLB631G/Gemini-Generated-Image-20mlg420mlg420ml.png" 
-                                alt="Екипът на Ирис Билд извършва ремонт на покрив" 
-                                className="relative rounded-[2rem] sm:rounded-[3rem] shadow-2xl border-4 sm:border-8 border-white object-cover aspect-[4/5]" 
+                            <Image
+                                src="https://i.ibb.co/PGLB631G/Gemini-Generated-Image-20mlg420mlg420ml.png"
+                                alt="Екипът на Ирис Билд извършва ремонт на покрив"
+                                width={600}
+                                height={750}
+                                className="relative rounded-[2rem] sm:rounded-[3rem] shadow-2xl border-4 sm:border-8 border-white object-cover aspect-[4/5]"
                             />
                             <div className="absolute -bottom-6 -left-6 sm:-bottom-10 sm:-left-10 bg-[#efc802] p-5 sm:p-8 rounded-2xl sm:rounded-3xl shadow-xl animate-fade-in">
                                 <div className="text-2xl sm:text-4xl font-black text-black">15+</div>
