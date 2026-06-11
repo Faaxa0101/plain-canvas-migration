@@ -12,6 +12,21 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://pokrivniteremonti.com/blog',
     },
+    openGraph: {
+        title: "Блог за Ремонт на Покриви - Експертни Съвети и Цени 2026 | ИРИС БИЛД",
+        description: "Над 25 професионални статии за ремонт на покриви в София, Пловдив, Варна и цяла България. Технически анализи, цени и иновации.",
+        url: 'https://pokrivniteremonti.com/blog',
+        siteName: 'Покривни Ремонти | ИРИС БИЛД',
+        locale: 'bg_BG',
+        type: 'website',
+        images: [{ url: 'https://pokrivniteremonti.com/og-image.jpg', width: 1200, height: 630, alt: 'Блог за ремонт на покриви ИРИС БИЛД' }],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: "Блог за Ремонт на Покриви | ИРИС БИЛД",
+        description: "Над 25 специализирани статии за ремонта на покриви в България.",
+        images: ['https://pokrivniteremonti.com/og-image.jpg'],
+    },
 };
 
 const POSTS = [

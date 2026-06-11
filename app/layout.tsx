@@ -44,11 +44,13 @@ export const metadata: Metadata = {
         siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
         locale: 'bg_BG',
         type: 'website',
+        images: [{ url: 'https://pokrivniteremonti.com/og-image.jpg', width: 1200, height: 630, alt: 'Ремонт на покриви - ИРИС БИЛД ИНЖЕНЕРИНГ' }],
     },
     twitter: {
         card: 'summary_large_image',
         title: "Ремонт на покриви в цяла България - ИРИС БИЛД ИНЖЕНЕРИНГ",
         description: "Качествен ремонт на покриви с гаранция в София, Пловдив, Варна и страната. Потърсете ни за безплатен оглед!",
+        images: ['https://pokrivniteremonti.com/og-image.jpg'],
     },
 };
 
@@ -72,10 +74,23 @@ export default function RootLayout({
         "priceRange": "$$",
         "foundingDate": "2011-01-01",
         "award": "Над 2100 успешно завършени обекта в цяла България",
-        "hasMap": "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "5",
+            "reviewCount": "184",
+            "bestRating": "5",
+            "worstRating": "1"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "00:00",
+            "closes": "23:59"
+        },
+        "hasMap": "https://www.google.com/maps/place/%D0%98%D1%80%D0%B8%D1%81+%D0%91%D0%B8%D0%BB%D0%B4/@42.1430512,24.7572527,17z/data=!3m1!4b1!4m6!3m5!1s0x8a4380ffc11c22b9:0x3ac8f2c333225ccd!8m2!3d42.1430512!4d24.7572527!16s%2Fg%2F11y_zkvrt4",
         "sameAs": [
             "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
-            "https://pokrivniteremonti.com"
+            "https://www.google.com/maps/place/%D0%98%D1%80%D0%B8%D1%81+%D0%91%D0%B8%D0%BB%D0%B4/@42.1430512,24.7572527,17z/data=!3m1!4b1!4m6!3m5!1s0x8a4380ffc11c22b9:0x3ac8f2c333225ccd!8m2!3d42.1430512!4d24.7572527!16s%2Fg%2F11y_zkvrt4"
         ],
         "address": {
             "@type": "PostalAddress",
@@ -170,6 +185,29 @@ export default function RootLayout({
         }
     };
 
+    const websiteJsonLd = {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "@id": "https://pokrivniteremonti.com/#website",
+        "url": "https://pokrivniteremonti.com",
+        "name": "ИРИС БИЛД ИНЖЕНЕРИНГ",
+        "description": "Професионален ремонт на покриви в цяла България с 15г. гаранция",
+        "inLanguage": "bg",
+        "publisher": {
+            "@type": "RoofingContractor",
+            "@id": "https://pokrivniteremonti.com/#organization",
+            "name": "ИРИС БИЛД ИНЖЕНЕРИНГ"
+        },
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://pokrivniteremonti.com/gradove/{search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+        }
+    };
+
     return (
         <html lang="bg">
             <body className={`${inter.variable} font-sans antialiased text-gray-800 bg-slate-50 pb-20 lg:pb-0`}>
@@ -177,6 +215,11 @@ export default function RootLayout({
                     id="json-ld"
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+                />
+                <Script
+                    id="json-ld-website"
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
                 />
                 
                 <Script src="https://www.googletagmanager.com/gtag/js?id=G-Q2VNEKS65H" strategy="afterInteractive" />

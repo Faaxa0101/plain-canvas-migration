@@ -27,6 +27,21 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://pokrivniteremonti.com/services/chastichen-remont-na-pokrivi',
     },
+    openGraph: {
+        title: "Частичен Ремонт на Покриви в Цяла България - Спешно Спиране на Течове",
+        description: "Професионален частичен ремонт на покриви с 15г. гаранция. Експертно кърпене на хидроизолация и подмяна на керемиди.",
+        url: 'https://pokrivniteremonti.com/services/chastichen-remont-na-pokrivi',
+        siteName: 'Покривни Ремонти | ИРИС БИЛД',
+        locale: 'bg_BG',
+        type: 'website',
+        images: [{ url: 'https://pokrivniteremonti.com/og-image.jpg', width: 1200, height: 630, alt: 'Частичен ремонт на покриви ИРИС БИЛД' }],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: "Частичен Ремонт на Покриви | ИРИС БИЛД",
+        description: "Кърпене на хидроизолация и подмяна на керемиди с 15г. гаранция.",
+        images: ['https://pokrivniteremonti.com/og-image.jpg'],
+    },
 };
 
 export default function PartialRepairHub() {

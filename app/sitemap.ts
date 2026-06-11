@@ -66,7 +66,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/galeria',
     '/kontakti',
     '/blog',
-    '/gradove'
+    '/gradove',
+    '/speshen-remont-na-pokrivi'
   ].map(route => ({
     url: `${baseUrl}${route}${route === '' ? '/' : ''}`,
     lastModified: new Date('2025-06-01'),
@@ -99,8 +100,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}/gradove/ремонт-на-покриви-${city}`,
     lastModified: new Date('2025-06-01'),
     changeFrequency: 'monthly' as const,
-    priority: 0.5,
+    priority: 0.8,
   }))
 
-  return [...staticPages, ...servicePages, ...partialRepairCityPages, ...blogPages, ...cityPages]
+  const speshenCityPages = cities.map(city => ({
+    url: `${baseUrl}/speshen-remont-na-pokrivi/${city}`,
+    lastModified: new Date('2025-06-01'),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
+  const remontVGradPages = cities.map(city => ({
+    url: `${baseUrl}/remont-v-grad/${city}`,
+    lastModified: new Date('2025-06-01'),
+    changeFrequency: 'monthly' as const,
+    priority: 0.6,
+  }))
+
+  return [...staticPages, ...servicePages, ...partialRepairCityPages, ...blogPages, ...cityPages, ...speshenCityPages, ...remontVGradPages]
 }

@@ -1,4 +1,3 @@
-
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Link from 'next/link';
@@ -6,6 +5,7 @@ import Script from 'next/script';
 import { notFound } from 'next/navigation';
 import { Phone, CheckCircle2, ShieldCheck, Zap, ArrowRight, MapPin, Award, Clock, Droplets, Hammer, Construction, Sun, ThermometerSun, Building2, HardHat, Waves, Wind, Mountain, Ruler, PencilRuler, Factory, CloudRain } from 'lucide-react';
 import type { Metadata } from 'next';
+import { CITY_SUPPLEMENTS } from './city-data';
 
 const PREFIX = "ремонт-на-покриви-";
 
@@ -63,6 +63,10 @@ const getGeneralCitySupplement = (cityName: string) => `
     <p class="mb-6">Разликата между професионалния ремонт и обикновеното кърпене е в детайлите. Пълната диагностика с термокамери, изчисляването на паропропускливостта и правилното натоварване са това, което ни прави лидер. Заявете своя <a href="/kontakti" class="text-[#efc802] font-black underline">безплатен оглед в ${cityName}</a> и получете експертно мнение.</p>
 `;
 
+export async function generateStaticParams() {
+    return Object.keys(CITIES_DATA).map((city) => ({ slug: `ремонт-на-покриви-${city}` }));
+}
+
 export async function generateMetadata({ params }: { params: any }): Promise<Metadata> {
     const slug = (await params).slug;
     const cityName = getCityFromSlug(slug);
@@ -86,11 +90,13 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
             siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
             locale: 'bg_BG',
             type: 'website',
+            images: [{ url: 'https://pokrivniteremonti.com/og-image.jpg', width: 1200, height: 630, alt: `Ремонт на покриви ${cityName}` }],
         },
         twitter: {
             card: 'summary_large_image',
             title,
             description,
+            images: ['https://pokrivniteremonti.com/og-image.jpg'],
         },
     };
 }
@@ -103,12 +109,47 @@ export default async function CityPage({ params }: { params: any }) {
         notFound();
     }
 
+    const citySlug = decodeURIComponent(slug).replace(PREFIX, '');
+
     const services = [
         { title: "Ремонт на Покриви", href: "/services/remont-na-pokrivi" },
         { title: "Хидроизолация", href: "/services/hidroizolacia" },
         { title: "Нови Покриви", href: "/services/novi-pokrivi" },
         { title: "Тенекеджийски услуги", href: "/services/tenekedjiiski-uslugi" }
     ];
+
+    const faqItems = [
+        {
+            q: `Колко струва ремонт на покриви в ${cityName}?`,
+            a: `Цената зависи от вида на покрива, площта и обема на щетите. При частичен ремонт в ${cityName} цените започват от 15-20 лв/кв.м, при основен ремонт – от 35 лв/кв.м. Предлагаме безплатен оглед и писмена оферта без скрити такси.`
+        },
+        {
+            q: `Колко бързо можете да направите оглед в ${cityName}?`,
+            a: `При стандартни заявки правим оглед в ${cityName} до 24 часа. При спешни аварии – течове или откъснати керемиди – реагираме до 90 минути в работни дни. Обадете се на 0892 041 499.`
+        },
+        {
+            q: `Работите ли в целия район на ${cityName} и околните села?`,
+            a: `Да, обслужваме ${cityName} и всички околни села и малки градове в региона. Имаме собствен транспорт и не начисляваме допълнителни такси за придвижване в рамките на областта.`
+        },
+        {
+            q: `Каква гаранция давате за ремонтите в ${cityName}?`,
+            a: `Предоставяме 15 години писмена гаранция с легитимен договор за всеки обект в ${cityName}. Гаранцията покрива течове, дефекти в материалите и изпълнението. Работим само с сертифицирани материали от Bramac, Tondach и General Membrane.`
+        },
+        {
+            q: `Кога е нужен основен ремонт, а кога е достатъчен частичен?`,
+            a: `Ако покривът е на повече от 25-30 години, има множество счупени керемиди или системни течове, препоръчваме основен ремонт. При единично повредени зони, локални течове или няколко счупени керемиди – частичният ремонт е по-икономичното решение. Определяме това след безплатен оглед.`
+        },
+    ];
+
+    const faqSchema = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": faqItems.map(({ q, a }) => ({
+            "@type": "Question",
+            "name": q,
+            "acceptedAnswer": { "@type": "Answer", "text": a }
+        }))
+    };
 
     const isPlovdiv = cityName === "Пловдив";
     const isSofia = cityName === "София";
@@ -123,8 +164,11 @@ export default async function CityPage({ params }: { params: any }) {
         "telephone": "+359892041499",
         "email": "elisacvetkova@abv.bg",
         "priceRange": "$$",
-        "hasMap": "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
-        "sameAs": ["https://maps.app.goo.gl/QryhVm8Nat2cUfjAA", "https://pokrivniteremonti.com"],
+        "hasMap": "https://www.google.com/maps/place/%D0%98%D1%80%D0%B8%D1%81+%D0%91%D0%B8%D0%BB%D0%B4/@42.1430512,24.7572527,17z/data=!3m1!4b1!4m6!3m5!1s0x8a4380ffc11c22b9:0x3ac8f2c333225ccd!8m2!3d42.1430512!4d24.7572527!16s%2Fg%2F11y_zkvrt4",
+        "sameAs": [
+            "https://maps.app.goo.gl/QryhVm8Nat2cUfjAA",
+            "https://www.google.com/maps/place/%D0%98%D1%80%D0%B8%D1%81+%D0%91%D0%B8%D0%BB%D0%B4/@42.1430512,24.7572527,17z/data=!3m1!4b1!4m6!3m5!1s0x8a4380ffc11c22b9:0x3ac8f2c333225ccd!8m2!3d42.1430512!4d24.7572527!16s%2Fg%2F11y_zkvrt4"
+        ],
         "areaServed": cityName,
         "address": {
             "@type": "PostalAddress",
@@ -159,6 +203,11 @@ export default async function CityPage({ params }: { params: any }) {
                 id={`breadcrumb-${slug}`}
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+            />
+            <Script
+                id={`faq-${slug}`}
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
             />
             <Header />
 
@@ -230,7 +279,7 @@ export default async function CityPage({ params }: { params: any }) {
                                             Районите като <strong>Центъра</strong>, <strong>Лозенец</strong> и <strong>Оборище</strong> се характеризират със стари тухлени сгради с гредоред. Тук <strong>ремонтът на покриви</strong> е изключително деликатен. Често се налага подмяна на цели секции от носещата конструкция, която е амортизирана от времето.
                                         </p>
                                         <p>
-                                            В тези квартали често извършваме и <Link href="/services/nadstroika-na-tavani">надстройка на тавани</Link>. Процесът включва демонтаж на стария покрив, изливане на стоманобетонен пояс за укрепване на стените и изграждане на изцяло нова, по-висока дървена конструкция. Това не само решава проблема с течовете, но и увеличава използваемата жилищна площ в сърцето на София.
+                                            В тези квартали часто извършваме и <Link href="/services/nadstroika-na-tavani">надстройка на тавани</Link>. Процесът включва демонтаж на стария покрив, изливане на стоманобетонен пояс за укрепване на стените и изграждане на изцяло нова, по-висока дървена конструкция. Това не само решава проблема с течовете, но и увеличава използваемата жилищна площ в сърцето на София.
                                         </p>
                                         <p>
                                             Логистиката в центъра е друго голямо предизвикателство. Тесните улици и липсата на паркоместа изискват перфектна организация. Ирис Билд разполага със собствена специализирана техника и скеле, което ни позволява да работим бързо и без да блокираме движението за дълго. Всеки проект в Лозенец започва с прецизен план за безопасност и извозване на строителните отпадъци до лицензирани сметища.
@@ -252,7 +301,7 @@ export default async function CityPage({ params }: { params: any }) {
                                             В райони с ново строителство като <strong>Манастирски ливади</strong>, <strong>Кръстова вада</strong> и <strong>Витоша</strong>, основните проблеми са свързани с бързото и често некачествено изпълнение на хидроизолациите на тераси и покриви. Много собственици на апартаменти в тези райони търсят <strong>ремонт на покриви</strong> само 2-3 години след предаване на сградата.
                                         </p>
                                         <p>
-                                            Ние прилагаме иновативни безшевни технологии – течна гума и полиуретанови мембрани. Тези материали са идеални за тераси, тъй като позволяват полагането на плочки директно върху тях (със съответните лепила) или остават като финишно покритие с висока износоустойчивост. Течната гума е хит в София през 2026 г., защото елиминира 100% от шевовете, откъдето обикновено започва течовете.
+                                            Ние прилагаме иновативни безшевни технологии – течна гума и полиуретанови мембрани. Тези материали са идеални за тераси, тъй като позволяват полагането на плочки директно върху тях (със съответните лепила) или остават като финишно покритие с висока износоустойчивост. Течната гума е хит в София през 2026 г., защото елиминира 100% от шевовете, откъдето обикновено започват течовете.
                                         </p>
                                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 my-12">
                                             <div className="bg-slate-50 p-8 rounded-3xl border border-slate-100 shadow-sm not-prose">
@@ -451,7 +500,7 @@ export default async function CityPage({ params }: { params: any }) {
 
                                         <h2>Процес на работа: От огледа до 15-годишната гаранция</h2>
                                         <p>
-                                            Когато се свържете con нас за град <strong>Пловдив</strong>, нашият регионален мениджър координира огледа в рамките на 24 часа. Използваме термографски камери за откриване на скрити течове в изолацията, което ни позволява да дадем точна цена без "изненади" по време на работа.
+                                            Когато се свържете се с нас за град <strong>Пловдив</strong>, нашият регионален мениджър координира огледа в рамките на 24 часа. Използваме термографски камери за откриване на скрити течове в изолацията, което ни позволява да дадем точна цена без "изненади" по време на работа.
                                         </p>
                                         <div className="bg-slate-900 p-12 rounded-[3rem] text-white my-16 not-prose">
                                             <h3 className="text-2xl font-black uppercase mb-8 border-b border-white/10 pb-4 text-[#efc802]">Нашият стандарт за Пловдив:</h3>
@@ -506,7 +555,17 @@ export default async function CityPage({ params }: { params: any }) {
                                 )}
 
                                 {!isSofia && !isPlovdiv && (
-                                    <div className="mt-12" dangerouslySetInnerHTML={{ __html: getGeneralCitySupplement(cityName) }} />
+                                    <div className="mt-12">
+                                        {CITY_SUPPLEMENTS[citySlug] ? (
+                                            <>
+                                                <h2>{CITY_SUPPLEMENTS[citySlug].heading}</h2>
+                                                <p>{CITY_SUPPLEMENTS[citySlug].para1}</p>
+                                                <p>{CITY_SUPPLEMENTS[citySlug].para2}</p>
+                                            </>
+                                        ) : (
+                                            <div dangerouslySetInnerHTML={{ __html: getGeneralCitySupplement(cityName) }} />
+                                        )}
+                                    </div>
                                 )}
 
                                 <h2>Нашите Услуги в град {cityName}</h2>
@@ -516,7 +575,7 @@ export default async function CityPage({ params }: { params: any }) {
                                 <ul>
                                     <li><strong>Основен ремонт на покриви:</strong> Пълно разкриване, почистване на кал, подмяна на скара и полагане на дифузно фолио.</li>
                                     <li><strong>Хидроизолация:</strong> Професионално газопламъчно лепене на воалит и полагане на течна гума за тераси и плоски покриви в {cityName}.</li>
-                                    <li><strong>Изграждане на нови покриви:</strong> Проектиране и монтаж на дървени и метални конструкции con висока здравина.</li>
+                                    <li><strong>Изграждане на нови покриви:</strong> Проектиране и монтаж на дървени и метални конструкции с висока здравина.</li>
                                     <li><strong>Тенекеджийски услуги:</strong> Обшиване на комини, монтаж на безшевни улуци и водосточни системи в района на {cityName}.</li>
                                 </ul>
 
@@ -528,11 +587,29 @@ export default async function CityPage({ params }: { params: any }) {
                                     <li>15 години писмена гаранция и легитимен договор.</li>
                                     <li>Директни цени от изпълнител без излишни прекупвачи.</li>
                                     <li>Собствен транспорт и скеле, което ни прави по-бързи от конкуренцията.</li>
-                                    <li>Екип от специалисти con над 15г. опит на терен в цяла България.</li>
+                                    <li>Екип от специалисти с над 15г. опит на терен в цяла България.</li>
                                 </ul>
                                 <p>
-                                    Вижте нашите актуални <Link href="/ceni">цени за ремонт на покриви</Link> и се свържете con нас още днес за консултация. Не отлагайте защитата на дома си в {cityName}!
+                                    Вижте нашите актуални <Link href="/ceni">цени за ремонт на покриви</Link> и се свържете се с нас още днес за консултация. Не отлагайте защитата на дома си в {cityName}!
                                 </p>
+
+                                <div className="not-prose mt-10 grid grid-cols-1 sm:grid-cols-3 gap-4">
+                                    <Link href={`/ремонт-на-покриви-в-${citySlug}`} className="flex flex-col gap-1 bg-slate-50 border border-slate-100 rounded-2xl p-5 hover:border-[#efc802] transition-colors">
+                                        <span className="text-xs font-black uppercase tracking-widest text-[#efc802]">Получи оферта</span>
+                                        <span className="text-sm font-black text-slate-900">Майстори за покриви в {cityName}</span>
+                                        <span className="text-xs text-slate-500">Цена до 24 часа →</span>
+                                    </Link>
+                                    <Link href={`/speshen-remont-na-pokrivi/${citySlug}`} className="flex flex-col gap-1 bg-slate-50 border border-slate-100 rounded-2xl p-5 hover:border-[#efc802] transition-colors">
+                                        <span className="text-xs font-black uppercase tracking-widest text-[#efc802]">24/7 Авария</span>
+                                        <span className="text-sm font-black text-slate-900">Спешен ремонт в {cityName}</span>
+                                        <span className="text-xs text-slate-500">Реакция до 90 мин →</span>
+                                    </Link>
+                                    <Link href={`/services/chastichen-remont-na-pokrivi/частичен-ремонт-на-покриви-${citySlug}`} className="flex flex-col gap-1 bg-slate-50 border border-slate-100 rounded-2xl p-5 hover:border-[#efc802] transition-colors">
+                                        <span className="text-xs font-black uppercase tracking-widest text-[#efc802]">Локален ремонт</span>
+                                        <span className="text-sm font-black text-slate-900">Частичен ремонт в {cityName}</span>
+                                        <span className="text-xs text-slate-500">Термографска диагностика →</span>
+                                    </Link>
+                                </div>
                             </div>
                         </div>
 
@@ -575,6 +652,30 @@ export default async function CityPage({ params }: { params: any }) {
                                 </div>
                             </div>
                         </div>
+                    </div>
+                </div>
+            </section>
+
+            <section className="py-16 sm:py-24 bg-slate-50">
+                <div className="container mx-auto px-4 max-w-4xl">
+                    <div className="text-center mb-12">
+                        <span className="inline-flex items-center gap-2 bg-[#efc802]/10 px-4 py-1.5 rounded-full text-[10px] font-black tracking-widest uppercase text-[#efc802] mb-4">Чести въпроси</span>
+                        <h2 className="text-3xl sm:text-4xl font-black uppercase tracking-tighter text-slate-900">
+                            Въпроси за Ремонт на Покриви в {cityName}
+                        </h2>
+                    </div>
+                    <div className="space-y-4">
+                        {faqItems.map(({ q, a }, i) => (
+                            <details key={i} className="group bg-white rounded-2xl border border-slate-100 shadow-sm overflow-hidden">
+                                <summary className="flex items-center justify-between p-6 cursor-pointer font-black text-slate-900 text-sm uppercase tracking-tight list-none gap-4">
+                                    <span>{q}</span>
+                                    <span className="text-[#efc802] text-xl shrink-0 group-open:rotate-45 transition-transform">+</span>
+                                </summary>
+                                <div className="px-6 pb-6 text-slate-600 font-medium text-sm leading-relaxed border-t border-slate-50 pt-4">
+                                    {a}
+                                </div>
+                            </details>
+                        ))}
                     </div>
                 </div>
             </section>

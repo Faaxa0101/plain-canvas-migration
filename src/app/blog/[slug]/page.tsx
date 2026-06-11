@@ -1055,7 +1055,7 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
     if (!post) return { title: 'Post Not Found' };
 
     return {
-        title: `${post.title} | ИРИС БИЛД БЛОГ`,
+        title: `${post.title.includes(':') ? post.title.split(':')[0].trim() : post.title.length <= 48 ? post.title : post.title.slice(0, 45).replace(/\s\S*$/, '')} | Ирис Билд`,
         description: post.description || post.title,
         alternates: {
             canonical: `https://pokrivniteremonti.com/blog/${slug}`,

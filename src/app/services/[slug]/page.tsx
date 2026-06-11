@@ -545,7 +545,7 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
     if (!service) return { title: 'Service Not Found' };
 
     return {
-        title: `${service.title} | ИРИС БИЛД`,
+        title: `${service.title.split(' - ')[0]} | Ирис Билд`,
         description: service.description,
         keywords: service.keywords,
     };

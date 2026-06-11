@@ -26,6 +26,15 @@ export default function Footer() {
                                         <a href="mailto:elisacvetkova@abv.bg" className="text-base font-black hover:text-[#efc802] transition-colors break-all">elisacvetkova@abv.bg</a>
                                     </div>
                                 </div>
+                                <div className="flex items-start gap-4">
+                                    <svg className="w-5 h-5 text-[#efc802] shrink-0 mt-1" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+                                    </svg>
+                                    <div className="text-left">
+                                        <p className="text-[10px] font-black uppercase tracking-widest mb-1 opacity-60">Последвайте ни</p>
+                                        <a href="https://www.facebook.com/sashempokrivi/?locale=bg_BG" target="_blank" rel="noopener noreferrer" className="text-base font-black hover:text-[#efc802] transition-colors">Facebook</a>
+                                    </div>
+                                </div>
                             </div>
                         </div>
 
@@ -56,6 +65,12 @@ export default function Footer() {
                                 </Link>
                                 <Link className="flex items-center gap-2 text-xs font-black hover:text-[#efc802] transition-colors uppercase tracking-tight" href="/kontakti">
                                     <ChevronRight className="w-4 h-4 text-[#efc802]" /> КОНТАКТИ
+                                </Link>
+                                <Link className="flex items-center gap-2 text-xs font-black hover:text-[#efc802] transition-colors uppercase tracking-tight" href="/speshen-remont-na-pokrivi">
+                                    <ChevronRight className="w-4 h-4 text-[#efc802]" /> СПЕШЕН РЕМОНТ
+                                </Link>
+                                <Link className="flex items-center gap-2 text-xs font-black hover:text-[#efc802] transition-colors uppercase tracking-tight" href="/services/chastichen-remont-na-pokrivi">
+                                    <ChevronRight className="w-4 h-4 text-[#efc802]" /> ЧАСТИЧЕН РЕМОНТ
                                 </Link>
                             </div>
                         </div>

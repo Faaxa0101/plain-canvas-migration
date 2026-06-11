@@ -11,6 +11,21 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://pokrivniteremonti.com/ceni',
     },
+    openGraph: {
+        title: "Цена за Ремонт на Покрив 2026 - София, Варна, Бургас | ИРИС БИЛД",
+        description: "Вижте нашите актуални цени за ремонт на покриви, хидроизолация и изграждане на нови покриви в цяла България. Най-добро съотношение цена-качество с гаранция.",
+        url: 'https://pokrivniteremonti.com/ceni',
+        siteName: 'Покривни Ремонти | ИРИС БИЛД',
+        locale: 'bg_BG',
+        type: 'website',
+        images: [{ url: 'https://pokrivniteremonti.com/og-image.jpg', width: 1200, height: 630, alt: 'Цени за ремонт на покриви ИРИС БИЛД' }],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: "Цена за Ремонт на Покрив 2026 | ИРИС БИЛД",
+        description: "Актуални цени за ремонт на покриви и хидроизолация в цяла България.",
+        images: ['https://pokrivniteremonti.com/og-image.jpg'],
+    },
 };
 
 export default function Ceni() {

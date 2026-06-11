@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import { Phone, Mail, MapPin, Clock, ShieldCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: "Контакти за ремонт на покриви София, Варна, Бургас - Безплатен оглед",
+    title: "Контакти | Безплатен оглед | Ирис Билд",
     description: "Свържете се con нас за безплатен оглед и оферта за ремонт на покриви в София, Варна, Бургас, Пловдив, Благоевград, Шумен и Враца. Работим 24/7.",
     keywords: [
         "ремонт на покриви контакти", 

@@ -615,6 +615,10 @@ function getRelatedPosts(currentSlug: string, count = 3): Array<{ slug: string; 
     return [...sameCategory, ...otherCategory].slice(0, count);
 }
 
+export async function generateStaticParams() {
+    return Object.keys(BLOG_POSTS).map((slug) => ({ slug }));
+}
+
 export async function generateMetadata({ params }: { params: any }): Promise<Metadata> {
     const { slug } = await params;
     const post = BLOG_POSTS[slug];

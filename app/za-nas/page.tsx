@@ -23,6 +23,21 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://pokrivniteremonti.com/za-nas',
     },
+    openGraph: {
+        title: "За Нас - ИРИС БИЛД ИНЖЕНЕРИНГ | 15+ Години Опит в Ремонт на Покриви",
+        description: "Научете повече за историята и екипа на Ирис Билд Инженеринг. Над 2100 успешно завършени обекта за ремонт на покриви в цяла България с гарантирано качество.",
+        url: 'https://pokrivniteremonti.com/za-nas',
+        siteName: 'Покривни Ремонти | ИРИС БИЛД',
+        locale: 'bg_BG',
+        type: 'website',
+        images: [{ url: 'https://pokrivniteremonti.com/og-image.jpg', width: 1200, height: 630, alt: 'ИРИС БИЛД - Ремонт на покриви' }],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: "За Нас - ИРИС БИЛД | 15+ Години Опит",
+        description: "Над 2100 успешно завършени обекта за ремонт на покриви в цяла България.",
+        images: ['https://pokrivniteremonti.com/og-image.jpg'],
+    },
 };
 
 const MAIN_CITIES = [

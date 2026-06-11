@@ -11,6 +11,21 @@ export const metadata: Metadata = {
     alternates: {
         canonical: 'https://pokrivniteremonti.com/kontakti',
     },
+    openGraph: {
+        title: "Контакти - ИРИС БИЛД ИНЖЕНЕРИНГ | Безплатен Оглед",
+        description: "Свържете се с нас за безплатен оглед и оферта за ремонт на покрив. Обслужваме София и цялата страна 24/7. Професионално качество с гаранция.",
+        url: 'https://pokrivniteremonti.com/kontakti',
+        siteName: 'Покривни Ремонти | ИРИС БИЛД',
+        locale: 'bg_BG',
+        type: 'website',
+        images: [{ url: 'https://pokrivniteremonti.com/og-image.jpg', width: 1200, height: 630, alt: 'Контакти ИРИС БИЛД' }],
+    },
+    twitter: {
+        card: 'summary_large_image',
+        title: "Контакти - ИРИС БИЛД | Безплатен Оглед",
+        description: "Свържете се за безплатен оглед на покрив. 24/7 реакция в цяла България.",
+        images: ['https://pokrivniteremonti.com/og-image.jpg'],
+    },
 };
 
 export default function Contacts() {
