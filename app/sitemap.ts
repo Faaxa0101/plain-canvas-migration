@@ -1,4 +1,3 @@
-
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'moje-li-da-se-smenia-pokriv-dokato-se-jivee-v-kyshtata',
     'remont-na-pokrivi-sofia-expert-guide-2026',
     'remont-na-pokrivi-plovdiv-expert-guide-2026',
     'chastichen-remont-na-pokrivi-plovdiv-technical-guide',
