@@ -14,6 +14,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'kolko-vreme-otnema-remont-na-pokriv-sofia',
+    'remont-na-pokrivi-v-centura-na-sofia-predizvikatelstva',
     'moje-li-da-se-smenia-pokriv-dokato-se-jivee-v-kyshtata',
     'remont-na-pokrivi-sofia-expert-guide-2026',
     'remont-na-pokrivi-plovdiv-expert-guide-2026',

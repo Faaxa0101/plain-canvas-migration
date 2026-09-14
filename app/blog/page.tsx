@@ -7,14 +7,14 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
     title: "Блог за Ремонт на Покриви - Експертни Съвети и Цени 2026 | ИРИС БИЛД",
-    description: "Над 28 професионални статии за ремонт на покриви в София, Пловдив, Варна и цяла България. Технически анализи, цени и иновации.",
+    description: "Над 30 професионални статии за ремонт на покриви в София, Пловдив, Варна и цяла България. Технически анализи, цени и иновации.",
     keywords: ["блог ремонт на покриви", "съвети за покрив", "цени покриви 2026", "хидроизолация съвети", "майстор покриви пловдив", "ремонт на покриви софия блог"],
     alternates: {
         canonical: 'https://pokrivniteremonti.com/blog',
     },
     openGraph: {
         title: "Блог за Ремонт на Покриви - Експертни Съвети и Цени 2026 | ИРИС БИЛД",
-        description: "Над 28 професионални статии за ремонт на покриви in София, Пловдив, Варна и цяла България. Технически анализи, цени и иновации.",
+        description: "Над 30 професионални статии за ремонт на покриви in София, Пловдив, Варна и цяла България. Технически анализи, цени и иновации.",
         url: 'https://pokrivniteremonti.com/blog',
         siteName: 'Покривни Ремонти | ИРИС БИЛД',
         locale: 'bg_BG',
@@ -24,12 +24,14 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: "Блог за Ремонт на Покриви | ИРИС БИЛД",
-        description: "Над 28 специализирани статии за ремонта на покриви в България.",
+        description: "Над 30 специализирани статии за ремонта на покриви в България.",
         images: ['https://pokrivniteremonti.com/og-image.jpg'],
     },
 };
 
 const POSTS = [
+    { slug: 'kolko-vreme-otnema-remont-na-pokriv-sofia', title: 'Колко време отнема ремонтът на покрив в София: Пълен график на процеса', excerpt: 'Разберете точно колко време отнема ремонтът на вашия покрив в София. Детайлен график по дни и влиянието на софийския климат.', date: '7 Септември, 2026', category: 'Съвети', readTime: '15 мин', image: 'https://i.ibb.co/HDR4pdgT/2020-4.jpg' },
+    { slug: 'remont-na-pokrivi-v-centura-na-sofia-predizvikatelstva', title: 'Ремонт на покриви в Центъра на София: Специфики, разрешителни и логистика', excerpt: 'Предизвикателствата при ремонт на покриви в историческия център на София. Информация за разрешителни и работа в тесни пространства.', date: '14 Септември, 2026', category: 'Експертен анализ', readTime: '18 мин', image: 'https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg' },
     { slug: 'moje-li-da-se-smenia-pokriv-dokato-se-jivee-v-kyshtata', title: 'Може ли да се сменя покрив, докато се живее в къщата?', excerpt: 'Живеенето в дома по време на мащабен ремонт е възможно, но изисква специфичен инженерингов протокол. Вижте как го правим.', date: '28 Юли, 2026', category: 'Съвети', readTime: '25 мин', image: 'https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg' },
     { slug: 'remont-na-pokrivi-sofia-expert-guide-2026', title: 'Ремонт на покриви София: Пълно ръководство за 2026 – Цени и Технологии', excerpt: 'Търсите ремонт на покриви в София? Вижте най-изчерпателното ръководство за столичния пазар – от Лозенец до Младост.', date: '15 Март, 2026', category: 'Ремонт на покриви', readTime: '9 мин', image: 'https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg' },
     { slug: 'remont-na-pokrivi-plovdiv-expert-guide-2026', title: 'Ремонт на покриви Пловдив: Пълно техническо ръководство за 2026', excerpt: 'Пловдив изисква специфичен подход към покривите поради екстремните температури. Пълен технически анализ.', date: '20 Март, 2026', category: 'Ремонт на покриви', readTime: '9 мин', image: 'https://i.ibb.co/KzLfcJFg/2020-5.jpg' },
@@ -45,7 +47,7 @@ const POSTS = [
     { slug: 'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim', title: 'Ремонт на покриви след градушка: Първи стъпки и диагностика', excerpt: 'Как да откриете скрити повреди по керемидите след силна градушка. Аварийни мерки.', date: '29 Март, 2026', category: 'Аварии', readTime: '7 мин', image: 'https://i.ibb.co/KcYxCzr0/2021-2.jpg' },
     { slug: 'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino', title: 'Как да спрем теч от покрива временно и трайно: Ръководство', excerpt: 'Практически съвети за спешно спиране на теч до пристигане на професионалния екип.', date: '30 Март, 2026', category: 'Ръководство', readTime: '8 мин', image: 'https://i.ibb.co/HDR4pdgT/2020-4.jpg' },
     { slug: 'sravnenie-na-keremidi-bramac-tondach-ili-kebe', title: 'Сравнение на керемиди: Bramac, Tondach или Kebe?', excerpt: 'Кой материал е най-подходящ за вашия бюджет и климатичен район в България.', date: '31 Март, 2026', category: 'Материали', readTime: '9 мин', image: 'https://i.ibb.co/Q72784KJ/2021-3.jpg' },
-    { slug: 'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia', title: 'Как да изберем майстор за ремонт на покриви в София?', excerpt: 'Критерии за качество, проверка на референции и значението на писмения договор.', date: '1 Април, 2026', category: 'Съвети', readTime: '7 мин', image: 'https://i.ibb.co/KzLfcJFg/2020-5.jpg' },
+    { slug: 'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia', title: 'Как да изберем майстор за ремонт на покриви in София?', excerpt: 'Критерии за качество, проверка на референции и значението на писмения договор.', date: '1 Април, 2026', category: 'Съвети', readTime: '7 мин', image: 'https://i.ibb.co/KzLfcJFg/2020-5.jpg' },
     { slug: 'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame', title: 'Цени за ремонт на покриви 2026: Прогнози и фактори', excerpt: 'Анализ на пазара на строителни материали и труд за новия сезон.', date: '2 Април, 2026', category: 'Цени', readTime: '8 мин', image: 'https://i.ibb.co/HDnbktB7/remont-pokrivi-a21.jpg' },
     { slug: 'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv', title: 'Предимства на металните керемиди при изграждане на покрив', excerpt: 'Защо металните системи са хит при надстройка на тавани и леки конструкции.', date: '3 Април, 2026', category: 'Материали', readTime: '7 мин', image: 'https://i.ibb.co/6RHzczVT/remont-pokrivi-a22.jpg' },
     { slug: 'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma', title: 'Хидроизолация на покриви: Защо е жизненоважна за дома?', excerpt: 'Влагата като тихият разрушител на бетона и арматурата. Как да я спрем навреме.', date: '4 Април, 2026', category: 'Хидроизолация', readTime: '8 мин', image: 'https://i.ibb.co/pvXVDNL2/remont-pokrivi-a23.jpg' },
@@ -73,7 +75,7 @@ export default function BlogPage() {
                         Блог и Технически Съвети за Покриви
                     </h1>
                     <p className="text-slate-400 text-sm sm:text-lg font-medium max-w-2xl mx-auto leading-relaxed">
-                        Над 28 специализирани статии за ремонта на покриви в България – от цени до детайлни технически анализи и иновации.
+                        Над 30 специализирани статии за ремонта на покриви в България – от цени до детайлни технически анализи и иновации.
                     </p>
                 </div>
             </div>
