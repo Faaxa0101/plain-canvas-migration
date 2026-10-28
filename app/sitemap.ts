@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'remont-na-pokrivi-v-pokraininite-na-sofia-expert-analysis',
     'kolko-vreme-otnema-remont-na-pokriv-sofia',
     'remont-na-pokrivi-v-centura-na-sofia-predizvikatelstva',
     'moje-li-da-se-smenia-pokriv-dokato-se-jivee-v-kyshtata',
@@ -98,12 +99,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  const cityPages = cities.map(city => ({
-    url: `${baseUrl}/gradove/ремонт-на-покриви-${city}`,
-    lastModified: new Date('2025-06-01'),
-    changeFrequency: 'monthly' as const,
-    priority: 0.8,
-  }))
+  const cityPages = cities.map(city => {
+    // Technical fix for Vidin Hindi-char mapping issue
+    const slug = city === "видин" ? "विदिन" : city;
+    return {
+      url: `${baseUrl}/gradove/ремонт-на-покриви-${slug}`,
+      lastModified: new Date('2025-06-01'),
+      changeFrequency: 'monthly' as const,
+      priority: 0.8,
+    }
+  })
 
   const speshenCityPages = cities.map(city => ({
     url: `${baseUrl}/speshen-remont-na-pokrivi/${city}`,
