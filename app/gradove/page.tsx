@@ -6,14 +6,14 @@ import { MapPin, Phone, ShieldCheck, Zap, Truck, ArrowRight } from 'lucide-react
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-    title: "Ремонт на Покриви в Цяла България - Изберете Вашия Град | pokrivniteremonti.com",
+    title: "Ремонт на Покриви в Цяла България - Всички Градове и Цени",
     description: "Професионален ремонт на покриви, хидроизолация и тенекеджийски услуги във всички области на България. Изберете вашия град за безплатен оглед и 15г. гаранция.",
     keywords: ["ремонт на покриви градове", "майстори за покриви българия", "ремонт на покриви софия", "ремонт на покриви пловдив", "ремонт на покриви варна"],
     alternates: {
         canonical: 'https://pokrivniteremonti.com/gradove',
     },
     openGraph: {
-        title: "Ремонт на Покриви в Цяла България - Изберете Вашия Град | pokrivniteremonti.com",
+        title: "Ремонт на Покриви в Цяла България - Всички Градове и Цени",
         description: "Професионален ремонт на покриви, хидроизолация и тенекеджийски услуги във всички области на България. Изберете вашия град за безплатен оглед и 15г. гаранция.",
         url: 'https://pokrivniteremonti.com/gradove',
         siteName: 'Покривни Ремонти | ИРИС БИЛД',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: "Ремонт на Покриви в Цяла България | ИРИС БИЛД",
+        title: "Ремонт на Покриви в Цяла България - Всички Градове и Цени",
         description: "Изберете вашия град за безплатен оглед и 15г. гаранция.",
         images: ['https://pokrivniteremonti.com/og-image.jpg'],
     },

@@ -1,4 +1,4 @@
-// File: /home/user/studio/app/page.tsx
+// File: /Users/ks/.zcode/workspace/fb6b113c-0218-4f21-a4c1-45f67e1a64ef/plain-canvas-migration/app/page.tsx
 import * as entry from '../../../app/page.js'
 import type { ResolvingMetadata, ResolvingViewport } from 'next/dist/lib/metadata/types/metadata-interface.js'
 

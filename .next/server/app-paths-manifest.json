@@ -1,3 +1,22 @@
 {
-  "/page": "app/page.js"
+  "/_not-found/page": "app/_not-found/page.js",
+  "/robots.txt/route": "app/robots.txt/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/page": "app/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/ceni/page": "app/ceni/page.js",
+  "/gradove/page": "app/gradove/page.js",
+  "/kontakti/page": "app/kontakti/page.js",
+  "/remont/page": "app/remont/page.js",
+  "/blog/[slug]/page": "app/blog/[slug]/page.js",
+  "/services/chastichen-remont-na-pokrivi/page": "app/services/chastichen-remont-na-pokrivi/page.js",
+  "/remont-v-grad/[grad]/page": "app/remont-v-grad/[grad]/page.js",
+  "/gradove/[slug]/page": "app/gradove/[slug]/page.js",
+  "/services/chastichen-remont-na-pokrivi/[slug]/page": "app/services/chastichen-remont-na-pokrivi/[slug]/page.js",
+  "/za-nas/page": "app/za-nas/page.js",
+  "/services/page": "app/services/page.js",
+  "/services/[slug]/page": "app/services/[slug]/page.js",
+  "/speshen-remont-na-pokrivi/page": "app/speshen-remont-na-pokrivi/page.js",
+  "/speshen-remont-na-pokrivi/[grad]/page": "app/speshen-remont-na-pokrivi/[grad]/page.js",
+  "/galeria/page": "app/galeria/page.js"
 }

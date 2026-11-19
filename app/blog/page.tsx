@@ -6,14 +6,14 @@ import { Calendar, User, ArrowRight, Clock } from 'lucide-react';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-    title: "Блог за Ремонт на Покриви - Експертни Съвети и Цени 2026 | ИРИС БИЛД",
+    title: "Блог за Ремонт на Покриви - Експертни Съвети и Цени 2026",
     description: "Над 30 професионални статии за ремонт на покриви в София, Пловдив, Варна и цяла България. Технически анализи, цени и иновации.",
     keywords: ["блог ремонт на покриви", "съвети за покрив", "цени покриви 2026", "хидроизолация съвети", "майстор покриви пловдив", "ремонт на покриви софия блог"],
     alternates: {
         canonical: 'https://pokrivniteremonti.com/blog',
     },
     openGraph: {
-        title: "Блог за Ремонт на Покриви - Експертни Съвети и Цени 2026 | ИРИС БИЛД",
+        title: "Блог за Ремонт на Покриви - Експертни Съвети и Цени 2026",
         description: "Над 30 професионални статии за ремонт на покриви in София, Пловдив, Варна и цяла България. Технически анализи, цени и иновации.",
         url: 'https://pokrivniteremonti.com/blog',
         siteName: 'Покривни Ремонти | ИРИС БИЛД',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: "Блог за Ремонт на Покриви | ИРИС БИЛД",
+        title: "Блог за Ремонт на Покриви",
         description: "Над 30 специализирани статии за ремонта на покриви в България.",
         images: ['https://pokrivniteremonti.com/og-image.jpg'],
     },

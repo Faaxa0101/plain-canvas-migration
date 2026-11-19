@@ -72,8 +72,8 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
     const cityName = getCityFromSlug(slug);
     if (!cityName) return { title: 'Градът не е намерен' };
 
-    const title = `Ремонт на Покриви ${cityName} - Професионален Екип, 15г. Гаранция`;
-    const description = `Търсите майстор за ремонт на покриви в ${cityName}? ИРИС БИЛД - хидроизолация, частичен и основен ремонт в ${cityName} с 15г. писмена гаранция. Безплатен оглед до 24 часа.`;
+    const title = `Ремонт на Покриви ${cityName} - Цени 2026, 15г. Гаранция`;
+    const description = `Търсите майстор за ремонт на покриви в ${cityName}? ИРИС БИЛД - актуални цени, хидроизолация, частичен и основен ремонт в ${cityName} с 15г. писмена гаранция. Безплатен оглед до 24 часа.`;
     const url = `https://pokrivniteremonti.com/gradove/${slug}`;
 
     return {

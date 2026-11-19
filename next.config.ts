@@ -10,6 +10,27 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Legacy pre-Next.js static pages still shown by Google (GSC data) — preserve equity
+      {
+        source: '/remont-pokrivi.html',
+        destination: '/services/remont-na-pokrivi',
+        statusCode: 301,
+      },
+      {
+        source: '/kontakti.html',
+        destination: '/kontakti',
+        statusCode: 301,
+      },
+      {
+        source: '/ceni-pokrivi.html',
+        destination: '/ceni',
+        statusCode: 301,
+      },
+      {
+        source: '/galeria-pokrivi.html',
+        destination: '/galeria',
+        statusCode: 301,
+      },
       {
         source: '/remont',
         destination: '/za-nas',

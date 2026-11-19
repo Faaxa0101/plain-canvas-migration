@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: "Частичен Ремонт на Покриви | ИРИС БИЛД",
+        title: "Частичен Ремонт на Покриви - Цени и Етапи",
         description: "Кърпене на хидроизолация и подмяна на керемиди с 15г. гаранция.",
         images: ['https://pokrivniteremonti.com/og-image.jpg'],
     },

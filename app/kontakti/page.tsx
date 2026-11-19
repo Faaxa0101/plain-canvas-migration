@@ -5,14 +5,14 @@ import type { Metadata } from 'next';
 import { Phone, Mail, MapPin, Clock, ShieldCheck } from 'lucide-react';
 
 export const metadata: Metadata = {
-    title: "Контакти - ИРИС БИЛД ИНЖЕНЕРИНГ | Безплатен Оглед",
+    title: "Контакти | Безплатен Оглед до 24 часа",
     description: "Свържете се с нас за безплатен оглед и оферта за ремонт на покрив. Обслужваме София и цялата страна 24/7. Професионално качество с гаранция.",
     keywords: ["ремонт на покриви контакти", "безплатен оглед покрив", "майстор покриви телефон", "ремонт на покриви софия контакти"],
     alternates: {
         canonical: 'https://pokrivniteremonti.com/kontakti',
     },
     openGraph: {
-        title: "Контакти - ИРИС БИЛД ИНЖЕНЕРИНГ | Безплатен Оглед",
+        title: "Контакти | Безплатен Оглед до 24 часа",
         description: "Свържете се с нас за безплатен оглед и оферта за ремонт на покрив. Обслужваме София и цялата страна 24/7. Професионално качество с гаранция.",
         url: 'https://pokrivniteremonti.com/kontakti',
         siteName: 'Покривни Ремонти | ИРИС БИЛД',
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: "Контакти - ИРИС БИЛД | Безплатен Оглед",
+        title: "Контакти | Безплатен Оглед",
         description: "Свържете се за безплатен оглед на покрив. 24/7 реакция в цяла България.",
         images: ['https://pokrivniteremonti.com/og-image.jpg'],
     },
