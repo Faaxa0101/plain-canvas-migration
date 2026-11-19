@@ -13,7 +13,7 @@ const nextConfig: NextConfig = {
       {
         source: '/remont',
         destination: '/za-nas',
-        permanent: true,
+        statusCode: 301,
       },
       {
         source: '/og-image.jpg',
