@@ -10,6 +10,24 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Removed blog posts (deleted from code before migration; still 404 in sitemap history) → blog index
+      { source: '/blog/montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria', destination: '/blog', statusCode: 301 },
+      { source: '/blog/solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia', destination: '/blog', statusCode: 301 },
+      { source: '/blog/remont-na-pokrivi-sled-gradushka-kakvo-da-pravim', destination: '/blog', statusCode: 301 },
+      { source: '/blog/kak-da-sprem-tech-ot-pokriva-vremenno-i-traino', destination: '/blog', statusCode: 301 },
+      { source: '/blog/sravnenie-na-keremidi-bramac-tondach-ili-kebe', destination: '/blog', statusCode: 301 },
+      { source: '/blog/kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia', destination: '/blog', statusCode: 301 },
+      { source: '/blog/ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame', destination: '/blog', statusCode: 301 },
+      { source: '/blog/predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv', destination: '/blog', statusCode: 301 },
+      { source: '/blog/hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma', destination: '/blog', statusCode: 301 },
+      { source: '/blog/poddrujka-na-pokriva-prez-zimata-ledeni-visulki', destination: '/blog', statusCode: 301 },
+      { source: '/blog/kak-letnite-jegi-vliiat-na-pokriva', destination: '/blog', statusCode: 301 },
+      { source: '/blog/zashtita-na-pokriva-ot-silni-vetrove-i-buri', destination: '/blog', statusCode: 301 },
+      { source: '/blog/pochistvane-na-ulutzi-esen-vajnost', destination: '/blog', statusCode: 301 },
+      { source: '/blog/proletna-inspektziia-na-pokriva-spisuk', destination: '/blog', statusCode: 301 },
+      { source: '/blog/bitumni-shindli-vs-metalni-keremidi-sravnenie', destination: '/blog', statusCode: 301 },
+      // Corrupted Devanagari slug (old sitemap bug, page never existed) → correct Cyrillic URL
+      { source: '/gradove/%D1%80%D0%B5%D0%BC%D0%BE%D0%BD%D1%82-%D0%BD%D0%B0-%D0%BF%D0%BE%D0%BA%D1%80%D0%B8%D0%B2%D0%B8-%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A4%BF%E0%A4%A8', destination: '/gradove/ремонт-на-покриви-видин', statusCode: 301 },
       // Legacy pre-Next.js static pages still shown by Google (GSC data) — preserve equity
       {
         source: '/remont-pokrivi.html',

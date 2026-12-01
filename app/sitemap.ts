@@ -27,21 +27,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     'inovacii-v-remonta-na-pokrivi-dronove-i-izkustven-intelekt',
     'smart-materiali-za-pokrivi-nano-tehnologii-i-samovyzstanoviavane',
     'ekologichni-inovacii-v-remonta-na-pokrivi-zeleni-reshenia',
-    'montaj-i-poddrujka-na-pokrivni-prozorci-velux-v-bulgaria',
-    'solarni-paneli-vyrhu-pokriva-montaj-i-hidroizolacia',
-    'remont-na-pokrivi-sled-gradushka-kakvo-da-pravim',
-    'kak-da-sprem-tech-ot-pokriva-vremenno-i-traino',
-    'sravnenie-na-keremidi-bramac-tondach-ili-kebe',
-    'kak-da-izberem-maistor-za-remont-na-pokrivi-v-sofia',
-    'ceni-za-remont-na-pokrivi-2026-kakvo-da-ochakvame',
-    'predimstva-na-metalnite-keremidi-izgrajdane-na-pokriv',
-    'hidroizolacia-na-pokrivi-zashto-e-vajna-za-doma',
-    'poddrujka-na-pokriva-prez-zimata-ledeni-visulki',
-    'kak-letnite-jegi-vliiat-na-pokriva',
-    'zashtita-na-pokriva-ot-silni-vetrove-i-buri',
-    'pochistvane-na-ulutzi-esen-vajnost',
-    'proletna-inspektziia-na-pokriva-spisuk',
-    'bitumni-shindli-vs-metalni-keremidi-sravnenie',
     'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki',
     'hidroizolacia-plovdiv-expert-guide-2026',
     'hidroizolacia-shumen-expert-guide-2026'
@@ -100,8 +85,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }))
 
   const cityPages = cities.map(city => {
-    // Technical fix for Vidin Hindi-char mapping issue
-    const slug = city === "видин" ? "विदिन" : city;
+    // Use the real Cyrillic city slug (previous Devanagari variant 404s)
+    const slug = city;
     return {
       url: `${baseUrl}/gradove/ремонт-на-покриви-${slug}`,
       lastModified: new Date('2025-06-01'),
