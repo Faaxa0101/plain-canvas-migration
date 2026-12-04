@@ -449,6 +449,63 @@ const BLOG_POSTS: Record<string, any> = {
             <p class="mb-6">Два са критичните периода в Шумен. Пролетта - когато снегът се е стопил и виждате дали зимата е оставила следи. Това е идеалното време за профилактичен оглед. И есента преди зимата - когато всяка незапечатана пукнатина ще задържи вода, тя ще замръзне и ще разшири дефекта три пъти. Заявете ${TECH_LINKS.contact} в Шумен - нашият екип е в региона и реагира в рамките на 24 часа. Писмената гаранция от 15 години Ви дава сигурност. </p>
         `
     },
+    'keremidi-tondach-bramac-kebe-sravnenie': {
+        title: 'Керемиди Тондах, Брамак или Кебе: Сравнение и Мнения 2026',
+        category: 'Материали',
+        date: '4 Декември, 2026',
+        isoDate: '2026-12-04',
+        readTime: '12 мин',
+        image: 'https://i.ibb.co/zVCMzJ0Y/remont-pokrivi-a2.jpg',
+        description: 'Керемиди Тондах, Брамак или Кебе – кои са по-добри? Честно сравнение: произход, цени, размери, цветове, мнения и за кой покрив е подходяща всяка марка.',
+        content: `
+            <p class="text-xl font-bold text-slate-900 mb-8 leading-relaxed">Кои керемиди са по-добри – Тондах, Брамак или Кебе? Краткият отговор: и трите марки правят покрив, който издържа десетилетия, когато са монтирани правилно. Тондах и Брамак са австрийски марки от групата Wienerberger с по-висок ценови клас и много богата гама аксесоари, а Кебе е гръцки производител с най-достъпното съотношение цена-качество. Изборът зависи от бюджета, наклона и архитектурата на покрива – по-долу сравняваме трите марки по критериите, които наистина имат значение при ${TECH_LINKS.repair}.</p>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Трите марки накратко</h2>
+            <ul class="space-y-3 mb-8 list-none pl-0">
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black mt-1">●</span><div><strong class="text-slate-900">Тондах (Tondach)</strong> – австрийска марка от групата Wienerberger с дълга традиция в глинените керемиди. Силни страни: стабилна форма, богата цветова гама и пълен набор аксесоари. Класически избор за представителни и реновирани сгради.</div></li>
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black mt-1">●</span><div><strong class="text-slate-900">Брамак (Bramac)</strong> – също част от групата Wienerberger. Известна с профилните (интерлокиращи) керемиди и прецизната геометрия на системата – керемиди, аксесоари и монтажни детайли от един производител.</div></li>
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black mt-1">●</span><div><strong class="text-slate-900">Кебе (Kebe)</strong> – гръцки производител на бетонни интерлокиращи керемиди. Популярни в България заради достъпната цена, здравината и добрия избор за големи скатни площи.</div></li>
+            </ul>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Сравнение по критерии</h2>
+            <div class="overflow-x-auto mb-8">
+                <table class="w-full text-sm border-collapse">
+                    <thead><tr class="bg-slate-900 text-white"><th class="p-3 text-left">Критерий</th><th class="p-3 text-left">Тондах</th><th class="p-3 text-left">Брамак</th><th class="p-3 text-left">Кебе</th></tr></thead>
+                    <tbody>
+                        <tr class="border-b border-slate-200"><td class="p-3 font-bold">Произход</td><td class="p-3">Австрия (Wienerberger)</td><td class="p-3">Австрия (Wienerberger)</td><td class="p-3">Гърция</td></tr>
+                        <tr class="border-b border-slate-200 bg-slate-50"><td class="p-3 font-bold">Материал</td><td class="p-3">Глина и бетон</td><td class="p-3">Бетон / профилни системи</td><td class="p-3">Бетон (интерлокиращи)</td></tr>
+                        <tr class="border-b border-slate-200"><td class="p-3 font-bold">Ценови клас</td><td class="p-3">Среден – висок</td><td class="p-3">Среден</td><td class="p-3">Достъпен</td></tr>
+                        <tr class="border-b border-slate-200 bg-slate-50"><td class="p-3 font-bold">Гама аксесоари</td><td class="p-3">Много богата</td><td class="p-3">Много богата (пълна система)</td><td class="p-3">Добра</td></tr>
+                        <tr class="border-b border-slate-200"><td class="p-3 font-bold">Подходяща за</td><td class="p-3">Класика, реновации</td><td class="p-3">Модерни скатни покриви</td><td class="p-3">Бюджет и големи площи</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Керемиди Тондах – мнения и особености</h2>
+            <p class="mb-6">Тондах е марката, която майсторите в България свързват с класическия вид на покрива. Глинените керемиди имат естествен цвят, който не избледнява като боядисаните повърхности, а профилната система позволява прецизно оформяне на било, долини и ръбове. При ремонт на съществуващ покрив предимство е, че се намират съвместими керемиди за стари модели – нещо, което при по-непознати марки често е проблем.</p>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Керемиди Брамак – мнения и особености</h2>
+            <p class="mb-6">Брамак залага на системата: керемида, аксесоар и монтажен детайл от един производител. Точното съединение между отделните елементи е това, което прави покрива устойчив на вятър и дъжд – особено при по-сложни архитектури с много долини и капандури. Профилните керемиди са по-лесни за нареждане, което намалява риска от грешки при монтаж и скъсява срока на работа.</p>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Керемиди Кебе – „гръцките керемиди“</h2>
+            <p class="mb-6">Кебе е най-търсената марка в бюджетния сегмент и това не е случайно. Бетонните интерлокиращи керемиди на Кебе са тежки и здрави, устойчиви на градушка и лесни за поддръжка. Ако питате „кебе керемиди – добри ли са?“, честният отговор е: за стандартен скатен покрив с нормален бюджет това е надежден избор, който при правилен монтаж изкарва пълния си експлоатационен срок. Размерите и цветовете варират по модели – точните размери, тегло и налични цветове се потвърждават по мостра при оглед, а не по снимка в интернет.</p>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">„Мнения“ – какво наистина има значение</h2>
+            <p class="mb-6">В интернет ще намерите всякакви мнения за всяка марка – от „най-добрите“ до „не струват“. Професионалната оценка се прави по други критерии:</p>
+            <ul class="space-y-3 mb-8 list-none pl-0">
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black mt-1">✓</span><div><strong class="text-slate-900">Геометрията на партидата</strong> – криви керемиди от лош склад не се оправят от марката.</div></li>
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black mt-1">✓</span><div><strong class="text-slate-900">Наличността на аксесоари</strong> – без оригинални била, капаци и долини „системата“ не е система.</div></li>
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black mt-1">✓</span><div><strong class="text-slate-900">Монтажът</strong> – над 80% от проблемите, които виждаме при огледи, са от монтаж, а не от керемидата.</div></li>
+                <li class="flex gap-3 items-start"><span class="text-[#efc802] font-black mt-1">✓</span><div><strong class="text-slate-900">Гаранцията на изпълнителя</strong> – при нас 15 години писмена гаранция покрива труда и детайлите, независимо от избраната марка.</div></li>
+            </ul>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Кои керемиди за кой покрив?</h2>
+            <p class="mb-6">Практическото правило от нашия опит: <strong>Кебе</strong> – за проекти с ясен бюджет и прости скатни покриви; <strong>Брамак</strong> – за модерни покриви със сложна геометрия, където системата от детайли е решаваща; <strong>Тондах</strong> – за класическа архитектура и реновации, при които цветът и дълготрайността на глината са приоритет. И при трите марки под керемидите задължително се предвижда подпокривна ${TECH_LINKS.hydro} и правилна вентилация на подпокривното пространство.</p>
+
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter mt-12 mb-6 border-l-8 border-[#efc802] pl-6">Цени – ориентировъчно и честно</h2>
+            <p class="mb-6">Керемидите са само част от цената на един покрив – останалото са аксесоари, подпокривна мембрана, летвена скара, труд и скеле. Затова цените „на парче“ от интернет са подвеждащи. При нас получавате оферта за квадратен метър завършен покрив с избраната марка, включително всички детайли – вижте ${TECH_LINKS.pricing} или заявете ${TECH_LINKS.contact}, за да сравним Тондах, Брамак и Кебе за вашия обект с реални числа.</p>
+        `
+    },
     'toploizolacia-na-pokriva-kak-da-spestim-ot-smetki': {
         title: 'Топлоизолация на покрива: Как да спестим от сметки за отопление',
         category: 'Енергия',

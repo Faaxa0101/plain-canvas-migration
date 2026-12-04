@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ]
 
   const blogPosts = [
+    'keremidi-tondach-bramac-kebe-sravnenie',
     'remont-na-pokrivi-v-pokraininite-na-sofia-expert-analysis',
     'kolko-vreme-otnema-remont-na-pokriv-sofia',
     'remont-na-pokrivi-v-centura-na-sofia-predizvikatelstva',
