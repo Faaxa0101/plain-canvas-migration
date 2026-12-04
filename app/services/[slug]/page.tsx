@@ -881,14 +881,14 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
     if (!service) return { title: 'Service Not Found' };
 
     return {
-        title: `${service.title} | ИРИС БИЛД`,
+        title: service.title,
         description: service.description,
         keywords: service.keywords ?? [],
         alternates: {
             canonical: `https://pokrivniteremonti.com/services/${slug}`,
         },
         openGraph: {
-            title: `${service.title} | ИРИС БИЛД`,
+            title: service.title,
             description: service.description,
             url: `https://pokrivniteremonti.com/services/${slug}`,
             siteName: 'ИРИС БИЛД ИНЖЕНЕРИНГ',
@@ -898,7 +898,7 @@ export async function generateMetadata({ params }: { params: any }): Promise<Met
         },
         twitter: {
             card: 'summary_large_image',
-            title: `${service.title} | ИРИС БИЛД`,
+            title: service.title,
             description: service.description,
             images: [service.image || 'https://pokrivniteremonti.com/og-image.jpg'],
         },
